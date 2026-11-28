@@ -1,0 +1,102 @@
+ncsim(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+SVSEED default: 1
+
+-------------------------------------
+Relinquished control to SimVision...
+ncsim> 
+ncsim> database -open waves -into waves.shm -default
+Created default SHM database waves
+ncsim> probe -create -shm div_tb.busy div_tb.clk div_tb.div_by_zero div_tb.dividend div_tb.divisor div_tb.done div_tb.quotient div_tb.remainder div_tb.rst_n div_tb.start
+Created probe 1
+ncsim> run
+ERROR: a=37 b=5 got q=0 r=0 ex^C
+ncsim> exit
+...Regained control from SimVision
+-------------------------------------
+ncsim: Memory Usage - 38.6M program + 288.2M data = 326.9M total (330.5M Peak)
+ncsim: CPU Usage - 4.2s system + 2.7s user = 6.9s total (489.1s, 1.4% cpu)
+tion stopped via $stop(1) at time 805 NS + 3
+ncsim> run
+ERROR: a=2225 b=2561 got q=0 r=55527 exp q=0 r=2225
+Simulation stopped via $stop(1) at time 995 NS + 3
+ncsim> run
+ERROR: a=58673 b=49463 got q=0 r=2225 exp q=1 r=9210
+Simulation stopped via $stop(1) at time 1185 NS + 3
+ncsim> run
+ERROR: a=18698 b=42227 got q=0 r=58673 exp q=0 r=18698
+Simulation stopped via $stop(1) at time 1375 NS + 3
+ncsim> run
+ERROR: a=34875 b=24569 got q=0 r=18698 exp q=1 r=10306
+Simulation stopped via $stop(1) at time 1565 NS + 3
+ncsim> run
+ERROR: a=46906 b=41656 got q=0 r=34875 exp q=1 r=5250
+Simulation stopped via $stop(1) at time 1755 NS + 3
+ncsim> run
+ERROR: a=59859 b=40077 got q=0 r=46906 exp q=1 r=19782
+Simulation stopped via $stop(1) at time 1945 NS + 3
+ncsim> run
+ERROR: a=17856 b=57017 got q=0 r=59859 exp q=0 r=17856
+Simulation stopped via $stop(1) at time 2135 NS + 3
+ncsim> run
+ERROR: a=34055 b=42269 got q=0 r=17856 exp q=0 r=34055
+Simulation stopped via $stop(1) at time 2325 NS + 3
+ncsim> run
+ERROR: a=17429 b=16570 got q=0 r=34055 exp q=1 r=859
+Simulation stopped via $stop(1) at time 2515 NS + 3
+ncsim> run
+ERROR: a=14237 b=8170 got q=0 r=17429 exp q=1 r=6067
+Simulation stopped via $stop(1) at time 2705 NS + 3
+ncsim> run
+ERROR: a=9775 b=45147 got q=0 r=14237 exp q=0 r=9775
+Simulation stopped via $stop(1) at time 2895 NS + 3
+ncsim> run
+ERROR: a=16794 b=5842 got q=0 r=9775 exp q=2 r=5110
+Simulation stopped via $stop(1) at time 3085 NS + 3
+ncsim> run
+ERROR: a=15361 b=30876 got q=1 r=2555 exp q=0 r=15361
+Simulation stopped via $stop(1) at time 3275 NS + 3
+ncsim> run
+ERROR: a=13501 b=21202 got q=0 r=15361 exp q=0 r=13501
+Simulation stopped via $stop(1) at time 3465 NS + 3
+ncsim> run
+ERROR: a=22775 b=6995 got q=0 r=13501 exp q=3 r=1790
+Simulation stopped via $stop(1) at time 3655 NS + 3
+ncsim> run
+ERROR: a=54275 b=10111 got q=1 r=4392 exp q=5 r=3720
+Simulation stopped via $stop(1) at time 3845 NS + 3
+ncsim> run
+ERROR: a=27516 b=38068 got q=2 r=6915 exp q=0 r=27516
+Simulation stopped via $stop(1) at time 4035 NS + 3
+ncsim> run
+ERROR: a=58147 b=44684 got q=0 r=27516 exp q=1 r=13463
+Simulation stopped via $stop(1) at time 4225 NS + 3
+ncsim> run
+ERROR: a=1142 b=3796 got q=0 r=58147 exp q=0 r=1142
+Simulation stopped via $stop(1) at time 4415 NS + 3
+ncsim> run
+ERROR: a=58898 b=29514 got q=0 r=1142 exp q=1 r=29384
+Simulation stopped via $stop(1) at time 4605 NS + 3
+ncsim> run
+ERROR: a=52935 b=1308 got q=0 r=58898 exp q=40 r=615
+Simulation stopped via $stop(1) at time 4795 NS + 3
+ncsim> run
+ERROR: a=53374 b=36385 got q=18 r=155 exp q=1 r=16989
+Simulation stopped via $stop(1) at time 4985 NS + 3
+ncsim> run
+ERROR: a=63180 b=55254 got q=0 r=53374 exp q=1 r=7926
+Simulation stopped via $stop(1) at time 5175 NS + 3
+ncsim> run
+ERROR: a=42324 b=12315 got q=0 r=63180 exp q=3 r=5379
+Simulation stopped via $stop(1) at time 5365 NS + 3
+ncsim> run
+ERROR: a=33248 b=53160 got q=1 r=8847 exp q=0 r=33248
+Simulation stopped via $stop(1) at time 5555 NS + 3
+ncsim> run
+ERROR: a=1596 b=40536 got q=0 r=33248 exp q=0 r=1596
+Simulation stopped via $stop(1) at time 5745 NS + 3
+ncsim> ^C
+ncsim> exit
+...Regained control from SimVision
+-------------------------------------
+ncsim: Memory Usage - 38.6M program + 288.5M data = 327.1M total (330.7M Peak)
+ncsim: CPU Usage - 2.8s system + 2.0s user = 4.8s total (342.0s, 1.4% cpu)
