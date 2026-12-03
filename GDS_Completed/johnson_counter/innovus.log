@@ -1,0 +1,37 @@
+
+Cadence Innovus(TM) Implementation System.
+Copyright 2021 Cadence Design Systems, Inc. All rights reserved worldwide.
+
+Version:	v21.15-s110_1, built Fri Sep 23 13:08:12 PDT 2022
+Options:	
+Date:		Wed Sep 10 12:16:04 2025
+Host:		CadenceServer (x86_64 w/Linux 4.18.0-425.3.1.el8.x86_64) (4cores*4cpus*Intel(R) Core(TM) i5-7400 CPU @ 3.00GHz 6144KB)
+OS:		Red Hat Enterprise Linux release 8.7 (Ootpa)
+
+License:
+		[12:16:04.395633] Configured Lic search path (21.01-s002): 5280@CadenceServer
+
+		invs	Innovus Implementation System	21.1	checkout succeeded
+		8 CPU jobs allowed with the current license(s). Use setMultiCpuUsage to set your required CPU count.
+The soft stacksize limit is either up to the hard limit or larger than 0.2% of RAM. No change is needed.
+
+**INFO:  MMMC transition support version v31-84 
+
+<CMD> set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+<CMD> suppressMessage ENCEXT-2799
+<CMD> getVersion
+[INFO] Loading PVS 22.20 fill procedures
+<CMD> win
+**WARN: (IMPOAX-793):	Problem in processing library definition file /home/students/projects/Digital/johnson_counter/cds.lib - Unable to open library worklib at path /home/students/PROJECTS 2/Digital/johnson_counter/INCA_libs/worklib: Invalid Lib Path..
+
+--------------------------------------------------------------------------------
+Exiting Innovus on Wed Sep 10 12:17:42 2025
+  Total CPU time:     0:00:27
+  Total real time:    0:01:48
+  Peak memory (main): 736.14MB
+
+
+*** Memory Usage v#1 (Current mem = 1015.367M, initial mem = 491.863M) ***
+*** Message Summary: 1 warning(s), 0 error(s)
+
+--- Ending "Innovus" (totcpu=0:00:26.8, real=0:01:38, mem=1015.4M) ---
