@@ -1,0 +1,19 @@
+ncsim(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+
+-------------------------------------
+Relinquished control to SimVision...
+ncsim> 
+ncsim> database -open waves -into waves.shm -default
+Created default SHM database waves
+ncsim> probe -create -shm modn_counter_tb.clk modn_counter_tb.count modn_counter_tb.en modn_counter_tb.i modn_counter_tb.rst_n modn_counter_tb.tc modn_counter_tb.wraps
+Created probe 1
+ncsim> run
+tb_modn_counter PASS
+Simulation complete via $finish(1) at time 525 NS + 0
+./modn_counter_tb.v:46     $finish;
+ncsim> ^C
+ncsim> exit
+...Regained control from SimVision
+-------------------------------------
+ncsim: Memory Usage - 38.6M program + 272.4M data = 311.1M total (314.6M Peak)
+ncsim: CPU Usage - 4.9s system + 3.5s user = 8.4s total (557.4s, 1.5% cpu)
