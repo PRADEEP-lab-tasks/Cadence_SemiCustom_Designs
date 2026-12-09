@@ -1,0 +1,2095 @@
+
+Welcome to Cadence tools Suite
+
+[students@CadenceServer Ring_counter]$ innovus
+
+Cadence Innovus(TM) Implementation System.
+Copyright 2021 Cadence Design Systems, Inc. All rights reserved worldwide.
+
+Version:	v21.15-s110_1, built Fri Sep 23 13:08:12 PDT 2022
+Options:	
+Date:		Thu Sep 11 13:23:15 2025
+Host:		CadenceServer (x86_64 w/Linux 4.18.0-425.3.1.el8.x86_64) (4cores*4cpus*Intel(R) Core(TM) i5-7400 CPU @ 3.00GHz 6144KB)
+OS:		Red Hat Enterprise Linux release 8.7 (Ootpa)
+
+License:
+		[13:23:15.395641] Configured Lic search path (21.01-s002): 5280@CadenceServer
+
+		invs	Innovus Implementation System	21.1	checkout succeeded
+		8 CPU jobs allowed with the current license(s). Use setMultiCpuUsage to set your required CPU count.
+Create and set the environment variable TMPDIR to /tmp/innovus_temp_411669_CadenceServer_students_H2SiRo.
+
+The soft stacksize limit is either up to the hard limit or larger than 0.2% of RAM. No change is needed.
+
+**INFO:  MMMC transition support version v31-84 
+
+[INFO] Loading PVS 22.20 fill procedures
+innovus 1> **WARN: (IMPOAX-793):	Problem in processing library definition file /home/students/projects/Digital/Ring_counter/cds.lib - Unable to open library worklib at path /home/students/PROJECTS 2/Digital/Ring_counter/INCA_libs/worklib: Invalid Lib Path..
+#% Begin Load MMMC data ... (date=09/11 13:25:44, mem=963.0M)
+#% End Load MMMC data ... (date=09/11 13:25:44, total cpu=0:00:00.0, real=0:00:00.0, peak res=963.9M, current mem=963.9M)
+
+Loading LEF file ../../../../install/FOUNDRY/digital/180nm/dig/lef/all.lef ...
+Set DBUPerIGU to M2 pitch 1320.
+**WARN: (IMPLF-200):	Pin 'A' in macro 'ANTENNA' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-201):	Pin 'Q[0]' in macro 'rom_512x16A' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'Q[10]' in macro 'rom_512x16A' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'Q[11]' in macro 'rom_512x16A' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'Q[12]' in macro 'rom_512x16A' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'Q[13]' in macro 'rom_512x16A' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'Q[14]' in macro 'rom_512x16A' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'Q[15]' in macro 'rom_512x16A' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'Q[1]' in macro 'rom_512x16A' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'Q[2]' in macro 'rom_512x16A' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'Q[3]' in macro 'rom_512x16A' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'Q[4]' in macro 'rom_512x16A' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'Q[5]' in macro 'rom_512x16A' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'Q[6]' in macro 'rom_512x16A' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'Q[7]' in macro 'rom_512x16A' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'Q[8]' in macro 'rom_512x16A' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'Q[9]' in macro 'rom_512x16A' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'Q[0]' in macro 'ram_256x16A' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'Q[10]' in macro 'ram_256x16A' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'Q[11]' in macro 'ram_256x16A' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'Q[12]' in macro 'ram_256x16A' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (EMS-27):	Message (IMPLF-201) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+**WARN: (IMPLF-200):	Pin 'PAD' in macro 'PDB04DGZ' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'OEN' in macro 'PDB04DGZ' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'I' in macro 'PDB04DGZ' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+
+##  Check design process and node:  
+##  Both design process and tech node are not set.
+
+Loading view definition file from Default.view
+Reading slow timing library '/home/install/FOUNDRY/digital/180nm/RC_Libs/libraries/lib/STDCELL/slow.lib' ...
+**WARN: (TECHLIB-302):	No function defined for cell 'HOLDX1'. The cell will only be used for analysis. (File /home/install/FOUNDRY/digital/180nm/RC_Libs/libraries/lib/STDCELL/slow.lib)
+Read 527 cells in library 'slow' 
+*** End library_loading (cpu=0.01min, real=0.02min, mem=21.5M, fe_cpu=0.62min, fe_real=2.52min, fe_mem=1050.2M) ***
+#% Begin Load netlist data ... (date=09/11 13:25:46, mem=983.7M)
+*** Begin netlist parsing (mem=1050.2M) ***
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3X4' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3X4' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3X2' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3X2' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2XL' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2XL' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X4' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X4' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X2' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X2' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X1' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X1' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR3X4' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR3X4' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR3X2' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR3X2' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR2XL' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR2XL' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR2X4' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR2X4' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (EMS-27):	Message (IMPVL-159) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+Created 527 new cells from 1 timing libraries.
+Reading netlist ...
+Backslashed names will retain backslash and a trailing blank character.
+Reading verilog netlist 'outputs/ring_dft.v'
+
+*** Memory Usage v#1 (Current mem = 1050.184M, initial mem = 483.863M) ***
+*** End netlist parsing (cpu=0:00:00.0, real=0:00:00.0, mem=1050.2M) ***
+#% End Load netlist data ... (date=09/11 13:25:46, total cpu=0:00:00.0, real=0:00:00.0, peak res=993.9M, current mem=993.9M)
+Set top cell to ring.
+Hooked 527 DB cells to tlib cells.
+** Removed 153 unused lib cells.
+Starting recursive module instantiation check.
+No recursion found.
+Building hierarchical netlist for Cell ring ...
+*** Netlist is unique.
+** info: there are 489 modules.
+** info: there are 13 stdCell insts.
+
+*** Memory Usage v#1 (Current mem = 1103.598M, initial mem = 483.863M) ***
+**WARN: (IMPFP-3961):	The techSite 'corner' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+**WARN: (IMPFP-3961):	The techSite 'pad' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+Horizontal Layer M1 offset = 560 (derived)
+Vertical Layer M2 offset = 660 (derived)
+Start create_tracks
+Generated pitch 0.99 in Metal6 is different from 1.32 defined in technology file in preferred direction.
+Generated pitch 0.56 in Metal5 is different from 1.12 defined in technology file in preferred direction.
+Extraction setup Started 
+Initializing multi-corner RC extraction with 1 active RC Corners ...
+**WARN: (IMPEXT-6202):	In addition to the technology file, the capacitance table file is specified for all the RC corners. If the technology file  is already specified for all the RC corners, the capacitance table file is not required for preRoute and postRoute extraction. In a new session, the capacitance table files can be removed from the create_rc_corner command to enable the technology file to be used for preRoute and postRoute (effort level medium/high/signoff) extraction engines.
+Type 'man IMPEXT-6202' for more detail.
+Reading Capacitance Table File ../../../../install/FOUNDRY/digital/180nm/RC_Libs/libraries/captable/t018s6mlv.capTbl ...
+**WARN: (IMPEXT-2773):	The via resistance between layers POLY and M1 could not be determined from the LEF technology file because the via resistance specification is missing. A default of 4 Ohms will be used as via resistance between these layers.
+Type 'man IMPEXT-2773' for more detail.
+**WARN: (IMPEXT-2776):	The via resistance between layers M1 and M2 is not defined in the capacitance table file. The via resistance of 6.4 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+Type 'man IMPEXT-2776' for more detail.
+**WARN: (IMPEXT-2776):	The via resistance between layers M2 and M3 is not defined in the capacitance table file. The via resistance of 6.4 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+Type 'man IMPEXT-2776' for more detail.
+**WARN: (IMPEXT-2776):	The via resistance between layers M3 and M4 is not defined in the capacitance table file. The via resistance of 6.4 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+Type 'man IMPEXT-2776' for more detail.
+**WARN: (IMPEXT-2776):	The via resistance between layers M4 and M5 is not defined in the capacitance table file. The via resistance of 6.4 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+Type 'man IMPEXT-2776' for more detail.
+**WARN: (IMPEXT-2776):	The via resistance between layers M5 and M6 is not defined in the capacitance table file. The via resistance of 2.54 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+Type 'man IMPEXT-2776' for more detail.
+**WARN: (IMPEXT-2766):	The sheet resistance for layer M1 is not defined in the cap table. Therefore, the LEF value 0.101 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+**WARN: (IMPEXT-2766):	The sheet resistance for layer M2 is not defined in the cap table. Therefore, the LEF value 0.101 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+**WARN: (IMPEXT-2766):	The sheet resistance for layer M3 is not defined in the cap table. Therefore, the LEF value 0.101 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+**WARN: (IMPEXT-2766):	The sheet resistance for layer M4 is not defined in the cap table. Therefore, the LEF value 0.101 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+**WARN: (IMPEXT-2766):	The sheet resistance for layer M5 is not defined in the cap table. Therefore, the LEF value 0.101 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+**WARN: (IMPEXT-2766):	The sheet resistance for layer M6 is not defined in the cap table. Therefore, the LEF value 0.045 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+Importing multi-corner RC tables ... 
+Summary of Active RC-Corners : 
+ 
+ Analysis View: WC
+    RC-Corner Name        : RC
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 25 Celsius
+    RC-Corner Cap Table   : '../../../../install/FOUNDRY/digital/180nm/RC_Libs/libraries/captable/t018s6mlv.capTbl'
+    RC-Corner PreRoute Res Factor         : 1
+    RC-Corner PreRoute Cap Factor         : 1
+    RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+    RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+    RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+    RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+    RC-Corner Technology file: '../../../../install/FOUNDRY/digital/180nm/dig/qrc/t018s6mm.tch'
+Updating RC grid for preRoute extraction ...
+Initializing multi-corner capacitance tables ... 
+Initializing multi-corner resistance tables ...
+*Info: initialize multi-corner CTS.
+Reading timing constraints file 'outputs/ring_dft.sdc' ...
+Current (total cpu=0:00:38.1, real=0:02:32, peak res=1278.8M, current mem=1278.8M)
+**WARN: (TCLCMD-1461):	Skipped unsupported command: set_units (File outputs/ring_dft.sdc, Line 9).
+
+**WARN: (TCLCMD-1461):	Skipped unsupported command: set_units (File outputs/ring_dft.sdc, Line 10).
+
+ring
+**WARN: (IMPCTE-290):	Could not locate cell INVX1 in any library for view WC.
+Type 'man IMPCTE-290' for more detail.
+**WARN: (IMPCTE-288):	Could not locate the library tsmc18.
+**WARN: (IMPCTE-289):	set_driving_cell :  Use the cell in library slow.
+**WARN: (IMPCTE-290):	Could not locate cell INVX1 in any library for view WC.
+Type 'man IMPCTE-290' for more detail.
+**WARN: (IMPCTE-288):	Could not locate the library tsmc18.
+**WARN: (IMPCTE-289):	set_driving_cell :  Use the cell in library slow.
+**WARN: (IMPCTE-290):	Could not locate cell INVX1 in any library for view WC.
+Type 'man IMPCTE-290' for more detail.
+**WARN: (IMPCTE-288):	Could not locate the library tsmc18.
+**WARN: (IMPCTE-289):	set_driving_cell :  Use the cell in library slow.
+**WARN: (IMPCTE-290):	Could not locate cell INVX1 in any library for view WC.
+Type 'man IMPCTE-290' for more detail.
+**WARN: (IMPCTE-288):	Could not locate the library tsmc18.
+**WARN: (IMPCTE-289):	set_driving_cell :  Use the cell in library slow.
+**WARN: (IMPCTE-290):	Could not locate cell INVX1 in any library for view WC.
+Type 'man IMPCTE-290' for more detail.
+**WARN: (IMPCTE-288):	Could not locate the library tsmc18.
+**WARN: (IMPCTE-289):	set_driving_cell :  Use the cell in library slow.
+**WARN: (IMPCTE-290):	Could not locate cell INVX1 in any library for view WC.
+Type 'man IMPCTE-290' for more detail.
+**WARN: (IMPCTE-288):	Could not locate the library tsmc18.
+**WARN: (IMPCTE-289):	set_driving_cell :  Use the cell in library slow.
+**WARN: (IMPCTE-290):	Could not locate cell INVX1 in any library for view WC.
+Type 'man IMPCTE-290' for more detail.
+**WARN: (IMPCTE-288):	Could not locate the library tsmc18.
+**WARN: (IMPCTE-289):	set_driving_cell :  Use the cell in library slow.
+**WARN: (IMPCTE-290):	Could not locate cell INVX1 in any library for view WC.
+Type 'man IMPCTE-290' for more detail.
+**WARN: (IMPCTE-288):	Could not locate the library tsmc18.
+**WARN: (IMPCTE-289):	set_driving_cell :  Use the cell in library slow.
+INFO (CTE): Reading of timing constraints file outputs/ring_dft.sdc completed, with 2 WARNING
+Ending "Constraint file reading stats" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1322.0M, current mem=1322.0M)
+Current (total cpu=0:00:38.2, real=0:02:33, peak res=1322.0M, current mem=1322.0M)
+Total number of combinational cells: 258
+Total number of sequential cells: 107
+Total number of tristate cells: 9
+Total number of level shifter cells: 0
+Total number of power gating cells: 0
+Total number of isolation cells: 0
+Total number of power switch cells: 0
+Total number of pulse generator cells: 0
+Total number of always on buffers: 0
+Total number of retention cells: 0
+List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 CLKBUFX2 BUFX3 BUFX4 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX8
+Total number of usable buffers: 14
+List of unusable buffers:
+Total number of unusable buffers: 0
+List of usable inverters: RFRDX2 RFRDX1 RFRDX4 CLKINVX2 CLKINVX1 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX3 CLKINVX4 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVX3 INVXL INVX4 INVX8
+Total number of usable inverters: 20
+List of unusable inverters:
+Total number of unusable inverters: 0
+List of identified usable delay cells: DLY2X1 DLY1X1 DLY4X1 DLY3X1
+Total number of identified usable delay cells: 4
+List of identified unusable delay cells:
+Total number of identified unusable delay cells: 0
+
+*** Summary of all messages that are not suppressed in this session:
+Severity  ID               Count  Summary                                  
+WARNING   IMPLF-200            4  Pin '%s' in macro '%s' has no ANTENNAGAT...
+WARNING   IMPLF-201           50  Pin '%s' in macro '%s' has no ANTENNADIF...
+WARNING   IMPFP-3961           2  The techSite '%s' has no related standar...
+WARNING   IMPEXT-6202          1  In addition to the technology file, the ...
+WARNING   IMPEXT-2766          6  The sheet resistance for layer %s is not...
+WARNING   IMPEXT-2773          1  The via resistance between layers %s and...
+WARNING   IMPEXT-2776          5  The via resistance between layers %s and...
+WARNING   IMPVL-159          748  Pin '%s' of cell '%s' is defined in LEF ...
+WARNING   IMPCTE-288           8  Could not locate the library %s.         
+WARNING   IMPCTE-289           8  set_driving_cell : %s Use the cell in li...
+WARNING   IMPCTE-290           8  Could not locate cell %s in any library ...
+WARNING   TCLCMD-1461          2  Skipped unsupported command: %s          
+WARNING   TECHLIB-302          1  No function defined for cell '%s'. The c...
+*** Message Summary: 844 warning(s), 0 error(s)
+
+innovus 1> Adjusting coreMargin left    to finFet grid (PlacementGrid) : after adjusting :8.58
+Adjusting coreMargin bottom  to finFet grid (PlacementGrid) : after adjusting :8.4
+Adjusting coreMargin right   to finFet grid (PlacementGrid) : after adjusting :8.58
+Adjusting coreMargin top     to finFet grid (PlacementGrid) : after adjusting :8.4
+Adjusting core size to PlacementGrid : width :31.02 height : 20.16
+**WARN: (IMPFP-3961):	The techSite 'corner' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+**WARN: (IMPFP-3961):	The techSite 'pad' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+Horizontal Layer M1 offset = 560 (derived)
+Vertical Layer M2 offset = 660 (derived)
+Start create_tracks
+Generated pitch 0.99 in Metal6 is different from 1.32 defined in technology file in preferred direction.
+Generated pitch 0.56 in Metal5 is different from 1.12 defined in technology file in preferred direction.
+**WARN: (IMPFP-325):	Floorplan of the design is resized. All current floorplan objects are automatically derived based on specified new floorplan. This may change blocks, fixed standard cells, existing routes and blockages.
+innovus 1> 
+viaInitial starts at Thu Sep 11 13:28:39 2025
+**WARN: (IMPPP-557):	A single-layer VIARULE GENERATE for turn-vias is obsolete and is being ignored. Remove this statement from the technology file: VIARULE TURNM1 GENERATE.
+Type 'man IMPPP-557' for more detail.
+**WARN: (IMPPP-557):	A single-layer VIARULE GENERATE for turn-vias is obsolete and is being ignored. Remove this statement from the technology file: VIARULE TURNM2 GENERATE.
+Type 'man IMPPP-557' for more detail.
+**WARN: (IMPPP-557):	A single-layer VIARULE GENERATE for turn-vias is obsolete and is being ignored. Remove this statement from the technology file: VIARULE TURNM3 GENERATE.
+Type 'man IMPPP-557' for more detail.
+**WARN: (IMPPP-557):	A single-layer VIARULE GENERATE for turn-vias is obsolete and is being ignored. Remove this statement from the technology file: VIARULE TURNM4 GENERATE.
+Type 'man IMPPP-557' for more detail.
+**WARN: (IMPPP-557):	A single-layer VIARULE GENERATE for turn-vias is obsolete and is being ignored. Remove this statement from the technology file: VIARULE TURNM5 GENERATE.
+Type 'man IMPPP-557' for more detail.
+**WARN: (IMPPP-557):	A single-layer VIARULE GENERATE for turn-vias is obsolete and is being ignored. Remove this statement from the technology file: VIARULE TURNM6 GENERATE.
+Type 'man IMPPP-557' for more detail.
+viaInitial ends at Thu Sep 11 13:28:39 2025
+The ring targets are set to core/block ring wires.
+addRing command will consider rows while creating rings.
+addRing command will disallow rings to go over rows.
+addRing command will ignore shorts while creating rings.
+
+Loading cell geometries (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1460.4M)
+Ring generation is complete.
+vias are now being generated.
+addRing created 8 wires.
+ViaGen created 8 vias, deleted 0 via to avoid violation.
++--------+----------------+----------------+
+|  Layer |     Created    |     Deleted    |
++--------+----------------+----------------+
+| Metal5 |        4       |       NA       |
+|  Via56 |        8       |        0       |
+| Metal6 |        4       |       NA       |
++--------+----------------+----------------+
+innovus 1> addStripe will allow jog to connect padcore ring and block ring.
+
+Stripes will stop at the boundary of the specified area.
+When breaking rings, the power planner will consider the existence of blocks.
+Stripes will not extend to closest target.
+The power planner will set stripe antenna targets to none (no trimming allowed).
+Stripes will not be created over regions without power planning wires.
+The entire stripe set will break at the domain if one of the nets is not in the domain.
+addStripe will break automatically at non-default domains when generating global stripes over the core area or default domain.
+Offset for stripe breaking is set to 0.
+
+Initialize fgc environment(mem: 1463.8M) ...  fail and won't use fgc to check drc(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1463.8M)
+Loading cell geometries (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1463.8M)
+Loading wires (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1463.8M)
+Loading via instances (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1463.8M)
+Starting stripe generation ...
+Non-Default Mode Option Settings :
+  NONE
+Stripe generation is complete.
+vias are now being generated.
+addStripe created 8 wires.
+ViaGen created 8 vias, deleted 0 via to avoid violation.
++--------+----------------+----------------+
+|  Layer |     Created    |     Deleted    |
++--------+----------------+----------------+
+| Metal5 |        4       |       NA       |
+|  Via56 |        8       |        0       |
+| Metal6 |        4       |       NA       |
++--------+----------------+----------------+
+innovus 1> addStripe will allow jog to connect padcore ring and block ring.
+
+Stripes will stop at the boundary of the specified area.
+When breaking rings, the power planner will consider the existence of blocks.
+Stripes will not extend to closest target.
+The power planner will set stripe antenna targets to none (no trimming allowed).
+Stripes will not be created over regions without power planning wires.
+The entire stripe set will break at the domain if one of the nets is not in the domain.
+addStripe will break automatically at non-default domains when generating global stripes over the core area or default domain.
+Offset for stripe breaking is set to 0.
+
+Initialize fgc environment(mem: 1463.8M) ...  fail and won't use fgc to check drc(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1463.8M)
+Loading cell geometries (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1463.8M)
+Loading wires (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1463.8M)
+Loading via instances (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1463.8M)
+Starting stripe generation ...
+Non-Default Mode Option Settings :
+  NONE
+Stripe generation is complete.
+vias are now being generated.
+addStripe created 8 wires.
+ViaGen created 8 vias, deleted 0 via to avoid violation.
++--------+----------------+----------------+
+|  Layer |     Created    |     Deleted    |
++--------+----------------+----------------+
+| Metal5 |        4       |       NA       |
+|  Via56 |        8       |        0       |
+| Metal6 |        4       |       NA       |
++--------+----------------+----------------+
+innovus 1> addStripe will allow jog to connect padcore ring and block ring.
+
+Stripes will stop at the boundary of the specified area.
+When breaking rings, the power planner will consider the existence of blocks.
+Stripes will not extend to closest target.
+The power planner will set stripe antenna targets to none (no trimming allowed).
+Stripes will not be created over regions without power planning wires.
+The entire stripe set will break at the domain if one of the nets is not in the domain.
+addStripe will break automatically at non-default domains when generating global stripes over the core area or default domain.
+Offset for stripe breaking is set to 0.
+
+Initialize fgc environment(mem: 1463.8M) ...  fail and won't use fgc to check drc(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1463.8M)
+Loading cell geometries (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1463.8M)
+Loading wires (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1463.8M)
+Loading via instances (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1463.8M)
+Starting stripe generation ...
+Non-Default Mode Option Settings :
+  NONE
+Stripe generation is complete.
+vias are now being generated.
+addStripe created 10 wires.
+ViaGen created 15 vias, deleted 2 vias to avoid violation.
++--------+----------------+----------------+
+|  Layer |     Created    |     Deleted    |
++--------+----------------+----------------+
+| Metal5 |        4       |       NA       |
+|  Via56 |       15       |        2       |
+| Metal6 |        6       |       NA       |
++--------+----------------+----------------+
+innovus 1> addStripe will allow jog to connect padcore ring and block ring.
+
+Stripes will stop at the boundary of the specified area.
+When breaking rings, the power planner will consider the existence of blocks.
+Stripes will not extend to closest target.
+The power planner will set stripe antenna targets to none (no trimming allowed).
+Stripes will not be created over regions without power planning wires.
+The entire stripe set will break at the domain if one of the nets is not in the domain.
+addStripe will break automatically at non-default domains when generating global stripes over the core area or default domain.
+Offset for stripe breaking is set to 0.
+
+Initialize fgc environment(mem: 1456.8M) ...  fail and won't use fgc to check drc(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1456.8M)
+Loading cell geometries (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1456.8M)
+Loading wires (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1456.8M)
+Loading via instances (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1456.8M)
+Starting stripe generation ...
+Non-Default Mode Option Settings :
+  NONE
+Stripe generation is complete.
+vias are now being generated.
+addStripe created 8 wires.
+ViaGen created 8 vias, deleted 0 via to avoid violation.
++--------+----------------+----------------+
+|  Layer |     Created    |     Deleted    |
++--------+----------------+----------------+
+| Metal5 |        4       |       NA       |
+|  Via56 |        8       |        0       |
+| Metal6 |        4       |       NA       |
++--------+----------------+----------------+
+innovus 1> addStripe will allow jog to connect padcore ring and block ring.
+
+Stripes will stop at the boundary of the specified area.
+When breaking rings, the power planner will consider the existence of blocks.
+Stripes will not extend to closest target.
+The power planner will set stripe antenna targets to none (no trimming allowed).
+Stripes will not be created over regions without power planning wires.
+The entire stripe set will break at the domain if one of the nets is not in the domain.
+addStripe will break automatically at non-default domains when generating global stripes over the core area or default domain.
+Offset for stripe breaking is set to 0.
+
+Initialize fgc environment(mem: 1471.2M) ...  fail and won't use fgc to check drc(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1471.2M)
+Loading cell geometries (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1471.2M)
+Loading wires (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1471.2M)
+Loading via instances (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1471.2M)
+Starting stripe generation ...
+Non-Default Mode Option Settings :
+  NONE
+Stripe generation is complete.
+vias are now being generated.
+addStripe created 10 wires.
+ViaGen created 16 vias, deleted 2 vias to avoid violation.
++--------+----------------+----------------+
+|  Layer |     Created    |     Deleted    |
++--------+----------------+----------------+
+| Metal5 |        4       |       NA       |
+|  Via56 |       16       |        2       |
+| Metal6 |        6       |       NA       |
++--------+----------------+----------------+
+innovus 1> **ERROR: (IMPSYT-16175):	<To Global Net> field must be specified.
+**WARN: (IMPSP-5224):	Option '-preCap' for command addEndCap is obsolete and has been replaced by 'setEndCapMode -rightEdge cell_name'. 
+The obsolete option still works in this release but to avoid this warning and to ensure compatibility with future releases, 
+update your script to use 'setEndCapMode -rightEdge cell_name' and 'addEndCap'.
+**WARN: (IMPSP-5224):	Option '-postcap' for command addEndCap is obsolete and has been replaced by 'setEndCapMode -leftEdge cell_name'. 
+The obsolete option still works in this release but to avoid this warning and to ensure compatibility with future releases, 
+update your script to use 'setEndCapMode -rightEdge cell_name' and 'addEndCap'.
+**WARN: (IMPSP-5534):	'setEndCapMode -leftEdge' and 'setEndCapMode -rightEdge' are using the same endcap cells
+**WARN: (IMPSP-5534):	'setEndCapMode -leftBottomCorner' and 'setEndCapMode -rightBottomCorner' are using the same endcap cells
+**WARN: (IMPSP-5534):	'setEndCapMode -leftTopCorner' and 'setEndCapMode -rightTopCorner' are using the same endcap cells
+Minimum row-size in sites for endcap insertion = 3.
+Minimum number of sites for row blockage       = 1.
+Inserted 4 pre-endcap <FILL1> cells (prefix ENDCAP).
+Inserted 4 post-endcap <FILL1> cells (prefix ENDCAP).
+For 8 new insts, innovus 1> **WARN: (IMPSP-5134):	Setting cellInterval to 34.980 (microns) as a multiple of cell FILL1's techSite 'tsm3site' width of 0.660 microns
+Type 'man IMPSP-5134' for more detail.
+For 8 new insts, Inserted 8 well-taps <FILL1> cells (prefix WELLTAP).
+innovus 1> *** Begin SPECIAL ROUTE on Thu Sep 11 13:37:36 2025 ***
+SPECIAL ROUTE ran on directory: /home/students/projects/Digital/Ring_counter
+SPECIAL ROUTE ran on machine: CadenceServer (Linux 4.18.0-425.3.1.el8.x86_64 x86_64 3.00Ghz)
+
+Begin option processing ...
+srouteConnectPowerBump set to false
+routeSelectNet set to "VDD VSS"
+routeSpecial set to true
+srouteBlockPin set to "useLef"
+srouteBottomLayerLimit set to 1
+srouteBottomTargetLayerLimit set to 1
+srouteConnectConverterPin set to false
+srouteCrossoverViaBottomLayer set to 1
+srouteCrossoverViaTopLayer set to 6
+srouteFloatingStripeTarget set to "blockring padring ring stripe ringpin blockpin followpin"
+srouteFollowCorePinEnd set to 3
+srouteJogControl set to "preferWithChanges differentLayer"
+srouteNoViaOnWireShape set to "padring ring stripe blockring blockpin coverpin blockwire corewire followpin iowire"
+sroutePadPinAllPorts set to true
+sroutePreserveExistingRoutes set to true
+srouteRoutePowerBarPortOnBothDir set to true
+srouteStopBlockPin set to "nearestTarget"
+srouteTopLayerLimit set to 6
+srouteTopTargetLayerLimit set to 6
+End option processing: cpu: 0:00:00, real: 0:00:00, peak: 2981.00 megs.
+
+Reading DB technology information...
+Finished reading DB technology information.
+Reading floorplan and netlist information...
+Finished reading floorplan and netlist information.
+Read in 12 layers, 6 routing layers, 1 overlap layer
+Read in 471 macros, 8 used
+Read in 21 components
+  21 core components: 5 unplaced, 0 placed, 16 fixed
+Read in 10 logical pins
+Read in 9 nets
+Read in 2 special nets, 2 routed
+Read in 42 terminals
+2 nets selected.
+
+Begin power routing ...
+**WARN: (IMPSR-1254):	Unable to connect the specified objects, since block pins of the VDD net were not found in the design. Check netlist or change the parameter value to include block pins in the design.
+**WARN: (IMPSR-1256):	Unable to find any CORE class pad pin of the VDD net due to unavailability of the pin or check netlist in the routing area or layer. Change routing area or layer to include the expected pin or check netlist. Alternatively, change port class in the technology file.
+Type 'man IMPSR-1256' for more detail.
+Cannot find any AREAIO class pad pin of net VDD. Check net list, or change port class in the technology file, or change option to include pin in given range.
+**WARN: (IMPSR-1254):	Unable to connect the specified objects, since block pins of the VSS net were not found in the design. Check netlist or change the parameter value to include block pins in the design.
+**WARN: (IMPSR-1256):	Unable to find any CORE class pad pin of the VSS net due to unavailability of the pin or check netlist in the routing area or layer. Change routing area or layer to include the expected pin or check netlist. Alternatively, change port class in the technology file.
+Type 'man IMPSR-1256' for more detail.
+Cannot find any AREAIO class pad pin of net VSS. Check net list, or change port class in the technology file, or change option to include pin in given range.
+CPU time for VDD FollowPin 0 seconds
+CPU time for VSS FollowPin 0 seconds
+  Number of IO ports routed: 0
+  Number of Block ports routed: 0
+  Number of Stripe ports routed: 0
+  Number of Core ports routed: 10
+  Number of Pad ports routed: 0
+  Number of Power Bump ports routed: 0
+  Number of Followpin connections: 5
+End power routing: cpu: 0:00:00, real: 0:00:00, peak: 2985.00 megs.
+
+
+
+ Begin updating DB with routing results ...
+ Updating DB with 0 via definition ...Extracting standard cell pins and blockage ...... 
+Pin and blockage extraction finished
+
+sroute created 15 wires.
+ViaGen created 40 vias, deleted 0 via to avoid violation.
++--------+----------------+----------------+
+|  Layer |     Created    |     Deleted    |
++--------+----------------+----------------+
+| Metal1 |       15       |       NA       |
+|  Via12 |       10       |        0       |
+|  Via23 |       10       |        0       |
+|  Via34 |       10       |        0       |
+|  Via45 |       10       |        0       |
++--------+----------------+----------------+
+Reading DEF file 'outputs/ring_dft.scandef', current time is Thu Sep 11 13:38:03 2025 ...
+--- CASESENSITIVE ON
+--- DIVIDERCHAR '/'
+DEF file 'outputs/ring_dft.scandef' is parsed, current time is Thu Sep 11 13:38:03 2025.
+innovus 1> *** placeDesign #1 [begin] : totSession cpu/real = 0:02:56.1/0:15:56.8 (0.2), mem = 1489.2M
+*** Scan Trace Summary (runtime: cpu: 0:00:00.0 , real: 0:00:00.0): 
+Successfully traced 1 scan chain  (total 4 scan bits).
+Start applying DEF ordered sections ...
+Successfully applied all DEF ordered sections.
+*** Scan Sanity Check Summary:
+*** 1 scan chain  passed sanity check.
+Extracting standard cell pins and blockage ...... 
+Pin and blockage extraction finished
+*** Starting placeDesign default flow ***
+*** Start deleteBufferTree ***
+Info: Detect buffers to remove automatically.
+Analyzing netlist ...
+Updating netlist
+
+*summary: 0 instances (buffers/inverters) removed
+*** Finish deleteBufferTree (0:00:00.2) ***
+**INFO: Enable pre-place timing setting for timing analysis
+Set Using Default Delay Limit as 101.
+**WARN: (IMPDC-1629):	The default delay limit was set to 101. This is less than the default of 1000 and may result in inaccurate delay calculation for nets with a fanout higher than the setting.  If needed, the default delay limit may be adjusted by running the command 'set delaycal_use_default_delay_limit'.
+Set Default Net Delay as 0 ps.
+Set Default Net Load as 0 pF. 
+Set Default Input Pin Transition as 1 ps.
+**INFO: Analyzing IO path groups for slack adjustment
+Effort level <high> specified for reg2reg_tmp.411669 path_group
+AAE_INFO: opIsDesignInPostRouteState() is 0
+AAE DB initialization (MEM=1595.24 CPU=0:00:00.0 REAL=0:00:00.0) 
+#################################################################################
+# Design Stage: PreRoute
+# Design Name: ring
+# Design Mode: 90nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: No SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Calculate delays in Single mode...
+Start delay calculation (fullDC) (1 T). (MEM=1598.25)
+siFlow : Timing analysis mode is single, using late cdB files
+Total number of fetched objects 18
+AAE_INFO: Total number of nets for which stage creation was skipped for all views 0
+End delay calculation. (MEM=1754.86 CPU=0:00:00.0 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=1754.86 CPU=0:00:00.1 REAL=0:00:01.0)
+**INFO: Disable pre-place timing setting for timing analysis
+Set Using Default Delay Limit as 1000.
+Set Default Net Delay as 1000 ps.
+Set Default Input Pin Transition as 0.1 ps.
+Set Default Net Load as 0.5 pF. 
+**INFO: Pre-place timing setting for timing analysis already disabled
+Deleted 0 physical inst  (cell - / prefix -).
+Did not delete 16 physical insts as they were marked preplaced.
+INFO: #ExclusiveGroups=0
+INFO: There are no Exclusive Groups.
+*** Starting "NanoPlace(TM) placement v#6 (mem=1737.3M)" ...
+*** Build Buffered Sizing Timing Model
+(cpu=0:00:00.8 mem=1745.3M) ***
+*** Build Virtual Sizing Timing Model
+(cpu=0:00:01.0 mem=1753.3M) ***
+No user-set net weight.
+Net fanout histogram:
+2		: 9 (50.0%) nets
+3		: 0 (0.0%) nets
+4     -	14	: 9 (50.0%) nets
+15    -	39	: 0 (0.0%) nets
+40    -	79	: 0 (0.0%) nets
+80    -	159	: 0 (0.0%) nets
+160   -	319	: 0 (0.0%) nets
+320   -	639	: 0 (0.0%) nets
+640   -	1279	: 0 (0.0%) nets
+1280  -	2559	: 0 (0.0%) nets
+2560  -	5119	: 0 (0.0%) nets
+5120+		: 0 (0.0%) nets
+Options: timingDriven clkGateAware ignoreScan pinGuide congEffort=auto gpeffort=medium 
+*** Scan Trace Summary (runtime: cpu: 0:00:00.0 , real: 0:00:00.0): 
+Successfully traced 1 scan chain  (total 4 scan bits).
+Start applying DEF ordered sections ...
+Successfully applied all DEF ordered sections.
+*** Scan Sanity Check Summary:
+*** 1 scan chain  passed sanity check.
+#std cell=29 (16 fixed + 13 movable) #buf cell=0 #inv cell=5 #block=0 (0 floating + 0 preplaced)
+#ioInst=0 #net=18 #term=61 #term/net=3.39, #fixedIo=0, #floatIo=0, #fixedPin=0, #floatPin=10
+stdCell: 29 single + 0 double + 0 multi
+Total standard cell length = 0.0957 (mm), area = 0.0005 (mm^2)
+Average module density = 0.750.
+Density for the design = 0.750.
+       = stdcell_area 129 sites (429 um^2) / alloc_area 172 sites (572 um^2).
+Pin Density = 0.3245.
+            = total # of pins 61 / total area 188.
+=== lastAutoLevel = 3 
+Clock gating cells determined by native netlist tracing.
+Iteration  1: Total net bbox = 0.000e+00 (0.00e+00 0.00e+00)
+              Est.  stn bbox = 0.000e+00 (0.00e+00 0.00e+00)
+              cpu = 0:00:00.0 real = 0:00:00.0 mem = 1763.4M
+Iteration  2: Total net bbox = 0.000e+00 (0.00e+00 0.00e+00)
+              Est.  stn bbox = 0.000e+00 (0.00e+00 0.00e+00)
+              cpu = 0:00:00.0 real = 0:00:00.0 mem = 1763.4M
+Iteration  3: Total net bbox = 0.000e+00 (0.00e+00 0.00e+00)
+              Est.  stn bbox = 0.000e+00 (0.00e+00 0.00e+00)
+              cpu = 0:00:00.0 real = 0:00:00.0 mem = 1764.8M
+Active setup views:
+    WC
+Iteration  4: Total net bbox = 0.000e+00 (0.00e+00 0.00e+00)
+              Est.  stn bbox = 0.000e+00 (0.00e+00 0.00e+00)
+              cpu = 0:00:00.0 real = 0:00:00.0 mem = 1764.8M
+Iteration  5: Total net bbox = 0.000e+00 (0.00e+00 0.00e+00)
+              Est.  stn bbox = 0.000e+00 (0.00e+00 0.00e+00)
+              cpu = 0:00:00.0 real = 0:00:00.0 mem = 1764.8M
+Iteration  6: Total net bbox = 2.389e+02 (1.00e+02 1.39e+02)
+              Est.  stn bbox = 2.550e+02 (1.07e+02 1.48e+02)
+              cpu = 0:00:00.1 real = 0:00:01.0 mem = 1764.8M
+*** cost = 2.389e+02 (1.00e+02 1.39e+02) (cpu for global=0:00:00.1) real=0:00:01.0***
+Info: 0 clock gating cells identified, 0 (on average) moved 0/1
+Solver runtime cpu: 0:00:00.0 real: 0:00:00.0
+Core Placement runtime cpu: 0:00:00.0 real: 0:00:01.0
+*** Scan Trace Summary (runtime: cpu: 0:00:00.0 , real: 0:00:00.0): 
+Successfully traced 1 scan chain  (total 4 scan bits).
+Found 0 hierarchical instance(s) in the file.
+*** Scan Skip Mode Summary:
+Start flexRegrouping ...
+SC-INFO: saving current scan group ...
+*** Scan Trace Summary (runtime: cpu: 0:00:00.0 , real: 0:00:00.0): 
+Successfully traced 1 scan chain  (total 4 scan bits).
+Start applying DEF ordered sections ...
+Successfully applied all DEF ordered sections.
+*** Scan Sanity Check Summary:
+*** 1 scan chain  passed sanity check.
+SC-INFO: saving current scan group ...
+*** Scan Trace Summary (runtime: cpu: 0:00:00.0 , real: 0:00:00.0): 
+Successfully traced 1 scan chain  (total 4 scan bits).
+Start applying DEF ordered sections ...
+Successfully applied all DEF ordered sections.
+*** Scan Sanity Check Summary:
+*** 1 scan chain  passed sanity check.
+*** Scan Trace Summary (runtime: cpu: 0:00:00.0 , real: 0:00:00.0): 
+Successfully traced 1 scan chain  (total 4 scan bits).
+Start applying DEF ordered sections ...
+Successfully applied all DEF ordered sections.
+*** Scan Sanity Check Summary:
+*** 1 scan chain  passed sanity check.
+Start wep ...
+*** Scan Trace Summary (runtime: cpu: 0:00:00.0 , real: 0:00:00.0): 
+Successfully traced 1 scan chain  (total 4 scan bits).
+Start applying DEF ordered sections ...
+Successfully applied all DEF ordered sections.
+*** Scan Sanity Check Summary:
+*** 1 scan chain  passed sanity check.
+Finished flexRegrouping
+*** Summary: Scan Reorder within scan chain
+Initial total scan wire length:       91.230 (floating:       60.420)
+Final   total scan wire length:       91.230 (floating:       60.420)
+Improvement:        0.000   percent  0.00 (floating improvement:        0.000   percent  0.00)
+Initial scan reorder max long connection:       20.890
+Final   scan reorder max long connection:       20.890
+Improvement:        0.000   percent  0.00
+Total net length = 2.682e+02 (1.408e+02 1.274e+02) (ext = 2.398e+02)
+*** End of ScanReorder (cpu=0:00:00.0, real=0:00:00.0, mem=1956.8M) ***
+*** Starting refinePlace (0:02:59 mem=1956.8M) ***
+Total net bbox length = 2.682e+02 (1.408e+02 1.274e+02) (ext = 1.787e+02)
+Move report: Detail placement moves 13 insts, mean move: 12.57 um, max move: 19.77 um 
+	Max move on inst (g16): (23.43, 15.96) --> (35.64, 8.40)
+	Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 1980.8MB
+Summary Report:
+Instances move: 13 (out of 13 movable)
+Instances flipped: 0
+Mean displacement: 12.57 um
+Max displacement: 19.77 um (Instance: g16) (23.43, 15.96) -> (35.64, 8.4)
+	Length: 2 sites, height: 1 rows, site name: tsm3site, cell type: INVXL
+Total net bbox length = 4.371e+02 (2.035e+02 2.335e+02) (ext = 1.291e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 1980.8MB
+*** Finished refinePlace (0:02:59 mem=1980.8M) ***
+*** End of Placement (cpu=0:00:01.2, real=0:00:02.0, mem=1788.8M) ***
+default core: bins with density > 0.750 = 100.00 % ( 1 / 1 )
+Density distribution unevenness ratio = 0.000%
+*** Free Virtual Timing Model ...(mem=1788.8M)
+Starting IO pin assignment...
+The design is not routed. Using placement based method for pin assignment.
+Completed IO pin assignment.
+**INFO: Enable pre-place timing setting for timing analysis
+Set Using Default Delay Limit as 101.
+**WARN: (IMPDC-1629):	The default delay limit was set to 101. This is less than the default of 1000 and may result in inaccurate delay calculation for nets with a fanout higher than the setting.  If needed, the default delay limit may be adjusted by running the command 'set delaycal_use_default_delay_limit'.
+Set Default Net Delay as 0 ps.
+Set Default Net Load as 0 pF. 
+**INFO: Analyzing IO path groups for slack adjustment
+Effort level <high> specified for reg2reg_tmp.411669 path_group
+AAE_INFO: opIsDesignInPostRouteState() is 0
+#################################################################################
+# Design Stage: PreRoute
+# Design Name: ring
+# Design Mode: 90nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: No SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Calculate delays in Single mode...
+Start delay calculation (fullDC) (1 T). (MEM=1769.3)
+Total number of fetched objects 18
+AAE_INFO: Total number of nets for which stage creation was skipped for all views 0
+End delay calculation. (MEM=1812.51 CPU=0:00:00.0 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=1812.51 CPU=0:00:00.0 REAL=0:00:00.0)
+**INFO: Disable pre-place timing setting for timing analysis
+Set Using Default Delay Limit as 1000.
+Set Default Net Delay as 1000 ps.
+Set Default Net Load as 0.5 pF. 
+Info: Disable timing driven in postCTS congRepair.
+
+Starting congRepair ...
+[NR-eGR] Num Prerouted Nets = 0  Num Prerouted Wires = 0
+[NR-eGR] Read 18 nets ( ignored 0 )
+[NR-eGR] There are 1 clock nets ( 0 with NDR ).
+[NR-eGR] Layer group 1: route 18 net(s) in layer range [2, 6]
+[NR-eGR] Early Global Route overflow of layer group 1: 0.00% H + 0.00% V. EstWL: 4.082400e+02um
+[NR-eGR] Overflow after Early Global Route 0.00% H + 0.00% V
+Early Global Route congestion estimation runtime: 0.01 seconds, mem = 1811.0M
+Local HotSpot Analysis: normalized max congestion hotspot area = 0.00, normalized total congestion hotspot area = 0.00 (area is in unit of 4 std-cell row bins)
+Skipped repairing congestion.
+[NR-eGR]                 Length (um)  Vias 
+[NR-eGR] ----------------------------------
+[NR-eGR]  Metal1  (1H)             0    54 
+[NR-eGR]  Metal2  (2V)           224    73 
+[NR-eGR]  Metal3  (3H)           213     7 
+[NR-eGR]  Metal4  (4V)            37     1 
+[NR-eGR]  Metal5  (5H)             0     0 
+[NR-eGR]  Metal6  (6V)             0     0 
+[NR-eGR] ----------------------------------
+[NR-eGR]          Total          474   135 
+[NR-eGR] --------------------------------------------------------------------------
+[NR-eGR] Total half perimeter of net bounding box: 416um
+[NR-eGR] Total length: 474um, number of vias: 135
+[NR-eGR] --------------------------------------------------------------------------
+[NR-eGR] Total eGR-routed clock nets wire length: 40um, number of vias: 11
+[NR-eGR] --------------------------------------------------------------------------
+Early Global Route wiring runtime: 0.03 seconds, mem = 1755.0M
+Tdgp not successfully inited but do clear! skip clearing
+End of congRepair (cpu=0:00:00.0, real=0:00:01.0)
+*** Finishing placeDesign default flow ***
+***** Total cpu  0:0:3
+***** Total real time  0:0:5
+**placeDesign ... cpu = 0: 0: 3, real = 0: 0: 5, mem = 1755.0M **
+Tdgp not successfully inited but do clear! skip clearing
+
+*** Summary of all messages that are not suppressed in this session:
+Severity  ID               Count  Summary                                  
+WARNING   IMPDC-1629           2  The default delay limit was set to %d. T...
+*** Message Summary: 2 warning(s), 0 error(s)
+
+*** placeDesign #1 [finish] : cpu/real = 0:00:02.9/0:00:05.0 (0.6), totSession cpu/real = 0:02:59.0/0:16:01.8 (0.2), mem = 1755.0M
+innovus 1> *INFO: Adding fillers to top-module.
+*INFO:   Added 4 filler insts (cell FILL4 / prefix FILLER).
+*INFO:   Added 6 filler insts (cell FILL2 / prefix FILLER).
+*INFO: Total 10 filler insts added - prefix FILLER (CPU: 0:00:00.0).
+For 10 new insts, *INFO: Filler mode add_fillers_with_drc is default true to avoid gaps, which may add fillers with violations. Please check the violations for FILLER_incr* fillers and fix them before routeDesign. Set it to false can avoid the violation but may leave gaps.
+*INFO: Second pass addFiller without DRC checking.
+*INFO: Adding fillers to top-module.
+*INFO:   Added 0 filler inst of any cell-type.
+innovus 1> *INFO: Adding fillers to top-module.
+*INFO:   Added 15 filler insts (cell FILL1 / prefix FILLER).
+*INFO: Total 15 filler insts added - prefix FILLER (CPU: 0:00:00.0).
+For 15 new insts, innovus 1> *INFO: Adding fillers to top-module.
+*INFO:   Added 0 filler inst of any cell-type.
+innovus 1> AAE DB initialization (MEM=1751.56 CPU=0:00:00.0 REAL=0:00:00.0) 
+*** timeDesign #1 [begin] : totSession cpu/real = 0:03:11.1/0:17:19.5 (0.2), mem = 1751.6M
+Setting timing_disable_library_data_to_data_checks to 'true'.
+Setting timing_disable_user_data_to_data_checks to 'true'.
+Start to check current routing status for nets...
+All nets are already routed correctly.
+End to check current routing status for nets (mem=1744.6M)
+Extraction called for design 'ring' of instances=54 and nets=21 using extraction engine 'preRoute' .
+**WARN: (IMPEXT-3530):	The process node is not set. Use the command setDesignMode -process <process node> prior to extraction for maximum accuracy and optimal automatic threshold setting.
+Type 'man IMPEXT-3530' for more detail.
+PreRoute RC Extraction called for design ring.
+RC Extraction called in multi-corner(1) mode.
+RCMode: PreRoute
+      RC Corner Indexes            0   
+Capacitance Scaling Factor   : 1.00000 
+Resistance Scaling Factor    : 1.00000 
+Clock Cap. Scaling Factor    : 1.00000 
+Clock Res. Scaling Factor    : 1.00000 
+Shrink Factor                : 1.00000
+PreRoute extraction is honoring NDR/Shielding/ExtraSpace for clock nets.
+Using capacitance table file ...
+Updating RC grid for preRoute extraction ...
+Initializing multi-corner capacitance tables ... 
+Initializing multi-corner resistance tables ...
+PreRoute RC Extraction DONE (CPU Time: 0:00:00.0  Real Time: 0:00:00.0  MEM: 1744.559M)
+Starting delay calculation for Setup views
+AAE_INFO: opIsDesignInPostRouteState() is 0
+#################################################################################
+# Design Stage: PreRoute
+# Design Name: ring
+# Design Mode: 90nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: No SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Calculate delays in Single mode...
+Start delay calculation (fullDC) (1 T). (MEM=1751.35)
+siFlow : Timing analysis mode is single, using late cdB files
+Total number of fetched objects 18
+AAE_INFO: Total number of nets for which stage creation was skipped for all views 0
+End delay calculation. (MEM=1816.18 CPU=0:00:00.0 REAL=0:00:01.0)
+End delay calculation (fullDC). (MEM=1816.18 CPU=0:00:00.1 REAL=0:00:01.0)
+*** Done Building Timing Graph (cpu=0:00:00.1 real=0:00:01.0 totSessionCpu=0:03:11 mem=1808.2M)
+
+------------------------------------------------------------------
+          timeDesign Summary
+------------------------------------------------------------------
+
+Setup views included:
+ WC 
+
++--------------------+---------+---------+---------+
+|     Setup mode     |   all   | reg2reg | default |
++--------------------+---------+---------+---------+
+|           WNS (ns):|  7.128  |  8.785  |  7.128  |
+|           TNS (ns):|  0.000  |  0.000  |  0.000  |
+|    Violating Paths:|    0    |    0    |    0    |
+|          All Paths:|   16    |    7    |   13    |
++--------------------+---------+---------+---------+
+
++----------------+-------------------------------+------------------+
+|                |              Real             |       Total      |
+|    DRVs        +------------------+------------+------------------|
+|                |  Nr nets(terms)  | Worst Vio  |  Nr nets(terms)  |
++----------------+------------------+------------+------------------+
+|   max_cap      |      0 (0)       |   0.000    |      0 (0)       |
+|   max_tran     |      0 (0)       |   0.000    |      0 (0)       |
+|   max_fanout   |      0 (0)       |     0      |      0 (0)       |
+|   max_length   |      0 (0)       |     0      |      0 (0)       |
++----------------+------------------+------------+------------------+
+
+Density: 75.000%
+       (100.000% with Fillers)
+Routing Overflow: 0.00% H and 0.00% V
+------------------------------------------------------------------
+Reported timing to dir timingReports
+Total CPU time: 0.35 sec
+Total Real time: 4.0 sec
+Total Memory Usage: 1786.59375 Mbytes
+*** timeDesign #1 [finish] : cpu/real = 0:00:00.3/0:00:03.6 (0.1), totSession cpu/real = 0:03:11.4/0:17:23.0 (0.2), mem = 1786.6M
+innovus 1> *** timeDesign #2 [begin] : totSession cpu/real = 0:03:12.3/0:17:28.3 (0.2), mem = 1793.4M
+Start to check current routing status for nets...
+All nets are already routed correctly.
+End to check current routing status for nets (mem=1771.9M)
+Starting delay calculation for Hold views
+AAE_INFO: opIsDesignInPostRouteState() is 0
+#################################################################################
+# Design Stage: PreRoute
+# Design Name: ring
+# Design Mode: 90nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: No SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Calculate delays in Single mode...
+Start delay calculation (fullDC) (1 T). (MEM=1775.64)
+Total number of fetched objects 18
+AAE_INFO: Total number of nets for which stage creation was skipped for all views 0
+End delay calculation. (MEM=1819.59 CPU=0:00:00.0 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=1819.59 CPU=0:00:00.0 REAL=0:00:00.0)
+Turning on fast DC mode.
+*** Done Building Timing Graph (cpu=0:00:00.1 real=0:00:00.0 totSessionCpu=0:03:12 mem=1819.6M)
+
+------------------------------------------------------------------
+          timeDesign Summary
+------------------------------------------------------------------
+
+Hold views included:
+ WC 
+
++--------------------+---------+---------+---------+
+|     Hold mode      |   all   | reg2reg | default |
++--------------------+---------+---------+---------+
+|           WNS (ns):|  0.008  |  0.595  |  0.008  |
+|           TNS (ns):|  0.000  |  0.000  |  0.000  |
+|    Violating Paths:|    0    |    0    |    0    |
+|          All Paths:|   16    |    7    |   13    |
++--------------------+---------+---------+---------+
+
+Density: 75.000%
+       (100.000% with Fillers)
+Routing Overflow: 0.00% H and 0.00% V
+------------------------------------------------------------------
+Reported timing to dir timingReports
+Total CPU time: 0.25 sec
+Total Real time: 0.0 sec
+Total Memory Usage: 1761.074219 Mbytes
+*** timeDesign #2 [finish] : cpu/real = 0:00:00.3/0:00:00.3 (0.9), totSession cpu/real = 0:03:12.5/0:17:28.6 (0.2), mem = 1761.1M
+innovus 1> Creating clock tree spec for modes (timing configs): const
+extract_clock_generator_skew_groups=true: create_ccopt_clock_tree_spec will generate skew groups with a name prefix of "_clock_gen" to balance clock generator connected flops with the clock generator they drive.
+Reset timing graph...
+Ignoring AAE DB Resetting ...
+Reset timing graph done.
+Ignoring AAE DB Resetting ...
+Analyzing clock structure...
+Analyzing clock structure done.
+Reset timing graph...
+Ignoring AAE DB Resetting ...
+Reset timing graph done.
+Extracting original clock gating for clk...
+  clock_tree clk contains 4 sinks and 0 clock gates.
+Extracting original clock gating for clk done.
+The skew group clk/const was created. It contains 4 sinks and 1 sources.
+Checking clock tree convergence...
+Checking clock tree convergence done.
+Clock tree timing engine global stage delay update for maxdelay:both.late...
+Turning off fast DC mode.
+Clock tree timing engine global stage delay update for maxdelay:both.late done. (took cpu=0:00:00.0 real=0:00:00.0)
+Loading  (ring)
+Loading  (ring)
+#WARNING (NRIF-91) Option setNanoRouteMode -routeTopRoutingLayer is obsolete. It will continue to work for the current release. To ensure compatibility with future releases, use option setDesignMode -topRoutingLayer instead.
+#WARNING (NRIF-90) Option setNanoRouteMode -routeBottomRoutingLayer is obsolete. It will continue to work for the current release. To ensure compatibility with future releases, use option setDesignMode -bottomRoutingLayer instead.
+#routeDesign: cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1521.52 (MB), peak = 1603.20 (MB)
+AAE_INFO: Pre Route call back at the beginning of routeDesign
+#**INFO: setDesignMode -flowEffort standard
+#**INFO: setDesignMode -powerEffort none
+#WARNING (NRIG-96) Selected single pass global detail route "-globalDetail". Clock eco and post optimizations will not be run. See "man NRIG-96" for more details.
+**INFO: User settings:
+setNanoRouteMode -drouteEndIteration           1
+setNanoRouteMode -droutePostRouteSpreadWire    1
+setNanoRouteMode -extractThirdPartyCompatible  false
+setNanoRouteMode -routeBottomRoutingLayer      1
+setNanoRouteMode -routeTopRoutingLayer         6
+setNanoRouteMode -routeWithSiDriven            true
+setNanoRouteMode -routeWithTimingDriven        true
+setNanoRouteMode -timingEngine                 {}
+setExtractRCMode -engine                       preRoute
+setDelayCalMode -enable_high_fanout            true
+setDelayCalMode -engine                        aae
+setDelayCalMode -ignoreNetLoad                 false
+setDelayCalMode -socv_accuracy_mode            low
+setSIMode -separate_delta_delay_on_data        true
+
+#**INFO: multi-cut via swapping will not be performed after routing.
+#**INFO: All auto set options tuned by routeDesign will be restored to their original settings on command completion.
+Begin checking placement ... (start mem=1760.8M, init mem=1760.8M)
+*info: Placed = 54             (Fixed = 16)
+*info: Unplaced = 0           
+Placement Density:100.00%(572/572)
+Placement Density (including fixed std cells):100.00%(625/625)
+Finished checkPlace (total: cpu=0:00:00.0, real=0:00:00.0; vio checks: cpu=0:00:00.0, real=0:00:00.0; mem=1760.8M)
+#WARNING (NRIG-87) Timing file "" not found, resetting timing engine to default for this session.
+
+changeUseClockNetStatus Option :  -noFixedNetWires 
+*** Changed status on (0) nets in Clock.
+*** End changeUseClockNetStatus (cpu=0:00:00.0, real=0:00:00.0, mem=1760.8M) ***
+
+globalDetailRoute
+
+#Start globalDetailRoute on Thu Sep 11 13:42:14 2025
+#
+#Generating timing data, please wait...
+#18 total nets, 18 already routed, 18 will ignore in trialRoute
+**WARN: (IMPPSP-1003):	Found use of 'setRouteMode -earlyGlobalMaxRouteLayer'. This will continue to work in this release; however, it is recommended to use 'setDesignMode -topRoutingLayer' instead.
+**WARN: (IMPPSP-1003):	Found use of 'setRouteMode -earlyGlobalMinRouteLayer'. This will continue to work in this release; however, it is recommended to use 'setDesignMode -bottomRoutingLayer' instead.
+**WARN: (IMPPSP-1003):	Found use of 'setRouteMode -earlyGlobalMinRouteLayer'. This will continue to work in this release; however, it is recommended to use 'setDesignMode -bottomRoutingLayer' instead.
+**WARN: (IMPPSP-1003):	Found use of 'setRouteMode -earlyGlobalMaxRouteLayer'. This will continue to work in this release; however, it is recommended to use 'setDesignMode -topRoutingLayer' instead.
+**WARN: (IMPEXT-3530):	The process node is not set. Use the command setDesignMode -process <process node> prior to extraction for maximum accuracy and optimal automatic threshold setting.
+#Reporting timing...
+###############################################################
+#  Generated by:      Cadence Innovus 21.15-s110_1
+#  OS:                Linux x86_64(Host ID CadenceServer)
+#  Generated on:      Thu Sep 11 13:42:15 2025
+#  Design:            ring
+#  Command:           routeDesign -globalDetail
+###############################################################
+#Normalized TNS: 0.000 -> 0.000, r2r 0.000 -> 0.000, unit 1000.000, clk period 10.000 (ns)
+#Stage 1: cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1568.51 (MB), peak = 1603.20 (MB)
+#Library Standard Delay: 28.10ps
+#Slack threshold: 56.20ps
+#*** Analyzed 0 timing critical paths, and collected 0.
+#Stage 2: cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1568.69 (MB), peak = 1603.20 (MB)
+#Stage 3: cpu time = 00:00:01, elapsed time = 00:00:01, memory = 1576.28 (MB), peak = 1603.20 (MB)
+#Default setup view is reset to WC.
+#Stage 4: cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1576.28 (MB), peak = 1603.20 (MB)
+#Current view: WC 
+#Current enabled view: WC 
+#Generating timing data took: cpu time = 00:00:01, elapsed time = 00:00:01, memory = 1575.52 (MB), peak = 1603.20 (MB)
+#Done generating timing data.
+#WARNING (NRIG-1303) The congestion map does not match the GCELL grid. Clearing the map.
+#Invoke dbWirePreImport deleteTR=1 convert_unrouted=0 selected_only=0 (nr_selected_net=0)
+#num needed restored net=0
+#need_extraction net=0 (total=21)
+#NanoRoute Version 21.15-s110_1 NR220912-2004/21_15-UB
+#Start routing data preparation on Thu Sep 11 13:42:16 2025
+#
+#Minimum voltage of a net in the design = 0.000.
+#Maximum voltage of a net in the design = 0.900.
+#Voltage range [0.000 - 0.900] has 19 nets.
+#Voltage range [0.900 - 0.900] has 1 net.
+#Voltage range [0.000 - 0.000] has 1 net.
+#Build and mark too close pins for the same net.
+#Rebuild pin access data for design.
+#Initial pin access analysis.
+#Detail pin access analysis.
+# Metal1       H   Track-Pitch = 0.56000    Line-2-Via Pitch = 0.48500
+# Metal2       V   Track-Pitch = 0.66000    Line-2-Via Pitch = 0.56000
+# Metal3       H   Track-Pitch = 0.56000    Line-2-Via Pitch = 0.56000
+# Metal4       V   Track-Pitch = 0.66000    Line-2-Via Pitch = 0.56000
+# Metal5       H   Track-Pitch = 0.56000    Line-2-Via Pitch = 0.56000
+# Metal6       V   Track-Pitch = 0.99000    Line-2-Via Pitch = 0.95000
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1577.36 (MB), peak = 1614.16 (MB)
+#Regenerating Ggrids automatically.
+#Auto generating G-grids with size=15 tracks, using layer Metal3's pitch = 0.56000.
+#Using automatically generated G-grids.
+#(check_and_prepare_match_target_file) no match_target_file in constraint. quit
+#Done routing data preparation.
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1580.68 (MB), peak = 1614.16 (MB)
+#
+#Summary of active signal nets routing constraints set by OPT:
+#	preferred routing layers      : 0
+#	preferred routing layer effort: 0
+#	preferred extra space         : 0
+#	preferred multi-cut via       : 0
+#	avoid detour                  : 0
+#	expansion ratio               : 0
+#	net priority                  : 0
+#	s2s control                   : 0
+#	avoid chaining                : 0
+#	inst-based stacking via       : 0
+#
+#Summary of active signal nets routing constraints set by USER:
+#	preferred routing layers      : 0
+#	preferred routing layer effort     : 0
+#	preferred extra space              : 0
+#	preferred multi-cut via            : 0
+#	avoid detour                       : 0
+#	net weight                         : 0
+#	avoid chaining                     : 0
+#	cell-based stacking via (required) : 0
+#	cell-based stacking via (optional) : 0
+#
+#Start timing driven prevention iteration...
+#
+#----------------------------------------------------
+# Summary of active signal nets routing constraints
+#+--------------------------+-----------+
+#+--------------------------+-----------+
+#
+#----------------------------------------------------
+#Done timing-driven prevention
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1580.68 (MB), peak = 1614.16 (MB)
+#Total number of trivial nets (e.g. < 2 pins) = 3 (skipped).
+#Total number of routable nets = 18.
+#Total number of nets in the design = 21.
+#18 routable nets do not have any wires.
+#18 nets will be global routed.
+#
+#Finished routing data preparation on Thu Sep 11 13:42:16 2025
+#
+#Cpu time = 00:00:00
+#Elapsed time = 00:00:00
+#Increased memory = 0.00 (MB)
+#Total memory = 1580.68 (MB)
+#Peak memory = 1614.16 (MB)
+#
+#
+#Start global routing on Thu Sep 11 13:42:16 2025
+#
+#
+#Start global routing initialization on Thu Sep 11 13:42:16 2025
+#
+#Number of eco nets is 0
+#
+#Start global routing data preparation on Thu Sep 11 13:42:16 2025
+#
+#Start routing resource analysis on Thu Sep 11 13:42:16 2025
+#
+#Routing resource analysis is done on Thu Sep 11 13:42:16 2025
+#
+#  Resource Analysis:
+#
+#               Routing  #Avail      #Track     #Total     %Gcell
+#  Layer      Direction   Track     Blocked      Gcell    Blocked
+#  --------------------------------------------------------------
+#  Metal1         H          39          27          24    25.00%
+#  Metal2         V          60          13          24     0.00%
+#  Metal3         H          61           5          24     0.00%
+#  Metal4         V          61          12          24     0.00%
+#  Metal5         H          22          44          24    16.67%
+#  Metal6         V          13          35          24    25.00%
+#  --------------------------------------------------------------
+#  Total                    259      36.27%         144    11.11%
+#
+#
+#
+#
+#Global routing data preparation is done on Thu Sep 11 13:42:16 2025
+#
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1580.68 (MB), peak = 1614.16 (MB)
+#
+#
+#Global routing initialization is done on Thu Sep 11 13:42:16 2025
+#
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1580.68 (MB), peak = 1614.16 (MB)
+#
+#Skip 1/2 round for no nets in the round...
+#Route nets in 2/2 round...
+#start global routing iteration 1...
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1583.78 (MB), peak = 1614.16 (MB)
+#
+#start global routing iteration 2...
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1583.78 (MB), peak = 1614.16 (MB)
+#
+#
+#Total number of trivial nets (e.g. < 2 pins) = 3 (skipped).
+#Total number of routable nets = 18.
+#Total number of nets in the design = 21.
+#
+#18 routable nets have routed wires.
+#
+#Routed nets constraints summary:
+#-----------------------------
+#        Rules   Unconstrained  
+#-----------------------------
+#      Default              18  
+#-----------------------------
+#        Total              18  
+#-----------------------------
+#
+#Routing constraints summary of the whole design:
+#-----------------------------
+#        Rules   Unconstrained  
+#-----------------------------
+#      Default              18  
+#-----------------------------
+#        Total              18  
+#-----------------------------
+#
+#
+#  Congestion Analysis: (blocked Gcells are excluded)
+#
+#                 OverCon          
+#                  #Gcell    %Gcell
+#     Layer           (1)   OverCon
+#  --------------------------------
+#  Metal1        0(0.00%)   (0.00%)
+#  Metal2        1(4.17%)   (4.17%)
+#  Metal3        0(0.00%)   (0.00%)
+#  Metal4        0(0.00%)   (0.00%)
+#  Metal5        0(0.00%)   (0.00%)
+#  Metal6        0(0.00%)   (0.00%)
+#  --------------------------------
+#     Total      1(0.71%)   (0.71%)
+#
+#  The worst congested Gcell overcon (routing demand over resource in number of tracks) = 1
+#  Overflow after GR: 0.00% H + 0.71% V
+#
+#Hotspot report including placement blocked areas
+[hotspot] +----------------+-------------------+-------------------+-------------------------------------+
+[hotspot] |      layer     |    max hotspot    |   total hotspot   |            hotspot bbox             |
+[hotspot] +----------------+-------------------+-------------------+-------------------------------------+
+[hotspot] |   Metal1(H)    |              0.00 |              0.00 |   (none)                            |
+[hotspot] |   Metal2(V)    |              0.00 |              0.00 |   (none)                            |
+[hotspot] |   Metal3(H)    |              0.00 |              0.00 |   (none)                            |
+[hotspot] |   Metal4(V)    |              0.00 |              0.00 |   (none)                            |
+[hotspot] |   Metal5(H)    |              0.00 |              0.00 |   (none)                            |
+[hotspot] |   Metal6(V)    |              0.00 |              0.00 |   (none)                            |
+[hotspot] +----------------+-------------------+-------------------+-------------------------------------+
+[hotspot] |      worst     |              0.00 |              0.00 |                                     |
+[hotspot] +----------------+-------------------+-------------------+-------------------------------------+
+[hotspot] |   all layers   |              0.00 |              0.00 |                                     |
+[hotspot] +----------------+-------------------+-------------------+-------------------------------------+
+Local HotSpot Analysis (blockage included) (3d): normalized congestion max/total hotspot area = 0.00/0.00 (area is in unit of 4 std-cell row bins)
+#Complete Global Routing.
+#Total wire length = 394 um.
+#Total half perimeter of net bounding box = 448 um.
+#Total wire length on LAYER Metal1 = 0 um.
+#Total wire length on LAYER Metal2 = 234 um.
+#Total wire length on LAYER Metal3 = 142 um.
+#Total wire length on LAYER Metal4 = 10 um.
+#Total wire length on LAYER Metal5 = 8 um.
+#Total wire length on LAYER Metal6 = 0 um.
+#Total number of vias = 81
+#Up-Via Summary (total 81):
+#           
+#-----------------------
+# Metal1             54
+# Metal2             24
+# Metal3              2
+# Metal4              1
+#-----------------------
+#                    81 
+#
+#Total number of involved regular nets 5
+#Maximum src to sink distance  45.6
+#Average of max src_to_sink distance  34.3
+#Average of ave src_to_sink distance  25.9
+#Max overcon = 1 tracks.
+#Total overcon = 0.71%.
+#Worst layer Gcell overcon rate = 0.00%.
+#
+#Global routing statistics:
+#Cpu time = 00:00:00
+#Elapsed time = 00:00:00
+#Increased memory = 3.33 (MB)
+#Total memory = 1584.01 (MB)
+#Peak memory = 1614.16 (MB)
+#
+#Finished global routing on Thu Sep 11 13:42:16 2025
+#
+#
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1584.01 (MB), peak = 1614.16 (MB)
+#Start Track Assignment.
+#Done with 15 horizontal wires in 1 hboxes and 26 vertical wires in 1 hboxes.
+#Done with 4 horizontal wires in 1 hboxes and 5 vertical wires in 1 hboxes.
+#Done with 1 horizontal wires in 1 hboxes and 1 vertical wires in 1 hboxes.
+#
+#Track assignment summary:
+# layer   (wire length)   (overlap)     (long ovlp)	(with obs/pg/clk)  
+#------------------------------------------------------------------------
+# Metal1         0.00 	  0.00%  	  0.00% 	  0.00%
+# Metal2       243.34 	  0.12%  	  0.00% 	  0.00%
+# Metal3       123.92 	  0.00%  	  0.00% 	  0.00%
+# Metal4        10.92 	  0.00%  	  0.00% 	  0.00%
+# Metal5         8.71 	  0.00%  	  0.00% 	  0.00%
+# Metal6         0.00 	  0.00%  	  0.00% 	  0.00%
+#------------------------------------------------------------------------
+# All         386.88  	  0.07% 	  0.00% 	  0.00%
+#Complete Track Assignment.
+#Total wire length = 376 um.
+#Total half perimeter of net bounding box = 448 um.
+#Total wire length on LAYER Metal1 = 0 um.
+#Total wire length on LAYER Metal2 = 237 um.
+#Total wire length on LAYER Metal3 = 120 um.
+#Total wire length on LAYER Metal4 = 11 um.
+#Total wire length on LAYER Metal5 = 8 um.
+#Total wire length on LAYER Metal6 = 0 um.
+#Total number of vias = 81
+#Up-Via Summary (total 81):
+#           
+#-----------------------
+# Metal1             54
+# Metal2             24
+# Metal3              2
+# Metal4              1
+#-----------------------
+#                    81 
+#
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1584.66 (MB), peak = 1614.16 (MB)
+#
+#Start post global route fixing for timing critical nets ...
+#
+#* Updating design timing data...
+#Extracting RC...
+Un-suppress "**WARN ..." messages.
+#
+#Start tQuantus RC extraction...
+#Finish check_net_pin_list step Enter extract_rc_after_routing
+#Extract in track assign mode
+#Start building rc corner(s)...
+#Number of RC Corner = 1
+#Corner RC /home/install/FOUNDRY/digital/180nm/dig/qrc/t018s6mm.tch 25.000000 (real) 
+#METAL_1 -> Metal1 (1)
+#METAL_2 -> Metal2 (2)
+#METAL_3 -> Metal3 (3)
+#METAL_4 -> Metal4 (4)
+#METAL_5 -> Metal5 (5)
+#METAL_6 -> Metal6 (6)
+#SADV_On
+# Corner(s) : 
+#RC [25.00]
+# Corner id: 0
+# Layout Scale: 1.000000
+# Has Metal Fill model: yes
+# Temperature was set
+# Temperature : 25.000000
+# Ref. Temp   : 25.000000
+#SADV_Off
+#total pattern=56 [6, 147]
+#Generating the tQuantus model file automatically.
+#num_tile=4440 avg_aspect_ratio=1.036434 
+#Vertical num_row 23 per_row= 192 halo= 92000 
+#hor_num_col = 87 final aspect_ratio= 0.493054
+#Build RC corners: cpu time = 00:00:05, elapsed time = 00:00:06, memory = 1518.81 (MB), peak = 1653.16 (MB)
+#Finish check_net_pin_list step Enter extract
+#Start init net ripin tree building
+#Finish init net ripin tree building
+#Cpu time = 00:00:00
+#Elapsed time = 00:00:00
+#Increased memory = 0.00 (MB)
+#Total memory = 1522.98 (MB)
+#Peak memory = 1653.16 (MB)
+#begin processing metal fill model file
+#end processing metal fill model file
+#
+#Start Post Track Assignment Wire Spread.
+#Done with 3 horizontal wires in 1 hboxes and 4 vertical wires in 1 hboxes.
+#Complete Post Track Assignment Wire Spread.
+#
+#Length limit = 200 pitches
+#opt mode = 2
+#Finish check_net_pin_list step Fix net pin list
+#Start generate extraction boxes.
+#
+#Extract using 30 x 30 Hboxes
+#2x2 initial hboxes
+#Use area based hbox pruning.
+#0/0 hboxes pruned.
+#Complete generating extraction boxes.
+#Extract 1 hboxes with single thread on machine with  Core_i5 3.00GHz 6144KB Cache 4CPU...
+#Process 0 special clock nets for rc extraction
+#Total 18 nets were built. 0 nodes added to break long wires. 0 net(s) have incomplete routes.
+#Run Statistics for Extraction:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =     3.55 (MB), total memory =  1526.85 (MB), peak memory =  1653.16 (MB)
+#
+#Scale RC for track assignment: res 1.000000; cap 1.000000; clk res 1.000000; clk cap 1.000000, xcap 1.000000
+#Simplify RC tree: cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1526.98 (MB), peak = 1653.16 (MB)
+#RC Statistics: 66 Res, 39 Ground Cap, 2 XCap (Edge to Edge)
+#RC V/H edge ratio: 0.47, Avg V/H Edge Length: 3557.11 (45), Avg L-Edge Length: 25527.14 (7)
+#Register nets and terms for rcdb /tmp/innovus_temp_411669_CadenceServer_students_H2SiRo/nr411669_CAvRsS.rcdb.d
+#Finish registering nets and terms for rcdb.
+#Start writing RC data.
+#Finish writing RC data
+#Finish writing rcdb with 103 nodes, 85 edges, and 4 xcaps
+#0 inserted nodes are removed
+#Remove Post Track Assignment Wire Spread
+Restoring parasitic data from file '/tmp/innovus_temp_411669_CadenceServer_students_H2SiRo/nr411669_CAvRsS.rcdb.d' ...
+Reading RCDB with compressed RC data.
+Reading RCDB with compressed RC data.
+Begin read_parasitics... (cpu: 0:00:00.0 real: 0:00:00.0 mem: 1977.504M)
+Following multi-corner parasitics specified:
+	/tmp/innovus_temp_411669_CadenceServer_students_H2SiRo/nr411669_CAvRsS.rcdb.d (rcdb)
+Reading RCDB with compressed RC data.
+		Cell ring has rcdb /tmp/innovus_temp_411669_CadenceServer_students_H2SiRo/nr411669_CAvRsS.rcdb.d specified
+Cell ring, hinst 
+Reading RCDB with compressed RC data.
+Done read_parasitics... (cpu: 0:00:00.4 real: 0:00:00.0 mem: 1953.504M)
+#
+#Restore RCDB.
+#Remove Post Track Assignment Wire Spread
+#
+#Complete tQuantus RC extraction.
+#Cpu time = 00:00:06
+#Elapsed time = 00:00:07
+#Increased memory = -54.91 (MB)
+#Total memory = 1529.74 (MB)
+#Peak memory = 1653.16 (MB)
+#
+Un-suppress "**WARN ..." messages.
+#RC Extraction Completed...
+AAE_INFO: switching -siAware from false to true ...
+AAE_INFO: The setting is changed from false to true in setDelayCalMode -SIAware
+#Reporting timing...
+###############################################################
+#  Generated by:      Cadence Innovus 21.15-s110_1
+#  OS:                Linux x86_64(Host ID CadenceServer)
+#  Generated on:      Thu Sep 11 13:42:24 2025
+#  Design:            ring
+#  Command:           routeDesign -globalDetail
+###############################################################
+#Normalized TNS: 0.000 -> 0.000, r2r 0.000 -> 0.000, unit 1000.000, clk period 10.000 (ns)
+#Stage 1: cpu time = 00:00:00, elapsed time = 00:00:01, memory = 1531.22 (MB), peak = 1653.16 (MB)
+#Library Standard Delay: 28.10ps
+#Slack threshold: 0.00ps
+#*** Analyzed 0 timing critical paths, and collected 0.
+#Stage 2: cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1531.99 (MB), peak = 1653.16 (MB)
+#Stage 3: cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1532.67 (MB), peak = 1653.16 (MB)
+Worst slack reported in the design = 7.012589 (late)
+
+*** writeDesignTiming (0:00:00.0) ***
+#Stage 4: cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1533.16 (MB), peak = 1653.16 (MB)
+Un-suppress "**WARN ..." messages.
+#Number of victim nets: 0
+#Number of aggressor nets: 0
+#Number of weak nets: 0
+#Number of critical nets: 0
+#	level 1 [   0.0, -1000.0]: 0 nets
+#	level 2 [   0.0, -1000.0]: 0 nets
+#	level 3 [   0.0, -1000.0]: 0 nets
+#Total number of nets: 18
+#Total number of significant detoured timing critical nets is 0
+#Total number of selected detoured timing critical nets is 0
+#
+#----------------------------------------------------
+# Summary of active signal nets routing constraints
+#+--------------------------+-----------+
+#+--------------------------+-----------+
+#
+#----------------------------------------------------
+Current (total cpu=0:03:38, real=0:19:09, peak res=1653.2M, current mem=1460.9M)
+ring
+**WARN: (IMPCTE-290):	Could not locate cell INVX1 in any library for view WC.
+Type 'man IMPCTE-290' for more detail.
+**WARN: (IMPCTE-288):	Could not locate the library tsmc18.
+**WARN: (IMPCTE-289):	set_driving_cell :  Use the cell in library slow.
+**WARN: (IMPCTE-290):	Could not locate cell INVX1 in any library for view WC.
+Type 'man IMPCTE-290' for more detail.
+**WARN: (IMPCTE-288):	Could not locate the library tsmc18.
+**WARN: (IMPCTE-289):	set_driving_cell :  Use the cell in library slow.
+**WARN: (IMPCTE-290):	Could not locate cell INVX1 in any library for view WC.
+Type 'man IMPCTE-290' for more detail.
+**WARN: (IMPCTE-288):	Could not locate the library tsmc18.
+**WARN: (IMPCTE-289):	set_driving_cell :  Use the cell in library slow.
+**WARN: (IMPCTE-290):	Could not locate cell INVX1 in any library for view WC.
+Type 'man IMPCTE-290' for more detail.
+**WARN: (IMPCTE-288):	Could not locate the library tsmc18.
+**WARN: (IMPCTE-289):	set_driving_cell :  Use the cell in library slow.
+**WARN: (IMPCTE-290):	Could not locate cell INVX1 in any library for view WC.
+Type 'man IMPCTE-290' for more detail.
+**WARN: (IMPCTE-288):	Could not locate the library tsmc18.
+**WARN: (IMPCTE-289):	set_driving_cell :  Use the cell in library slow.
+**WARN: (IMPCTE-290):	Could not locate cell INVX1 in any library for view WC.
+Type 'man IMPCTE-290' for more detail.
+**WARN: (IMPCTE-288):	Could not locate the library tsmc18.
+**WARN: (IMPCTE-289):	set_driving_cell :  Use the cell in library slow.
+**WARN: (IMPCTE-290):	Could not locate cell INVX1 in any library for view WC.
+Type 'man IMPCTE-290' for more detail.
+**WARN: (IMPCTE-288):	Could not locate the library tsmc18.
+**WARN: (IMPCTE-289):	set_driving_cell :  Use the cell in library slow.
+**WARN: (IMPCTE-290):	Could not locate cell INVX1 in any library for view WC.
+Type 'man IMPCTE-290' for more detail.
+**WARN: (IMPCTE-288):	Could not locate the library tsmc18.
+**WARN: (IMPCTE-289):	set_driving_cell :  Use the cell in library slow.
+Ending "Constraint file reading stats" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1473.8M, current mem=1473.8M)
+Current (total cpu=0:03:38, real=0:19:09, peak res=1653.2M, current mem=1473.8M)
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1473.80 (MB), peak = 1653.16 (MB)
+#* Importing design timing data...
+#Number of victim nets: 0
+#Number of aggressor nets: 0
+#Number of weak nets: 0
+#Number of critical nets: 0
+#	level 1 [   0.0, -1000.0]: 0 nets
+#	level 2 [   0.0, -1000.0]: 0 nets
+#	level 3 [   0.0, -1000.0]: 0 nets
+#Total number of nets: 18
+#
+#timing driven effort level: 3
+#Start Track Assignment With Timing Driven.
+#Done with 0 horizontal wires in 1 hboxes and 0 vertical wires in 1 hboxes.
+#Done with 0 horizontal wires in 1 hboxes and 0 vertical wires in 1 hboxes.
+#Done with 1 horizontal wires in 1 hboxes and 1 vertical wires in 1 hboxes.
+#
+#Track assignment summary:
+# layer   (wire length)   (overlap)     (long ovlp)	(with obs/pg/clk)  
+#------------------------------------------------------------------------
+# Metal1         0.00 	  0.00%  	  0.00% 	  0.00%
+# Metal2       239.42 	  0.12%  	  0.00% 	  0.00%
+# Metal3       123.92 	  0.00%  	  0.00% 	  0.00%
+# Metal4        10.92 	  0.00%  	  0.00% 	  0.00%
+# Metal5         8.71 	  0.00%  	  0.00% 	  0.00%
+# Metal6         0.00 	  0.00%  	  0.00% 	  0.00%
+#------------------------------------------------------------------------
+# All         382.96  	  0.07% 	  0.00% 	  0.00%
+#Complete Track Assignment With Timing Driven.
+#Total wire length = 372 um.
+#Total half perimeter of net bounding box = 448 um.
+#Total wire length on LAYER Metal1 = 0 um.
+#Total wire length on LAYER Metal2 = 233 um.
+#Total wire length on LAYER Metal3 = 120 um.
+#Total wire length on LAYER Metal4 = 11 um.
+#Total wire length on LAYER Metal5 = 8 um.
+#Total wire length on LAYER Metal6 = 0 um.
+#Total number of vias = 81
+#Up-Via Summary (total 81):
+#           
+#-----------------------
+# Metal1             54
+# Metal2             24
+# Metal3              2
+# Metal4              1
+#-----------------------
+#                    81 
+#
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1473.99 (MB), peak = 1653.16 (MB)
+#
+#Routing data preparation, pin analysis, global routing and track assignment statistics:
+#Cpu time = 00:00:07
+#Elapsed time = 00:00:09
+#Increased memory = -103.21 (MB)
+#Total memory = 1473.99 (MB)
+#Peak memory = 1653.16 (MB)
+#Start reading timing information from file .timing_file_411669.tif.gz ...
+#Read in timing information for 10 ports, 13 instances from timing file .timing_file_411669.tif.gz.
+#
+#Start Detail Routing..
+#start initial detail routing ...
+#   number of violations = 0
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1478.15 (MB), peak = 1653.16 (MB)
+#Complete Detail Routing.
+#Total wire length = 497 um.
+#Total half perimeter of net bounding box = 448 um.
+#Total wire length on LAYER Metal1 = 49 um.
+#Total wire length on LAYER Metal2 = 277 um.
+#Total wire length on LAYER Metal3 = 130 um.
+#Total wire length on LAYER Metal4 = 39 um.
+#Total wire length on LAYER Metal5 = 2 um.
+#Total wire length on LAYER Metal6 = 0 um.
+#Total number of vias = 95
+#Up-Via Summary (total 95):
+#           
+#-----------------------
+# Metal1             61
+# Metal2             28
+# Metal3              5
+# Metal4              1
+#-----------------------
+#                    95 
+#
+#Total number of DRC violations = 0
+#Cpu time = 00:00:00
+#Elapsed time = 00:00:00
+#Increased memory = 4.16 (MB)
+#Total memory = 1478.15 (MB)
+#Peak memory = 1653.16 (MB)
+#
+#Start Post Route wire spreading..
+#
+#Start DRC checking..
+#   number of violations = 0
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1478.18 (MB), peak = 1653.16 (MB)
+#CELL_VIEW ring,init has no DRC violation.
+#Total number of DRC violations = 0
+#Total number of process antenna violations = 0
+#Total number of net violated process antenna rule = 0
+#
+#Start data preparation for wire spreading...
+#
+#Data preparation is done on Thu Sep 11 13:42:25 2025
+#
+#
+#Start Post Route Wire Spread.
+#Done with 2 horizontal wires in 1 hboxes and 2 vertical wires in 1 hboxes.
+#Complete Post Route Wire Spread.
+#
+#Total wire length = 504 um.
+#Total half perimeter of net bounding box = 448 um.
+#Total wire length on LAYER Metal1 = 52 um.
+#Total wire length on LAYER Metal2 = 281 um.
+#Total wire length on LAYER Metal3 = 130 um.
+#Total wire length on LAYER Metal4 = 39 um.
+#Total wire length on LAYER Metal5 = 2 um.
+#Total wire length on LAYER Metal6 = 0 um.
+#Total number of vias = 95
+#Up-Via Summary (total 95):
+#           
+#-----------------------
+# Metal1             61
+# Metal2             28
+# Metal3              5
+# Metal4              1
+#-----------------------
+#                    95 
+#
+#
+#Start DRC checking..
+#   number of violations = 0
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1477.51 (MB), peak = 1653.16 (MB)
+#CELL_VIEW ring,init has no DRC violation.
+#Total number of DRC violations = 0
+#Total number of process antenna violations = 0
+#Total number of net violated process antenna rule = 0
+#   number of violations = 0
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1477.51 (MB), peak = 1653.16 (MB)
+#CELL_VIEW ring,init has no DRC violation.
+#Total number of DRC violations = 0
+#Total number of process antenna violations = 0
+#Total number of net violated process antenna rule = 0
+#Post Route wire spread is done.
+#Total wire length = 504 um.
+#Total half perimeter of net bounding box = 448 um.
+#Total wire length on LAYER Metal1 = 52 um.
+#Total wire length on LAYER Metal2 = 281 um.
+#Total wire length on LAYER Metal3 = 130 um.
+#Total wire length on LAYER Metal4 = 39 um.
+#Total wire length on LAYER Metal5 = 2 um.
+#Total wire length on LAYER Metal6 = 0 um.
+#Total number of vias = 95
+#Up-Via Summary (total 95):
+#           
+#-----------------------
+# Metal1             61
+# Metal2             28
+# Metal3              5
+# Metal4              1
+#-----------------------
+#                    95 
+#
+#detailRoute Statistics:
+#Cpu time = 00:00:00
+#Elapsed time = 00:00:00
+#Increased memory = 3.52 (MB)
+#Total memory = 1477.51 (MB)
+#Peak memory = 1653.16 (MB)
+#	no debugging net set
+#
+#globalDetailRoute statistics:
+#Cpu time = 00:00:08
+#Elapsed time = 00:00:10
+#Increased memory = -51.05 (MB)
+#Total memory = 1481.57 (MB)
+#Peak memory = 1653.16 (MB)
+#Number of warnings = 2
+#Total number of warnings = 6
+#Number of fails = 0
+#Total number of fails = 0
+#Complete globalDetailRoute on Thu Sep 11 13:42:25 2025
+#
+#Default setup view is reset to WC.
+#Default setup view is reset to WC.
+AAE_INFO: Post Route call back at the end of routeDesign
+#routeDesign: cpu time = 00:00:08, elapsed time = 00:00:11, memory = 1474.73 (MB), peak = 1653.16 (MB)
+
+*** Summary of all messages that are not suppressed in this session:
+Severity  ID               Count  Summary                                  
+WARNING   IMPEXT-3530          1  The process node is not set. Use the com...
+WARNING   IMPCTE-288           8  Could not locate the library %s.         
+WARNING   IMPCTE-289           8  set_driving_cell : %s Use the cell in li...
+WARNING   IMPCTE-290           8  Could not locate cell %s in any library ...
+WARNING   IMPPSP-1003          4  Found use of '%s'. This will continue to...
+WARNING   GLOBAL-100           2  Global '%s' has become obsolete. It will...
+WARNING   TCLCMD-1403          1  '%s'                                     
+*** Message Summary: 32 warning(s), 0 error(s)
+
+innovus 1> Switching SI Aware to true by default in postroute mode   
+AAE_INFO: switching -siAware from false to true ...
+AAE_INFO: The setting is changed from false to true in setDelayCalMode -SIAware
+
+**ERROR: (IMPOPT-7027):	The analysis mode needs to be set to 'OCV' in post route stage for post route timing & optimization. To avoid this message & allow post route steps to proceed set 'setAnalysisMode -analysisType onChipVariation'. It is also recommended to set '-cppr both' alongside this to remove clock re-convergence pessimism for both setup and hold modes.
+
+innovus 1> 
+**ERROR: (IMPOPT-7027):	The analysis mode needs to be set to 'OCV' in post route stage for post route timing & optimization. To avoid this message & allow post route steps to proceed set 'setAnalysisMode -analysisType onChipVariation'. It is also recommended to set '-cppr both' alongside this to remove clock re-convergence pessimism for both setup and hold modes.
+
+innovus 1> AAE_INFO: opIsDesignInPostRouteState() is 1
+AAE_INFO: deleting AAE DB due to opIsDesignInPostRouteState() is changed ...
+AAE DB initialization (MEM=1873.54 CPU=0:00:00.0 REAL=0:00:00.0) 
+AAE_INFO: resetNetProps viewIdx 0 
+Starting SI iteration 1 using Infinite Timing Windows
+#################################################################################
+# Design Stage: PostRoute
+# Design Name: ring
+# Design Mode: 90nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: No SPEF/RCDB 
+# Signoff Settings: SI On 
+#################################################################################
+Extraction called for design 'ring' of instances=54 and nets=21 using extraction engine 'preRoute' .
+**WARN: (IMPEXT-3530):	The process node is not set. Use the command setDesignMode -process <process node> prior to extraction for maximum accuracy and optimal automatic threshold setting.
+Type 'man IMPEXT-3530' for more detail.
+PreRoute RC Extraction called for design ring.
+RC Extraction called in multi-corner(1) mode.
+RCMode: PreRoute
+      RC Corner Indexes            0   
+Capacitance Scaling Factor   : 1.00000 
+Resistance Scaling Factor    : 1.00000 
+Clock Cap. Scaling Factor    : 1.00000 
+Clock Res. Scaling Factor    : 1.00000 
+Shrink Factor                : 1.00000
+PreRoute extraction is honoring NDR/Shielding/ExtraSpace for clock nets.
+Using capacitance table file ...
+Updating RC grid for preRoute extraction ...
+Initializing multi-corner capacitance tables ... 
+Initializing multi-corner resistance tables ...
+PreRoute RC Extraction DONE (CPU Time: 0:00:00.0  Real Time: 0:00:00.0  MEM: 1866.539M)
+AAE_INFO: 1 threads acquired from CTE.
+Calculate delays in Single mode...
+Start delay calculation (fullDC) (1 T). (MEM=1876.58)
+**WARN: (IMPESI-2017):	There is no coupling capacitance found in the design. Use 'setDelayCalMode -siAware false' to perform base delay analysis. SI analysis requires the parasitics database to contain coupling capacitance. To perform SI analysis, use 'setExtractRCMode -coupled true' prior to extraction or load a SPEF with coupling capacitance and re-run. If the design is small and does not have any coupling, this message can be ignored.
+siFlow : Timing analysis mode is single, using late cdB files
+siFlow : Timing analysis mode is single, using late cdB files
+Total number of fetched objects 18
+AAE_INFO: Total number of nets for which stage creation was skipped for all views 0
+AAE_INFO-618: Total number of nets in the design is 21,  85.7 percent of the nets selected for SI analysis
+End delay calculation. (MEM=1939.61 CPU=0:00:00.0 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=1939.61 CPU=0:00:00.1 REAL=0:00:00.0)
+Loading CTE timing window with TwFlowType 0...(CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 1931.6M)
+Add other clocks and setupCteToAAEClockMapping during iter 1
+Loading CTE timing window is completed (CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 1931.6M)
+Starting SI iteration 2
+Calculate delays in Single mode...
+Start delay calculation (fullDC) (1 T). (MEM=1861.61)
+**WARN: (IMPESI-2017):	There is no coupling capacitance found in the design. Use 'setDelayCalMode -siAware false' to perform base delay analysis. SI analysis requires the parasitics database to contain coupling capacitance. To perform SI analysis, use 'setExtractRCMode -coupled true' prior to extraction or load a SPEF with coupling capacitance and re-run. If the design is small and does not have any coupling, this message can be ignored.
+Total number of fetched objects 18
+AAE_INFO: Total number of nets for which stage creation was skipped for all views 0
+AAE_INFO-618: Total number of nets in the design is 21,  4.8 percent of the nets selected for SI analysis
+End delay calculation. (MEM=1903.79 CPU=0:00:00.0 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=1903.79 CPU=0:00:00.0 REAL=0:00:00.0)
+Parsing file top.mtarpt...
+**WARN: (IMPGTD-801):	File (top.mtarpt) does not contain any timing paths.
+This could be because the report is not of the correct format,
+or because it does not contain any paths (because there are no
+failing paths in the design, for instance).
+**ERROR: (IMPGTD-223):	load_timing_debug_report top.mtarpt failed.
+**ERROR: (IMPQTF-4003):	Form 'tdgReport' does not exist.
+innovus 1> #-check_ndr_spacing auto                 # enums={true false auto}, default=auto,  user setting
+#-check_same_via_cell true               # bool, default=false, user setting
+#-report ring.drc.rpt                    # string, default="", user setting
+ *** Starting Verify DRC (MEM: 1903.8) ***
+
+  VERIFY DRC ...... Starting Verification
+  VERIFY DRC ...... Initializing
+  VERIFY DRC ...... Deleting Existing Violations
+  VERIFY DRC ...... Creating Sub-Areas
+  VERIFY DRC ...... Using new threading
+  VERIFY DRC ...... Sub-Area: {0.000 0.000 48.180 36.960} 1 of 1
+  VERIFY DRC ...... Sub-Area : 1 complete 0 Viols.
+
+  Verification Complete : 0 Viols.
+
+ *** End Verify DRC (CPU: 0:00:00.0  ELAPSED TIME: 0.00  MEM: 256.1M) ***
+
+innovus 1> #% Begin save design ... (date=09/11 13:51:20, mem=1539.1M)
+% Begin Save ccopt configuration ... (date=09/11 13:51:20, mem=1539.1M)
+% End Save ccopt configuration ... (date=09/11 13:51:20, total cpu=0:00:00.0, real=0:00:00.0, peak res=1541.7M, current mem=1541.7M)
+% Begin Save netlist data ... (date=09/11 13:51:20, mem=1541.7M)
+Writing Binary DB to ring.dat.tmp/ring.v.bin in single-threaded mode...
+% End Save netlist data ... (date=09/11 13:51:20, total cpu=0:00:00.0, real=0:00:00.0, peak res=1544.4M, current mem=1544.4M)
+Saving symbol-table file ...
+Saving congestion map file ring.dat.tmp/ring.route.congmap.gz ...
+% Begin Save AAE data ... (date=09/11 13:51:21, mem=1545.1M)
+Saving AAE Data ...
+% End Save AAE data ... (date=09/11 13:51:21, total cpu=0:00:00.0, real=0:00:00.0, peak res=1545.1M, current mem=1545.1M)
+Saving preference file ring.dat.tmp/gui.pref.tcl ...
+Saving mode setting ...
+Saving global file ...
+% Begin Save floorplan data ... (date=09/11 13:51:21, mem=1548.7M)
+Saving floorplan file ...
+% End Save floorplan data ... (date=09/11 13:51:22, total cpu=0:00:00.0, real=0:00:00.0, peak res=1548.9M, current mem=1548.9M)
+Saving PG file ring.dat.tmp/ring.pg.gz, version#2, (Created by Innovus v21.15-s110_1 on Thu Sep 11 13:51:22 2025)
+*** Completed savePGFile (cpu=0:00:00.0 real=0:00:00.0 mem=1940.2M) ***
+Saving Drc markers ...
+... No Drc file written since there is no markers found.
+% Begin Save placement data ... (date=09/11 13:51:22, mem=1548.9M)
+** Saving stdCellPlacement_binary (version# 2) ...
+Save Adaptive View Pruning View Names to Binary file
+% End Save placement data ... (date=09/11 13:51:22, total cpu=0:00:00.0, real=0:00:00.0, peak res=1549.4M, current mem=1549.4M)
+% Begin Save routing data ... (date=09/11 13:51:22, mem=1549.4M)
+Saving route file ...
+*** Completed saveRoute (cpu=0:00:00.0 real=0:00:00.0 mem=1940.2M) ***
+% End Save routing data ... (date=09/11 13:51:22, total cpu=0:00:00.0, real=0:00:00.0, peak res=1549.6M, current mem=1549.6M)
+Saving SCANDEF file ...
+*** Scan Trace Summary (runtime: cpu: 0:00:00.0 , real: 0:00:00.0): 
+Successfully traced 1 scan chain  (total 4 scan bits).
+Start applying DEF ordered sections ...
+Successfully applied all DEF ordered sections.
+*** Scan Sanity Check Summary:
+*** 1 scan chain  passed sanity check.
+Saving property file ring.dat.tmp/ring.prop
+*** Completed saveProperty (cpu=0:00:00.0 real=0:00:00.0 mem=2140.2M) ***
+#Saving pin access data to file ring.dat.tmp/ring.apa ...
+#
+% Begin Save power constraints data ... (date=09/11 13:51:23, mem=1558.6M)
+% End Save power constraints data ... (date=09/11 13:51:23, total cpu=0:00:00.0, real=0:00:00.0, peak res=1558.6M, current mem=1558.6M)
+Generated self-contained design ring.dat.tmp
+#% End save design ... (date=09/11 13:51:24, total cpu=0:00:00.6, real=0:00:04.0, peak res=1562.2M, current mem=1562.2M)
+*** Message Summary: 0 warning(s), 0 error(s)
+
+#% Begin save design ... (date=09/11 13:51:24, mem=1562.2M)
+% Begin Save ccopt configuration ... (date=09/11 13:51:24, mem=1562.2M)
+% End Save ccopt configuration ... (date=09/11 13:51:24, total cpu=0:00:00.0, real=0:00:00.0, peak res=1562.2M, current mem=1562.2M)
+% Begin Save netlist data ... (date=09/11 13:51:24, mem=1562.2M)
+Writing Binary DB to ring.dat.tmp/ring.v.bin in single-threaded mode...
+% End Save netlist data ... (date=09/11 13:51:24, total cpu=0:00:00.0, real=0:00:00.0, peak res=1563.0M, current mem=1563.0M)
+Saving symbol-table file ...
+Saving congestion map file ring.dat.tmp/ring.route.congmap.gz ...
+% Begin Save AAE data ... (date=09/11 13:51:25, mem=1563.0M)
+Saving AAE Data ...
+% End Save AAE data ... (date=09/11 13:51:25, total cpu=0:00:00.0, real=0:00:00.0, peak res=1563.0M, current mem=1563.0M)
+Saving preference file ring.dat.tmp/gui.pref.tcl ...
+Saving mode setting ...
+Saving global file ...
+% Begin Save floorplan data ... (date=09/11 13:51:25, mem=1563.0M)
+Saving floorplan file ...
+% End Save floorplan data ... (date=09/11 13:51:25, total cpu=0:00:00.0, real=0:00:00.0, peak res=1563.0M, current mem=1563.0M)
+Saving PG file ring.dat.tmp/ring.pg.gz, version#2, (Created by Innovus v21.15-s110_1 on Thu Sep 11 13:51:25 2025)
+*** Completed savePGFile (cpu=0:00:00.0 real=0:00:00.0 mem=1994.1M) ***
+Saving Drc markers ...
+... No Drc file written since there is no markers found.
+% Begin Save placement data ... (date=09/11 13:51:25, mem=1563.0M)
+** Saving stdCellPlacement_binary (version# 2) ...
+Save Adaptive View Pruning View Names to Binary file
+% End Save placement data ... (date=09/11 13:51:25, total cpu=0:00:00.0, real=0:00:00.0, peak res=1563.0M, current mem=1563.0M)
+% Begin Save routing data ... (date=09/11 13:51:25, mem=1563.0M)
+Saving route file ...
+*** Completed saveRoute (cpu=0:00:00.0 real=0:00:00.0 mem=1994.1M) ***
+% End Save routing data ... (date=09/11 13:51:26, total cpu=0:00:00.0, real=0:00:00.0, peak res=1563.0M, current mem=1563.0M)
+Saving SCANDEF file ...
+*** Scan Trace Summary (runtime: cpu: 0:00:00.0 , real: 0:00:00.0): 
+Successfully traced 1 scan chain  (total 4 scan bits).
+Start applying DEF ordered sections ...
+Successfully applied all DEF ordered sections.
+*** Scan Sanity Check Summary:
+*** 1 scan chain  passed sanity check.
+Saving property file ring.dat.tmp/ring.prop
+*** Completed saveProperty (cpu=0:00:00.0 real=0:00:00.0 mem=2186.1M) ***
+#Saving pin access data to file ring.dat.tmp/ring.apa ...
+#
+% Begin Save power constraints data ... (date=09/11 13:51:26, mem=1563.0M)
+% End Save power constraints data ... (date=09/11 13:51:26, total cpu=0:00:00.0, real=0:00:00.0, peak res=1563.0M, current mem=1563.0M)
+Generated self-contained design ring.dat.tmp
+#% End save design ... (date=09/11 13:51:26, total cpu=0:00:00.6, real=0:00:02.0, peak res=1563.3M, current mem=1563.3M)
+*** Message Summary: 0 warning(s), 0 error(s)
+
+Writing Netlist "ring_layout_netlist.v" ...
+innovus 1> Parse flat map file...
+Writing GDSII file ...
+	****** db unit per micron = 2000 ******
+	****** output gds2 file unit per micron = 2000 ******
+	****** unit scaling factor = 1 ******
+Output for instance
+Output for bump
+Output for physical terminals
+Output for logical terminals
+Output for regular nets
+Output for special nets and metal fills
+Output for via structure generation total number 12
+Statistics for GDS generated (version 3)
+----------------------------------------
+Stream Out Layer Mapping Information:
+GDS Layer Number          GDS Layer Name
+----------------------------------------
+    121                             COMP
+    122                          DIEAREA
+    58                             Via34
+    57                             Via34
+    50                            Metal3
+    107                           Metal6
+    46                            Metal3
+    45                            Metal3
+    44                            Metal3
+    63                             Via34
+    43                            Metal3
+    62                             Via34
+    41                             Via23
+    22                            Metal2
+    40                             Via23
+    37                             Via23
+    59                             Via34
+    36                             Via23
+    31                            Metal2
+    88                            Metal5
+    29                            Metal2
+    86                            Metal5
+    105                            Via56
+    9                             Metal1
+    66                            Metal4
+    42                             Via23
+    23                            Metal2
+    99                             Via56
+    19                             Via12
+    8                             Metal1
+    65                            Metal4
+    84                             Via45
+    30                            Metal2
+    87                            Metal5
+    7                             Metal1
+    6                             Metal1
+    64                            Metal4
+    83                             Via45
+    39                             Via23
+    16                             Via12
+    52                            Metal3
+    109                           Metal6
+    2                             Metal1
+    21                             Via12
+    78                             Via45
+    10                            Metal1
+    67                            Metal4
+    51                            Metal3
+    108                           Metal6
+    28                            Metal2
+    1                             Metal1
+    20                             Via12
+    38                             Via23
+    15                             Via12
+    5                             Metal1
+    81                             Via45
+    17                             Via12
+    49                            Metal3
+    18                             Via12
+    47                            Metal3
+    24                            Metal2
+    100                            Via56
+    48                            Metal3
+    106                           Metal6
+    25                            Metal2
+    3                             Metal1
+    79                             Via45
+    26                            Metal2
+    102                            Via56
+    4                             Metal1
+    27                            Metal2
+    85                            Metal5
+    104                            Via56
+    60                             Via34
+    61                             Via34
+    68                            Metal4
+    69                            Metal4
+    70                            Metal4
+    71                            Metal4
+    72                            Metal4
+    73                            Metal4
+    80                             Via45
+    82                             Via45
+    90                            Metal5
+    91                            Metal5
+    92                            Metal5
+    93                            Metal5
+    94                            Metal5
+    101                            Via56
+    103                            Via56
+    111                           Metal6
+    112                           Metal6
+    113                           Metal6
+    114                           Metal6
+    115                           Metal6
+    110                           Metal6
+    89                            Metal5
+    117                           Metal6
+    56                            Metal3
+    55                            Metal3
+    54                            Metal3
+    53                            Metal3
+    32                            Metal2
+    98                            Metal5
+    96                            Metal5
+    76                            Metal4
+    33                            Metal2
+    75                            Metal4
+    97                            Metal5
+    74                            Metal4
+    119                           Metal6
+    12                            Metal1
+    77                            Metal4
+    118                           Metal6
+    11                            Metal1
+    34                            Metal2
+    116                           Metal6
+    35                            Metal2
+    13                            Metal1
+    14                            Metal1
+    95                            Metal5
+
+
+Stream Out Information Processed for GDS version 3:
+Units: 2000 DBU
+
+Object                             Count
+----------------------------------------
+Instances                             54
+
+Ports/Pins                            10
+    metal layer Metal2                 6
+    metal layer Metal3                 2
+    metal layer Metal4                 1
+    metal layer Metal5                 1
+
+Nets                                 124
+    metal layer Metal1                17
+    metal layer Metal2                76
+    metal layer Metal3                26
+    metal layer Metal4                 4
+    metal layer Metal5                 1
+
+    Via Instances                     95
+
+Special Nets                          39
+    metal layer Metal1                15
+    metal layer Metal5                12
+    metal layer Metal6                12
+
+    Via Instances                     70
+
+Metal Fills                            0
+
+    Via Instances                      0
+
+Metal FillOPCs                         0
+
+    Via Instances                      0
+
+Metal FillDRCs                         0
+
+    Via Instances                      0
+
+Text                                  30
+    metal layer Metal1                 1
+    metal layer Metal2                20
+    metal layer Metal3                 4
+    metal layer Metal4                 2
+    metal layer Metal5                 3
+
+
+Blockages                              0
+
+
+Custom Text                            0
+
+
+Custom Box                             0
+
+Trim Metal                             0
+
+######Streamout is finished!
+innovus 1> **WARN: (IMPOPT-7250):	Option -signOff for command timeDesign is obsolete and has been replaced by signoffTimeDesign.
+The obsolete option still works in this release but to avoid this warning and to ensure compatibility with future releases, update your script to use signoffTimeDesign.
+The setDelayCalMode -SIAware true is set. Running Signoff AAE-SI Analysis.
+
+**ERROR: (IMPOPT-7027):	The analysis mode needs to be set to 'OCV' in post route stage for post route timing & optimization. To avoid this message & allow post route steps to proceed set 'setAnalysisMode -analysisType onChipVariation'. It is also recommended to set '-cppr both' alongside this to remove clock re-convergence pessimism for both setup and hold modes.
+
+innovus 1> 
+--------------------------------------------------------------------------------
+Exiting Innovus on Thu Sep 11 13:52:57 2025
+  Total CPU time:     0:07:09
+  Total real time:    0:29:43
+  Peak memory (main): 1775.40MB
+
+
+*** Memory Usage v#1 (Current mem = 2012.969M, initial mem = 483.863M) ***
+*** Message Summary: 904 warning(s), 7 error(s)
+
+--- Ending "Innovus" (totcpu=0:07:04, real=0:29:42, mem=2013.0M) ---
+
+[students@CadenceServer Ring_counter]$ 
+

@@ -1,0 +1,421 @@
+[09/11 12:43:57      0s] 
+[09/11 12:43:57      0s] Cadence Innovus(TM) Implementation System.
+[09/11 12:43:57      0s] Copyright 2021 Cadence Design Systems, Inc. All rights reserved worldwide.
+[09/11 12:43:57      0s] 
+[09/11 12:43:57      0s] Version:	v21.15-s110_1, built Fri Sep 23 13:08:12 PDT 2022
+[09/11 12:43:57      0s] Options:	
+[09/11 12:43:57      0s] Date:		Thu Sep 11 12:43:57 2025
+[09/11 12:43:57      0s] Host:		CadenceServer (x86_64 w/Linux 4.18.0-425.3.1.el8.x86_64) (4cores*4cpus*Intel(R) Core(TM) i5-7400 CPU @ 3.00GHz 6144KB)
+[09/11 12:43:57      0s] OS:		Red Hat Enterprise Linux release 8.7 (Ootpa)
+[09/11 12:43:57      0s] 
+[09/11 12:43:57      0s] License:
+[09/11 12:43:57      0s] 		[12:43:57.395697] Configured Lic search path (21.01-s002): 5280@CadenceServer
+
+[09/11 12:43:58      0s] 		invs	Innovus Implementation System	21.1	checkout succeeded
+[09/11 12:43:58      0s] 		8 CPU jobs allowed with the current license(s). Use setMultiCpuUsage to set your required CPU count.
+[09/11 12:44:16     12s] Reset Parastics called with the command setExtractRCMode -reset@(#)CDS: Innovus v21.15-s110_1 (64bit) 09/23/2022 13:08 (Linux 3.10.0-693.el7.x86_64)
+[09/11 12:44:20     15s] @(#)CDS: NanoRoute 21.15-s110_1 NR220912-2004/21_15-UB (database version 18.20.592) {superthreading v2.17}
+[09/11 12:44:20     15s] @(#)CDS: AAE 21.15-s039 (64bit) 09/23/2022 (Linux 3.10.0-693.el7.x86_64)
+[09/11 12:44:20     15s] @(#)CDS: CTE 21.15-s038_1 () Sep 20 2022 11:42:13 ( )
+[09/11 12:44:20     15s] @(#)CDS: SYNTECH 21.15-s012_1 () Sep  5 2022 10:25:51 ( )
+[09/11 12:44:20     15s] @(#)CDS: CPE v21.15-s076
+[09/11 12:44:20     15s] @(#)CDS: IQuantus/TQuantus 21.1.1-s867 (64bit) Sun Jun 26 22:12:54 PDT 2022 (Linux 3.10.0-693.el7.x86_64)
+[09/11 12:44:20     15s] @(#)CDS: OA 22.60-p076 Wed May 18 13:45:29 2022
+[09/11 12:44:20     15s] @(#)CDS: SGN 20.10-d001 (01-Jun-2020) (64 bit executable, Qt5.9.0)
+[09/11 12:44:20     15s] @(#)CDS: RCDB 11.15.0
+[09/11 12:44:20     15s] @(#)CDS: STYLUS 21.12-s013_1 (08/15/2022 08:25 PDT)
+[09/11 12:44:20     15s] @(#)CDS: SystemPlanner-21.15Rel-8720 (21.15) (2022-08-22 18:31:54+0800)
+[09/11 12:44:20     15s] Create and set the environment variable TMPDIR to /tmp/innovus_temp_403568_CadenceServer_students_2zBk2c.
+
+[09/11 12:44:20     15s] The soft stacksize limit is either up to the hard limit or larger than 0.2% of RAM. No change is needed.
+[09/11 12:44:23     17s] 
+[09/11 12:44:23     17s] **INFO:  MMMC transition support version v31-84 
+[09/11 12:44:23     17s] 
+[09/11 12:44:23     17s] <CMD> set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+[09/11 12:44:23     17s] <CMD> suppressMessage ENCEXT-2799
+[09/11 12:44:24     17s] <CMD> getVersion
+[09/11 12:44:25     17s] [INFO] Loading PVS 22.20 fill procedures
+[09/11 12:44:26     17s] <CMD> win
+[09/11 12:44:33     18s] **WARN: (IMPOAX-793):	Problem in processing library definition file /home/students/projects/Digital/Ring_counter/cds.lib - Unable to open library worklib at path /home/students/PROJECTS 2/Digital/Ring_counter/INCA_libs/worklib: Invalid Lib Path..
+[09/11 12:45:54     33s] <CMD> set init_gnd_net VSS
+[09/11 12:45:54     33s] <CMD> set init_lef_file ../../../../install/FOUNDRY/digital/180nm/dig/lef/all.lef
+[09/11 12:45:54     33s] <CMD> set init_verilog outputs/ring_dft.v
+[09/11 12:45:54     33s] <CMD> set init_mmmc_file Default.view
+[09/11 12:45:54     33s] <CMD> set init_pwr_net VDD
+[09/11 12:45:54     33s] <CMD> init_design
+[09/11 12:45:55     33s] #% Begin Load MMMC data ... (date=09/11 12:45:55, mem=927.3M)
+[09/11 12:45:55     33s] #% End Load MMMC data ... (date=09/11 12:45:55, total cpu=0:00:00.0, real=0:00:00.0, peak res=928.2M, current mem=928.2M)
+[09/11 12:45:55     33s] 
+[09/11 12:45:55     33s] Loading LEF file ../../../../install/FOUNDRY/digital/180nm/dig/lef/all.lef ...
+[09/11 12:45:56     33s] Set DBUPerIGU to M2 pitch 1320.
+[09/11 12:45:56     33s] **WARN: (IMPLF-200):	Pin 'A' in macro 'ANTENNA' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/11 12:45:56     33s] Type 'man IMPLF-200' for more detail.
+[09/11 12:45:56     33s] **WARN: (IMPLF-201):	Pin 'Q[0]' in macro 'rom_512x16A' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/11 12:45:56     33s] Type 'man IMPLF-201' for more detail.
+[09/11 12:45:56     33s] **WARN: (IMPLF-201):	Pin 'Q[10]' in macro 'rom_512x16A' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/11 12:45:56     33s] Type 'man IMPLF-201' for more detail.
+[09/11 12:45:56     33s] **WARN: (IMPLF-201):	Pin 'Q[11]' in macro 'rom_512x16A' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/11 12:45:56     33s] Type 'man IMPLF-201' for more detail.
+[09/11 12:45:56     33s] **WARN: (IMPLF-201):	Pin 'Q[12]' in macro 'rom_512x16A' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/11 12:45:56     33s] Type 'man IMPLF-201' for more detail.
+[09/11 12:45:56     33s] **WARN: (IMPLF-201):	Pin 'Q[13]' in macro 'rom_512x16A' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/11 12:45:56     33s] Type 'man IMPLF-201' for more detail.
+[09/11 12:45:56     33s] **WARN: (IMPLF-201):	Pin 'Q[14]' in macro 'rom_512x16A' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/11 12:45:56     33s] Type 'man IMPLF-201' for more detail.
+[09/11 12:45:56     33s] **WARN: (IMPLF-201):	Pin 'Q[15]' in macro 'rom_512x16A' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/11 12:45:56     33s] Type 'man IMPLF-201' for more detail.
+[09/11 12:45:56     33s] **WARN: (IMPLF-201):	Pin 'Q[1]' in macro 'rom_512x16A' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/11 12:45:56     33s] Type 'man IMPLF-201' for more detail.
+[09/11 12:45:56     33s] **WARN: (IMPLF-201):	Pin 'Q[2]' in macro 'rom_512x16A' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/11 12:45:56     33s] Type 'man IMPLF-201' for more detail.
+[09/11 12:45:56     33s] **WARN: (IMPLF-201):	Pin 'Q[3]' in macro 'rom_512x16A' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/11 12:45:56     33s] Type 'man IMPLF-201' for more detail.
+[09/11 12:45:56     33s] **WARN: (IMPLF-201):	Pin 'Q[4]' in macro 'rom_512x16A' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/11 12:45:56     33s] Type 'man IMPLF-201' for more detail.
+[09/11 12:45:56     33s] **WARN: (IMPLF-201):	Pin 'Q[5]' in macro 'rom_512x16A' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/11 12:45:56     33s] Type 'man IMPLF-201' for more detail.
+[09/11 12:45:56     33s] **WARN: (IMPLF-201):	Pin 'Q[6]' in macro 'rom_512x16A' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/11 12:45:56     33s] Type 'man IMPLF-201' for more detail.
+[09/11 12:45:56     33s] **WARN: (IMPLF-201):	Pin 'Q[7]' in macro 'rom_512x16A' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/11 12:45:56     33s] Type 'man IMPLF-201' for more detail.
+[09/11 12:45:56     33s] **WARN: (IMPLF-201):	Pin 'Q[8]' in macro 'rom_512x16A' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/11 12:45:56     33s] Type 'man IMPLF-201' for more detail.
+[09/11 12:45:56     33s] **WARN: (IMPLF-201):	Pin 'Q[9]' in macro 'rom_512x16A' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/11 12:45:56     33s] Type 'man IMPLF-201' for more detail.
+[09/11 12:45:56     33s] **WARN: (IMPLF-201):	Pin 'Q[0]' in macro 'ram_256x16A' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/11 12:45:56     33s] Type 'man IMPLF-201' for more detail.
+[09/11 12:45:56     33s] **WARN: (IMPLF-201):	Pin 'Q[10]' in macro 'ram_256x16A' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/11 12:45:56     33s] Type 'man IMPLF-201' for more detail.
+[09/11 12:45:56     33s] **WARN: (IMPLF-201):	Pin 'Q[11]' in macro 'ram_256x16A' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/11 12:45:56     33s] Type 'man IMPLF-201' for more detail.
+[09/11 12:45:56     33s] **WARN: (IMPLF-201):	Pin 'Q[12]' in macro 'ram_256x16A' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/11 12:45:56     33s] Type 'man IMPLF-201' for more detail.
+[09/11 12:45:56     33s] **WARN: (EMS-27):	Message (IMPLF-201) has exceeded the current message display limit of 20.
+[09/11 12:45:56     33s] To increase the message display limit, refer to the product command reference manual.
+[09/11 12:45:56     33s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'PDB04DGZ' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/11 12:45:56     33s] Type 'man IMPLF-200' for more detail.
+[09/11 12:45:56     33s] **WARN: (IMPLF-200):	Pin 'OEN' in macro 'PDB04DGZ' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/11 12:45:56     33s] Type 'man IMPLF-200' for more detail.
+[09/11 12:45:56     33s] **WARN: (IMPLF-200):	Pin 'I' in macro 'PDB04DGZ' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/11 12:45:56     33s] Type 'man IMPLF-200' for more detail.
+[09/11 12:45:56     33s] 
+##  Check design process and node:  
+##  Both design process and tech node are not set.
+
+[09/11 12:45:56     33s] Loading view definition file from Default.view
+[09/11 12:45:56     33s] Reading slow timing library '/home/install/FOUNDRY/digital/180nm/RC_Libs/libraries/lib/STDCELL/slow.lib' ...
+[09/11 12:45:57     34s] **WARN: (TECHLIB-302):	No function defined for cell 'HOLDX1'. The cell will only be used for analysis. (File /home/install/FOUNDRY/digital/180nm/RC_Libs/libraries/lib/STDCELL/slow.lib)
+[09/11 12:45:57     34s] Read 527 cells in library 'slow' 
+[09/11 12:45:57     34s] Ending "PreSetAnalysisView" (total cpu=0:00:00.5, real=0:00:01.0, peak res=965.2M, current mem=914.0M)
+[09/11 12:45:57     34s] *** End library_loading (cpu=0.01min, real=0.02min, mem=21.5M, fe_cpu=0.57min, fe_real=2.00min, fe_mem=1044.4M) ***
+[09/11 12:45:57     34s] #% Begin Load netlist data ... (date=09/11 12:45:57, mem=914.0M)
+[09/11 12:45:57     34s] *** Begin netlist parsing (mem=1044.4M) ***
+[09/11 12:45:57     34s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3X4' is defined in LEF but not in the timing library.
+[09/11 12:45:57     34s] Type 'man IMPVL-159' for more detail.
+[09/11 12:45:57     34s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3X4' is defined in LEF but not in the timing library.
+[09/11 12:45:57     34s] Type 'man IMPVL-159' for more detail.
+[09/11 12:45:57     34s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3X2' is defined in LEF but not in the timing library.
+[09/11 12:45:57     34s] Type 'man IMPVL-159' for more detail.
+[09/11 12:45:57     34s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3X2' is defined in LEF but not in the timing library.
+[09/11 12:45:57     34s] Type 'man IMPVL-159' for more detail.
+[09/11 12:45:57     34s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2XL' is defined in LEF but not in the timing library.
+[09/11 12:45:57     34s] Type 'man IMPVL-159' for more detail.
+[09/11 12:45:57     34s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2XL' is defined in LEF but not in the timing library.
+[09/11 12:45:57     34s] Type 'man IMPVL-159' for more detail.
+[09/11 12:45:57     34s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X4' is defined in LEF but not in the timing library.
+[09/11 12:45:57     34s] Type 'man IMPVL-159' for more detail.
+[09/11 12:45:57     34s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X4' is defined in LEF but not in the timing library.
+[09/11 12:45:57     34s] Type 'man IMPVL-159' for more detail.
+[09/11 12:45:57     34s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X2' is defined in LEF but not in the timing library.
+[09/11 12:45:57     34s] Type 'man IMPVL-159' for more detail.
+[09/11 12:45:57     34s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X2' is defined in LEF but not in the timing library.
+[09/11 12:45:57     34s] Type 'man IMPVL-159' for more detail.
+[09/11 12:45:57     34s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X1' is defined in LEF but not in the timing library.
+[09/11 12:45:57     34s] Type 'man IMPVL-159' for more detail.
+[09/11 12:45:57     34s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X1' is defined in LEF but not in the timing library.
+[09/11 12:45:57     34s] Type 'man IMPVL-159' for more detail.
+[09/11 12:45:57     34s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR3X4' is defined in LEF but not in the timing library.
+[09/11 12:45:57     34s] Type 'man IMPVL-159' for more detail.
+[09/11 12:45:57     34s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR3X4' is defined in LEF but not in the timing library.
+[09/11 12:45:57     34s] Type 'man IMPVL-159' for more detail.
+[09/11 12:45:57     34s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR3X2' is defined in LEF but not in the timing library.
+[09/11 12:45:57     34s] Type 'man IMPVL-159' for more detail.
+[09/11 12:45:57     34s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR3X2' is defined in LEF but not in the timing library.
+[09/11 12:45:57     34s] Type 'man IMPVL-159' for more detail.
+[09/11 12:45:57     34s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR2XL' is defined in LEF but not in the timing library.
+[09/11 12:45:57     34s] Type 'man IMPVL-159' for more detail.
+[09/11 12:45:57     34s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR2XL' is defined in LEF but not in the timing library.
+[09/11 12:45:57     34s] Type 'man IMPVL-159' for more detail.
+[09/11 12:45:57     34s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR2X4' is defined in LEF but not in the timing library.
+[09/11 12:45:57     34s] Type 'man IMPVL-159' for more detail.
+[09/11 12:45:57     34s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR2X4' is defined in LEF but not in the timing library.
+[09/11 12:45:57     34s] Type 'man IMPVL-159' for more detail.
+[09/11 12:45:57     34s] **WARN: (EMS-27):	Message (IMPVL-159) has exceeded the current message display limit of 20.
+[09/11 12:45:57     34s] To increase the message display limit, refer to the product command reference manual.
+[09/11 12:45:57     34s] Created 527 new cells from 1 timing libraries.
+[09/11 12:45:57     34s] Reading netlist ...
+[09/11 12:45:57     34s] Backslashed names will retain backslash and a trailing blank character.
+[09/11 12:45:57     34s] Reading verilog netlist 'outputs/ring_dft.v'
+[09/11 12:45:57     34s] 
+[09/11 12:45:57     34s] *** Memory Usage v#1 (Current mem = 1044.426M, initial mem = 483.863M) ***
+[09/11 12:45:57     34s] *** End netlist parsing (cpu=0:00:00.0, real=0:00:00.0, mem=1044.4M) ***
+[09/11 12:45:57     34s] #% End Load netlist data ... (date=09/11 12:45:57, total cpu=0:00:00.0, real=0:00:00.0, peak res=924.7M, current mem=924.7M)
+[09/11 12:45:57     34s] Top level cell is ring.
+[09/11 12:45:58     34s] Hooked 527 DB cells to tlib cells.
+[09/11 12:45:58     34s] ** Removed 153 unused lib cells.
+[09/11 12:45:58     34s] Ending "BindLib:" (total cpu=0:00:00.1, real=0:00:00.0, peak res=932.4M, current mem=932.4M)
+[09/11 12:45:58     34s] Starting recursive module instantiation check.
+[09/11 12:45:58     34s] No recursion found.
+[09/11 12:45:58     34s] Building hierarchical netlist for Cell ring ...
+[09/11 12:45:58     34s] *** Netlist is unique.
+[09/11 12:45:58     34s] Setting Std. cell height to 10080 DBU (smallest netlist inst).
+[09/11 12:45:58     34s] ** info: there are 489 modules.
+[09/11 12:45:58     34s] ** info: there are 13 stdCell insts.
+[09/11 12:45:58     34s] 
+[09/11 12:45:58     34s] *** Memory Usage v#1 (Current mem = 1098.840M, initial mem = 483.863M) ***
+[09/11 12:45:58     34s] **WARN: (IMPFP-3961):	The techSite 'corner' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[09/11 12:45:58     34s] Type 'man IMPFP-3961' for more detail.
+[09/11 12:45:58     34s] **WARN: (IMPFP-3961):	The techSite 'pad' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[09/11 12:45:58     34s] Type 'man IMPFP-3961' for more detail.
+[09/11 12:45:58     34s] Horizontal Layer M1 offset = 560 (derived)
+[09/11 12:45:58     34s] Vertical Layer M2 offset = 660 (derived)
+[09/11 12:45:58     34s] Start create_tracks
+[09/11 12:45:58     34s] Generated pitch 0.99 in Metal6 is different from 1.32 defined in technology file in preferred direction.
+[09/11 12:45:58     34s] Generated pitch 0.56 in Metal5 is different from 1.12 defined in technology file in preferred direction.
+[09/11 12:46:00     34s] Extraction setup Started 
+[09/11 12:46:00     34s] 
+[09/11 12:46:00     34s] Trim Metal Layers:
+[09/11 12:46:00     34s] Initializing multi-corner RC extraction with 1 active RC Corners ...
+[09/11 12:46:00     34s] **WARN: (IMPEXT-6202):	In addition to the technology file, the capacitance table file is specified for all the RC corners. If the technology file  is already specified for all the RC corners, the capacitance table file is not required for preRoute and postRoute extraction. In a new session, the capacitance table files can be removed from the create_rc_corner command to enable the technology file to be used for preRoute and postRoute (effort level medium/high/signoff) extraction engines.
+[09/11 12:46:00     34s] Type 'man IMPEXT-6202' for more detail.
+[09/11 12:46:00     34s] Reading Capacitance Table File ../../../../install/FOUNDRY/digital/180nm/RC_Libs/libraries/captable/t018s6mlv.capTbl ...
+[09/11 12:46:00     34s] **WARN: (IMPEXT-2773):	The via resistance between layers POLY and M1 could not be determined from the LEF technology file because the via resistance specification is missing. A default of 4 Ohms will be used as via resistance between these layers.
+[09/11 12:46:00     34s] Type 'man IMPEXT-2773' for more detail.
+[09/11 12:46:00     34s] **WARN: (IMPEXT-2776):	The via resistance between layers M1 and M2 is not defined in the capacitance table file. The via resistance of 6.4 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+[09/11 12:46:00     34s] Type 'man IMPEXT-2776' for more detail.
+[09/11 12:46:00     34s] **WARN: (IMPEXT-2776):	The via resistance between layers M2 and M3 is not defined in the capacitance table file. The via resistance of 6.4 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+[09/11 12:46:00     34s] Type 'man IMPEXT-2776' for more detail.
+[09/11 12:46:00     34s] **WARN: (IMPEXT-2776):	The via resistance between layers M3 and M4 is not defined in the capacitance table file. The via resistance of 6.4 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+[09/11 12:46:00     34s] Type 'man IMPEXT-2776' for more detail.
+[09/11 12:46:00     34s] **WARN: (IMPEXT-2776):	The via resistance between layers M4 and M5 is not defined in the capacitance table file. The via resistance of 6.4 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+[09/11 12:46:00     34s] Type 'man IMPEXT-2776' for more detail.
+[09/11 12:46:00     34s] **WARN: (IMPEXT-2776):	The via resistance between layers M5 and M6 is not defined in the capacitance table file. The via resistance of 2.54 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+[09/11 12:46:00     34s] Type 'man IMPEXT-2776' for more detail.
+[09/11 12:46:00     34s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M1 is not defined in the cap table. Therefore, the LEF value 0.101 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[09/11 12:46:00     34s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M2 is not defined in the cap table. Therefore, the LEF value 0.101 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[09/11 12:46:00     34s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M3 is not defined in the cap table. Therefore, the LEF value 0.101 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[09/11 12:46:00     34s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M4 is not defined in the cap table. Therefore, the LEF value 0.101 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[09/11 12:46:00     34s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M5 is not defined in the cap table. Therefore, the LEF value 0.101 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[09/11 12:46:00     34s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M6 is not defined in the cap table. Therefore, the LEF value 0.045 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[09/11 12:46:00     34s] Importing multi-corner RC tables ... 
+[09/11 12:46:00     34s] Summary of Active RC-Corners : 
+[09/11 12:46:00     34s]  
+[09/11 12:46:00     34s]  Analysis View: WC
+[09/11 12:46:00     34s]     RC-Corner Name        : RC
+[09/11 12:46:00     34s]     RC-Corner Index       : 0
+[09/11 12:46:00     34s]     RC-Corner Temperature : 25 Celsius
+[09/11 12:46:00     34s]     RC-Corner Cap Table   : '../../../../install/FOUNDRY/digital/180nm/RC_Libs/libraries/captable/t018s6mlv.capTbl'
+[09/11 12:46:00     34s]     RC-Corner PreRoute Res Factor         : 1
+[09/11 12:46:00     34s]     RC-Corner PreRoute Cap Factor         : 1
+[09/11 12:46:00     34s]     RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+[09/11 12:46:00     34s]     RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+[09/11 12:46:00     34s]     RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+[09/11 12:46:00     34s]     RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+[09/11 12:46:00     34s]     RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+[09/11 12:46:00     34s]     RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 	[Derived from postRoute_cap (effortLevel low)]
+[09/11 12:46:00     34s]     RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 	[Derived from postRoute_res (effortLevel low)]
+[09/11 12:46:00     34s]     RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+[09/11 12:46:00     34s]     RC-Corner Technology file: '../../../../install/FOUNDRY/digital/180nm/dig/qrc/t018s6mm.tch'
+[09/11 12:46:00     34s] 
+[09/11 12:46:00     34s] Trim Metal Layers:
+[09/11 12:46:00     34s] LayerId::1 widthSet size::1
+[09/11 12:46:00     34s] LayerId::2 widthSet size::1
+[09/11 12:46:00     34s] LayerId::3 widthSet size::1
+[09/11 12:46:00     34s] LayerId::4 widthSet size::1
+[09/11 12:46:00     34s] LayerId::5 widthSet size::1
+[09/11 12:46:00     34s] LayerId::6 widthSet size::1
+[09/11 12:46:00     34s] Updating RC grid for preRoute extraction ...
+[09/11 12:46:00     34s] eee: pegSigSF::1.070000
+[09/11 12:46:00     34s] Initializing multi-corner capacitance tables ... 
+[09/11 12:46:00     34s] Initializing multi-corner resistance tables ...
+[09/11 12:46:00     34s] eee: l::1 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[09/11 12:46:00     34s] eee: l::2 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[09/11 12:46:00     34s] eee: l::3 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[09/11 12:46:00     34s] eee: l::4 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[09/11 12:46:00     34s] eee: l::5 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[09/11 12:46:00     34s] eee: l::6 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[09/11 12:46:00     34s] {RT RC 0 6 6 {5 0} 1}
+[09/11 12:46:00     34s] eee: LAM: n=40 LLS=2-3 HLS=3-5 rDens=0.000000 uaWl=0.000000 uaWlH=0.000000 aWlH=0.000000 lMod=0 pMax=0.850000 pMod=82 wcR=0.566400 newSi=0.000000 wHLS=1.416000 siPrev=0 viaL=0.000000
+[09/11 12:46:00     34s] *Info: initialize multi-corner CTS.
+[09/11 12:46:00     34s] Ending "SetAnalysisView" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1178.5M, current mem=943.0M)
+[09/11 12:46:00     34s] Reading timing constraints file 'outputs/ring_dft.sdc' ...
+[09/11 12:46:00     34s] Current (total cpu=0:00:34.8, real=0:02:03, peak res=1187.6M, current mem=1187.5M)
+[09/11 12:46:00     34s] **WARN: (TCLCMD-1461):	Skipped unsupported command: set_units (File outputs/ring_dft.sdc, Line 9).
+[09/11 12:46:00     34s] 
+[09/11 12:46:00     34s] **WARN: (TCLCMD-1461):	Skipped unsupported command: set_units (File outputs/ring_dft.sdc, Line 10).
+[09/11 12:46:00     34s] 
+[09/11 12:46:00     34s] **WARN: (IMPCTE-290):	Could not locate cell INVX1 in any library for view WC.
+[09/11 12:46:00     34s] Type 'man IMPCTE-290' for more detail.
+[09/11 12:46:00     34s] **WARN: (IMPCTE-288):	Could not locate the library tsmc18.
+[09/11 12:46:00     34s] **WARN: (IMPCTE-289):	set_driving_cell :  Use the cell in library slow.
+[09/11 12:46:00     34s] **WARN: (IMPCTE-290):	Could not locate cell INVX1 in any library for view WC.
+[09/11 12:46:00     34s] Type 'man IMPCTE-290' for more detail.
+[09/11 12:46:00     34s] **WARN: (IMPCTE-288):	Could not locate the library tsmc18.
+[09/11 12:46:00     34s] **WARN: (IMPCTE-289):	set_driving_cell :  Use the cell in library slow.
+[09/11 12:46:00     34s] **WARN: (IMPCTE-290):	Could not locate cell INVX1 in any library for view WC.
+[09/11 12:46:00     34s] Type 'man IMPCTE-290' for more detail.
+[09/11 12:46:00     34s] **WARN: (IMPCTE-288):	Could not locate the library tsmc18.
+[09/11 12:46:00     34s] **WARN: (IMPCTE-289):	set_driving_cell :  Use the cell in library slow.
+[09/11 12:46:00     34s] **WARN: (IMPCTE-290):	Could not locate cell INVX1 in any library for view WC.
+[09/11 12:46:00     34s] Type 'man IMPCTE-290' for more detail.
+[09/11 12:46:00     34s] **WARN: (IMPCTE-288):	Could not locate the library tsmc18.
+[09/11 12:46:00     34s] **WARN: (IMPCTE-289):	set_driving_cell :  Use the cell in library slow.
+[09/11 12:46:00     34s] **WARN: (IMPCTE-290):	Could not locate cell INVX1 in any library for view WC.
+[09/11 12:46:00     34s] Type 'man IMPCTE-290' for more detail.
+[09/11 12:46:00     34s] **WARN: (IMPCTE-288):	Could not locate the library tsmc18.
+[09/11 12:46:00     34s] **WARN: (IMPCTE-289):	set_driving_cell :  Use the cell in library slow.
+[09/11 12:46:00     34s] **WARN: (IMPCTE-290):	Could not locate cell INVX1 in any library for view WC.
+[09/11 12:46:00     34s] Type 'man IMPCTE-290' for more detail.
+[09/11 12:46:00     34s] **WARN: (IMPCTE-288):	Could not locate the library tsmc18.
+[09/11 12:46:00     34s] **WARN: (IMPCTE-289):	set_driving_cell :  Use the cell in library slow.
+[09/11 12:46:00     34s] **WARN: (IMPCTE-290):	Could not locate cell INVX1 in any library for view WC.
+[09/11 12:46:00     34s] Type 'man IMPCTE-290' for more detail.
+[09/11 12:46:00     34s] **WARN: (IMPCTE-288):	Could not locate the library tsmc18.
+[09/11 12:46:00     34s] **WARN: (IMPCTE-289):	set_driving_cell :  Use the cell in library slow.
+[09/11 12:46:00     34s] **WARN: (IMPCTE-290):	Could not locate cell INVX1 in any library for view WC.
+[09/11 12:46:00     34s] Type 'man IMPCTE-290' for more detail.
+[09/11 12:46:00     34s] **WARN: (IMPCTE-288):	Could not locate the library tsmc18.
+[09/11 12:46:00     34s] **WARN: (IMPCTE-289):	set_driving_cell :  Use the cell in library slow.
+[09/11 12:46:01     34s] INFO (CTE): Reading of timing constraints file outputs/ring_dft.sdc completed, with 2 WARNING
+[09/11 12:46:01     34s] Ending "Constraint file reading stats" (total cpu=0:00:00.1, real=0:00:01.0, peak res=1230.7M, current mem=1230.7M)
+[09/11 12:46:01     34s] Current (total cpu=0:00:34.9, real=0:02:04, peak res=1230.7M, current mem=1230.7M)
+[09/11 12:46:01     34s] Tech dependent Parameter, Build TLibAnalyzer for: cellAreaConsiderPadding
+[09/11 12:46:01     34s] 
+[09/11 12:46:01     34s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) Begin ...
+[09/11 12:46:01     34s] Summary for sequential cells identification: 
+[09/11 12:46:01     34s]   Identified SBFF number: 83
+[09/11 12:46:01     34s]   Identified MBFF number: 0
+[09/11 12:46:01     34s]   Identified SB Latch number: 0
+[09/11 12:46:01     34s]   Identified MB Latch number: 0
+[09/11 12:46:01     34s]   Not identified SBFF number: 8
+[09/11 12:46:01     34s]   Not identified MBFF number: 0
+[09/11 12:46:01     34s]   Not identified SB Latch number: 0
+[09/11 12:46:01     34s]   Not identified MB Latch number: 0
+[09/11 12:46:01     34s]   Number of sequential cells which are not FFs: 16
+[09/11 12:46:01     34s] Total number of combinational cells: 258
+[09/11 12:46:01     34s] Total number of sequential cells: 107
+[09/11 12:46:01     34s] Total number of tristate cells: 9
+[09/11 12:46:01     34s] Total number of level shifter cells: 0
+[09/11 12:46:01     34s] Total number of power gating cells: 0
+[09/11 12:46:01     34s] Total number of isolation cells: 0
+[09/11 12:46:01     34s] Total number of power switch cells: 0
+[09/11 12:46:01     34s] Total number of pulse generator cells: 0
+[09/11 12:46:01     34s] Total number of always on buffers: 0
+[09/11 12:46:01     34s] Total number of retention cells: 0
+[09/11 12:46:01     34s] List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 CLKBUFX2 BUFX3 BUFX4 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX8
+[09/11 12:46:01     34s] Total number of usable buffers: 14
+[09/11 12:46:01     34s] List of unusable buffers:
+[09/11 12:46:01     34s] Total number of unusable buffers: 0
+[09/11 12:46:01     34s] List of usable inverters: RFRDX2 RFRDX1 RFRDX4 CLKINVX2 CLKINVX1 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX3 CLKINVX4 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVX3 INVXL INVX4 INVX8
+[09/11 12:46:01     34s] Total number of usable inverters: 20
+[09/11 12:46:01     34s] List of unusable inverters:
+[09/11 12:46:01     34s] Total number of unusable inverters: 0
+[09/11 12:46:01     34s] List of identified usable delay cells: DLY2X1 DLY1X1 DLY4X1 DLY3X1
+[09/11 12:46:01     34s] Total number of identified usable delay cells: 4
+[09/11 12:46:01     34s] List of identified unusable delay cells:
+[09/11 12:46:01     34s] Total number of identified unusable delay cells: 0
+[09/11 12:46:01     34s] 
+[09/11 12:46:01     34s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) End ...
+[09/11 12:46:01     34s] 
+[09/11 12:46:01     34s] TimeStamp Deleting Cell Server Begin ...
+[09/11 12:46:01     34s] 
+[09/11 12:46:01     34s] TimeStamp Deleting Cell Server End ...
+[09/11 12:46:01     34s] Ending "Cell type marking" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1233.5M, current mem=1233.5M)
+[09/11 12:46:01     34s] 
+[09/11 12:46:01     34s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) Begin ...
+[09/11 12:46:01     34s] Summary for sequential cells identification: 
+[09/11 12:46:01     34s]   Identified SBFF number: 83
+[09/11 12:46:01     34s]   Identified MBFF number: 0
+[09/11 12:46:01     34s]   Identified SB Latch number: 0
+[09/11 12:46:01     34s]   Identified MB Latch number: 0
+[09/11 12:46:01     34s]   Not identified SBFF number: 8
+[09/11 12:46:01     34s]   Not identified MBFF number: 0
+[09/11 12:46:01     34s]   Not identified SB Latch number: 0
+[09/11 12:46:01     34s]   Not identified MB Latch number: 0
+[09/11 12:46:01     34s]   Number of sequential cells which are not FFs: 16
+[09/11 12:46:01     34s]  Visiting view : WC
+[09/11 12:46:01     34s]    : PowerDomain = none : Weighted F : unweighted  = 28.10 (1.000) with rcCorner = 0
+[09/11 12:46:01     34s]    : PowerDomain = none : Weighted F : unweighted  = 26.50 (1.000) with rcCorner = -1
+[09/11 12:46:01     34s]  Visiting view : WC
+[09/11 12:46:01     34s]    : PowerDomain = none : Weighted F : unweighted  = 28.10 (1.000) with rcCorner = 0
+[09/11 12:46:01     34s]    : PowerDomain = none : Weighted F : unweighted  = 26.50 (1.000) with rcCorner = -1
+[09/11 12:46:01     34s] TLC MultiMap info (StdDelay):
+[09/11 12:46:01     34s]   : maxdelay + slow + 1 + no RcCorner := 26.5ps
+[09/11 12:46:01     34s]   : maxdelay + slow + 1 + RC := 28.1ps
+[09/11 12:46:01     34s]  Setting StdDelay to: 28.1ps
+[09/11 12:46:01     34s] 
+[09/11 12:46:01     34s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) End ...
+[09/11 12:46:01     34s] 
+[09/11 12:46:01     34s] TimeStamp Deleting Cell Server Begin ...
+[09/11 12:46:01     34s] 
+[09/11 12:46:01     34s] TimeStamp Deleting Cell Server End ...
+[09/11 12:46:01     34s] 
+[09/11 12:46:01     34s] *** Summary of all messages that are not suppressed in this session:
+[09/11 12:46:01     34s] Severity  ID               Count  Summary                                  
+[09/11 12:46:01     34s] WARNING   IMPLF-200            4  Pin '%s' in macro '%s' has no ANTENNAGAT...
+[09/11 12:46:01     34s] WARNING   IMPLF-201           50  Pin '%s' in macro '%s' has no ANTENNADIF...
+[09/11 12:46:01     34s] WARNING   IMPFP-3961           2  The techSite '%s' has no related standar...
+[09/11 12:46:01     34s] WARNING   IMPEXT-6202          1  In addition to the technology file, the ...
+[09/11 12:46:01     34s] WARNING   IMPEXT-2766          6  The sheet resistance for layer %s is not...
+[09/11 12:46:01     34s] WARNING   IMPEXT-2773          1  The via resistance between layers %s and...
+[09/11 12:46:01     34s] WARNING   IMPEXT-2776          5  The via resistance between layers %s and...
+[09/11 12:46:01     34s] WARNING   IMPVL-159          748  Pin '%s' of cell '%s' is defined in LEF ...
+[09/11 12:46:01     34s] WARNING   IMPCTE-288           8  Could not locate the library %s.         
+[09/11 12:46:01     34s] WARNING   IMPCTE-289           8  set_driving_cell : %s Use the cell in li...
+[09/11 12:46:01     34s] WARNING   IMPCTE-290           8  Could not locate cell %s in any library ...
+[09/11 12:46:01     35s] WARNING   TCLCMD-1461          2  Skipped unsupported command: %s          
+[09/11 12:46:01     35s] WARNING   TECHLIB-302          1  No function defined for cell '%s'. The c...
+[09/11 12:46:01     35s] *** Message Summary: 844 warning(s), 0 error(s)
+[09/11 12:46:01     35s] 
+[09/11 12:46:27     38s] <CMD> getIoFlowFlag
+[09/11 12:46:38     40s] <CMD> setIoFlowFlag 0
+[09/11 12:46:38     40s] <CMD> floorPlan -coreMarginsBy die -site tsm3site -r 1 0.699934 8 8 8 8
+[09/11 12:46:38     40s] **WARN: (IMPFP-3961):	The techSite 'corner' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[09/11 12:46:38     40s] Type 'man IMPFP-3961' for more detail.
+[09/11 12:46:38     40s] **WARN: (IMPFP-3961):	The techSite 'pad' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[09/11 12:46:38     40s] Type 'man IMPFP-3961' for more detail.
+[09/11 12:46:38     40s] Horizontal Layer M1 offset = 560 (derived)
+[09/11 12:46:38     40s] Vertical Layer M2 offset = 660 (derived)
+[09/11 12:46:38     40s] Start create_tracks
+[09/11 12:46:38     40s] Generated pitch 0.99 in Metal6 is different from 1.32 defined in technology file in preferred direction.
+[09/11 12:46:38     40s] Generated pitch 0.56 in Metal5 is different from 1.12 defined in technology file in preferred direction.
+[09/11 12:46:38     40s] **WARN: (IMPFP-325):	Floorplan of the design is resized. All current floorplan objects are automatically derived based on specified new floorplan. This may change blocks, fixed standard cells, existing routes and blockages.
+[09/11 12:46:38     40s] <CMD> uiSetTool select
+[09/11 12:46:38     40s] <CMD> getIoFlowFlag
+[09/11 12:46:38     40s] <CMD> fit
+[09/11 12:48:06     52s] invalid command name "read_scandef"
+[09/11 12:48:40     57s] <CMD> fit
+[09/11 13:03:50    190s] invalid command name "read_scandef"
+[09/11 13:03:52    190s] 
+[09/11 13:03:52    190s] *** Memory Usage v#1 (Current mem = 1428.840M, initial mem = 483.863M) ***
+[09/11 13:03:52    190s] 
+[09/11 13:03:52    190s] *** Summary of all messages that are not suppressed in this session:
+[09/11 13:03:52    190s] Severity  ID               Count  Summary                                  
+[09/11 13:03:52    190s] WARNING   IMPLF-200            4  Pin '%s' in macro '%s' has no ANTENNAGAT...
+[09/11 13:03:52    190s] WARNING   IMPLF-201           50  Pin '%s' in macro '%s' has no ANTENNADIF...
+[09/11 13:03:52    190s] WARNING   IMPFP-325            1  Floorplan of the design is resized. All ...
+[09/11 13:03:52    190s] WARNING   IMPFP-3961           4  The techSite '%s' has no related standar...
+[09/11 13:03:52    190s] WARNING   IMPEXT-6202          1  In addition to the technology file, the ...
+[09/11 13:03:52    190s] WARNING   IMPEXT-2766          6  The sheet resistance for layer %s is not...
+[09/11 13:03:52    190s] WARNING   IMPEXT-2773          1  The via resistance between layers %s and...
+[09/11 13:03:52    190s] WARNING   IMPEXT-2776          5  The via resistance between layers %s and...
+[09/11 13:03:52    190s] WARNING   IMPVL-159          748  Pin '%s' of cell '%s' is defined in LEF ...
+[09/11 13:03:52    190s] WARNING   IMPOAX-793           1  Problem in processing library definition...
+[09/11 13:03:52    190s] WARNING   IMPCTE-288           8  Could not locate the library %s.         
+[09/11 13:03:52    190s] WARNING   IMPCTE-289           8  set_driving_cell : %s Use the cell in li...
+[09/11 13:03:52    190s] WARNING   IMPCTE-290           8  Could not locate cell %s in any library ...
+[09/11 13:03:52    190s] WARNING   TCLCMD-1461          2  Skipped unsupported command: %s          
+[09/11 13:03:52    190s] WARNING   TECHLIB-302          1  No function defined for cell '%s'. The c...
+[09/11 13:03:52    190s] *** Message Summary: 848 warning(s), 0 error(s)
+[09/11 13:03:52    190s] 
+[09/11 13:03:52    190s] --- Ending "Innovus" (totcpu=0:03:11, real=0:19:55, mem=1428.8M) ---

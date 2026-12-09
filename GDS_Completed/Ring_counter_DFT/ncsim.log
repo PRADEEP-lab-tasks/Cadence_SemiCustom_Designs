@@ -1,0 +1,19 @@
+ncsim(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+
+-------------------------------------
+Relinquished control to SimVision...
+ncsim> 
+ncsim> database -open waves -into waves.shm -default
+Created default SHM database waves
+ncsim> probe -create -shm tb_ring.clk tb_ring.en tb_ring.exp_seq tb_ring.i tb_ring.q tb_ring.rst_n
+Created probe 1
+ncsim> run
+[105000] PASS: Ring counter N=4 sequence OK
+Simulation complete via $finish(1) at time 105 NS + 0
+./ring_test.v:60         $finish;
+ncsim> ^C
+ncsim> exit
+...Regained control from SimVision
+-------------------------------------
+ncsim: Memory Usage - 38.6M program + 281.5M data = 320.2M total (323.7M Peak)
+ncsim: CPU Usage - 0.6s system + 0.4s user = 1.0s total (67.2s, 1.5% cpu)
