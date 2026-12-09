@@ -1,0 +1,21 @@
+# Format: clock  timeReq  slackR/slackF  holdR/holdF  instName/pinName   # cycle(s)
+@(R)->clk(R)	-0.179   0.179/*         0.199/*         index_reg[1]/SE    1
+@(R)->clk(R)	-0.179   0.179/*         0.199/*         index_reg[2]/SE    1
+@(R)->clk(R)	-0.179   0.179/*         0.199/*         valid_reg/SE    1
+@(R)->clk(R)	-0.179   0.179/*         0.199/*         index_reg[0]/SE    1
+@(R)->clk(R)	-0.179   0.179/*         0.199/*         index_reg[3]/SE    1
+@(R)->clk(R)	-0.204   0.204/*         0.224/*         index_reg[0]/SI    1
+clk(R)->clk(R)	-0.232   0.717/*         0.252/*         index_reg[2]/SI    1
+clk(R)->clk(R)	-0.233   0.726/*         0.253/*         valid_reg/SI    1
+clk(R)->clk(R)	-0.235   0.739/*         0.255/*         index_reg[1]/SI    1
+clk(R)->clk(R)	-0.238   0.763/*         0.258/*         index_reg[3]/SI    1
+clk(R)->clk(R)	-0.980   */1.332         */1.000         index[0]    1
+clk(R)->clk(R)	-0.980   */1.333         */1.000         valid    1
+clk(R)->clk(R)	-0.980   */1.336         */1.000         index[3]    1
+clk(R)->clk(R)	-0.185   1.341/*         0.205/*         index_reg[1]/D    1
+clk(R)->clk(R)	-0.980   */1.341         */1.000         index[2]    1
+clk(R)->clk(R)	-0.980   */1.352         */1.000         index[1]    1
+clk(R)->clk(R)	-0.186   1.375/*         0.206/*         index_reg[3]/D    1
+clk(R)->clk(R)	-0.183   1.396/*         0.203/*         index_reg[2]/D    1
+clk(R)->clk(R)	-0.192   1.401/*         0.212/*         index_reg[0]/D    1
+clk(R)->clk(R)	-0.188   1.407/*         0.208/*         valid_reg/D    1
