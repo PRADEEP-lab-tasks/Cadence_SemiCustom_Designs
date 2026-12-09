@@ -1,0 +1,22 @@
+VERSION 5.5 ;
+NAMESCASESENSITIVE ON ;
+DIVIDERCHAR "/" ;
+BUSBITCHARS "[]" ;
+DESIGN priority_encoder ;
+
+SCANCHAINS 1 ;
+  - chain0_seg1_clk_rising 
+    + PARTITION p_clk_rising 
+      MAXBITS 5
+    + START PIN scan_in
+    + FLOATING 
+       index_reg[0] ( IN SI ) ( OUT Q ) 
+       index_reg[1] ( IN SI ) ( OUT Q ) 
+       index_reg[2] ( IN SI ) ( OUT Q ) 
+       index_reg[3] ( IN SI ) ( OUT Q ) 
+       valid_reg ( IN SI ) ( OUT Q ) 
+    + STOP PIN scan_out
+;
+
+END SCANCHAINS 
+END DESIGN 
