@@ -1,0 +1,15 @@
+Reporting 1 scan chain (muxed_scan)
+ 
+Chain 1: chain0 
+  scan_in:      scan_in 
+  scan_out:     scan_out   
+  shift_enable: SE (active high) 
+  clock_domain: clk (edge: rise)
+  length: 5
+    bit 1 	index_reg[0]  <clk (rise)>  
+    bit 2 	index_reg[1]  <clk (rise)>  
+    bit 3 	index_reg[2]  <clk (rise)>  
+    bit 4 	index_reg[3]  <clk (rise)>  
+    bit 5 	valid_reg  <clk (rise)>  
+------------------------
+
