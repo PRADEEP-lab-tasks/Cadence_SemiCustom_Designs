@@ -1,0 +1,19 @@
+ncsim(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+SVSEED default: 1
+
+-------------------------------------
+Relinquished control to SimVision...
+ncsim> 
+ncsim> database -open waves -into waves.shm -default
+Created default SHM database waves
+ncsim> probe -create -shm PE_tb.clk PE_tb.in PE_tb.index PE_tb.rst_n PE_tb.valid
+Created probe 1
+ncsim> run
+ERROR: index mismatch in=00f0 got=7 exp=4
+Simulation stopped via $stop(1) at time 105 NS + 0
+ncsim> ^C
+ncsim> exit
+...Regained control from SimVision
+-------------------------------------
+ncsim: Memory Usage - 38.6M program + 288.2M data = 326.9M total (330.4M Peak)
+ncsim: CPU Usage - 0.5s system + 0.4s user = 0.9s total (59.1s, 1.6% cpu)

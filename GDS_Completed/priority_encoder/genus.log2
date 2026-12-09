@@ -1,0 +1,38 @@
+Cadence Genus(TM) Synthesis Solution.
+Copyright 2022 Cadence Design Systems, Inc. All rights reserved worldwide.
+Cadence and the Cadence logo are registered trademarks and Genus is a trademark
+of Cadence Design Systems, Inc. in the United States and other countries.
+
+[13:47:54.395713] Configured Lic search path (21.01-s002): 5280@CadenceServer
+
+Version: 21.14-s082_1, built Thu Jun 23 02:02:08 PDT 2022
+Options: 
+Date:    Tue Oct 07 13:47:54 2025
+Host:    CadenceServer (x86_64 w/Linux 4.18.0-425.3.1.el8.x86_64) (4cores*4cpus*1physical cpu*Intel(R) Core(TM) i5-7400 CPU @ 3.00GHz 6144KB) (3701952KB)
+PID:     409847
+OS:      Red Hat Enterprise Linux release 8.7 (Ootpa)
+
+
+[13:47:54.482491] Periodic Lic check successful
+[13:47:54.482496] Feature usage summary:
+[13:47:54.482497] Genus_Synthesis
+Checking out license: Genus_Synthesis
+
+
+***********************************************************************************************************
+***********************************************************************************************************
+
+
+
+Loading tool scripts...
+Finished loading tool scripts (9 seconds elapsed).
+
+WARNING: This version of the tool is 1201 days old.
+@genus:root: 1> exit
+
+Lic Summary:
+[13:48:24.034432] Cdslmd servers: CadenceServer
+[13:48:24.034442] Feature usage summary:
+[13:48:24.034443] Genus_Synthesis
+
+Normal exit.
