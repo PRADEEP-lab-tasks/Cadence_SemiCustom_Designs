@@ -7,6 +7,7 @@ module PE_tb;
   wire valid;
   wire [IDXW-1:0] index;
 
+  
   priority_encoder #(.WIDTH(WIDTH), .IDXW(IDXW)) dut (
     .clk    (clk),
     .rst_n  (rst_n),
