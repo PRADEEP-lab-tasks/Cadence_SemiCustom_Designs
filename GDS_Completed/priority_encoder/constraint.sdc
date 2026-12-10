@@ -16,3 +16,4 @@ set_input_transition 0.100 \
   [remove_from_collection [all_inputs] [get_ports {clk rst_n}]]
 
 set_load 0.010 [all_outputs]
+
