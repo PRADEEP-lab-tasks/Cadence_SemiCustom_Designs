@@ -1,0 +1,196 @@
+# Static Timing Analysis Script for Universal Shift Register
+# Compatible with Cadence Tempus (part of Cadence 21.15 suite)
+
+# Design variables
+set DESIGN_NAME "universal_shift_register"
+set NETLIST_FILE "../pnr_outputs/universal_shift_register_final.v"
+set SDC_FILE "../pnr_outputs/universal_shift_register_final.sdc"  
+set SPEF_FILE "../pnr_outputs/universal_shift_register_final.spef"
+set LIB_PATH "/path/to/your/technology/library"  ; # Update this path
+
+puts "========================================="
+puts "Starting Static Timing Analysis"
+puts "Design: $DESIGN_NAME"
+puts "========================================="
+
+# Set library search path
+set_db library_search_path $LIB_PATH
+
+# Read timing libraries for all corners
+# Typical corner
+read_lib typical.lib
+# Worst case corner (slow)
+read_lib worst.lib
+# Best case corner (fast)  
+read_lib best.lib
+
+# Read the netlist
+puts "Reading netlist..."
+read_netlist $NETLIST_FILE
+
+# Set top module
+set_db current_design $DESIGN_NAME
+
+# Read timing constraints
+puts "Reading timing constraints..."
+read_sdc $SDC_FILE
+
+# Read parasitic information
+if {[file exists $SPEF_FILE]} {
+    puts "Reading SPEF file..."
+    read_spef $SPEF_FILE
+} else {
+    puts "Warning: SPEF file not found, using wire load models"
+    set_db interconnect_mode wireload
+}
+
+# Set analysis modes
+set_db timing_analysis_type ocv  ; # On-Chip Variation
+set_db timing_analysis_cppr both ; # Common Path Pessimism Removal
+
+# Multi-corner analysis setup
+create_mode -name typical_mode
+create_mode -name worst_mode  
+create_mode -name best_mode
+
+# Assign libraries to modes
+set_db mode:typical_mode .timing_library typical.lib
+set_db mode:worst_mode .timing_library worst.lib
+set_db mode:best_mode .timing_library best.lib
+
+# Set operating conditions for each mode
+set_db mode:typical_mode .operating_conditions typical
+set_db mode:worst_mode .operating_conditions worst_case
+set_db mode:best_mode .operating_conditions best_case
+
+# Update timing
+puts "Updating timing..."
+update_timing
+
+# Create reports directory
+exec mkdir -p ../sta_reports
+
+puts "Generating timing reports..."
+
+# Setup timing analysis (worst case)
+set_db current_mode worst_mode
+
+# Critical path timing report (setup)
+report_timing -path_type full_clock -delay_type max -max_paths 10 \
+    > ../sta_reports/setup_timing.rpt
+
+# Hold timing analysis (best case)  
+set_db current_mode best_mode
+report_timing -path_type full_clock -delay_type min -max_paths 10 \
+    > ../sta_reports/hold_timing.rpt
+
+# All paths summary
+set_db current_mode worst_mode
+report_timing -path_type summary -delay_type max > ../sta_reports/timing_summary.rpt
+
+# Clock timing reports
+report_clock -skew > ../sta_reports/clock_skew.rpt
+report_clock -latency > ../sta_reports/clock_latency.rpt  
+report_clock -transition > ../sta_reports/clock_transition.rpt
+
+# Constraint coverage
+report_constraint -all_violators > ../sta_reports/constraint_violations.rpt
+report_constraint -coverage > ../sta_reports/constraint_coverage.rpt
+
+# Design rule violations
+report_design_rules > ../sta_reports/design_rules.rpt
+
+# Path group analysis
+report_timing -path_group **clock_gating_default** > ../sta_reports/clock_gating_paths.rpt
+report_timing -path_group **in2reg_default** > ../sta_reports/input_to_reg_paths.rpt
+report_timing -path_group **reg2out_default** > ../sta_reports/reg_to_output_paths.rpt
+report_timing -path_group **reg2reg_default** > ../sta_reports/reg_to_reg_paths.rpt
+
+# Multi-corner timing summary
+puts "Multi-corner analysis results:"
+puts "=============================="
+
+foreach mode {worst_mode typical_mode best_mode} {
+    set_db current_mode $mode
+    puts "\nMode: $mode"
+    puts "WNS (Worst Negative Slack): [get_db timing_graph .worst_slack]"
+    puts "TNS (Total Negative Slack): [get_db timing_graph .total_negative_slack]"
+    puts "Number of failing paths: [get_db timing_graph .num_failing_endpoints]"
+}
+
+# Generate multi-corner timing report
+report_timing -path_type summary -delay_type max -across_modes \
+    > ../sta_reports/multi_corner_timing.rpt
+
+# Crosstalk analysis (if enabled)
+if {[get_db timing_analysis_cppr] ne "none"} {
+    puts "Running crosstalk analysis..."
+    report_si_bottleneck > ../sta_reports/crosstalk_analysis.rpt
+    report_si_delay_analysis > ../sta_reports/si_delay_analysis.rpt
+}
+
+# Power analysis integration with timing
+report_power -timing > ../sta_reports/power_timing_correlation.rpt
+
+# Check for timing exceptions
+report_case_analysis > ../sta_reports/case_analysis.rpt
+report_false_path > ../sta_reports/false_paths.rpt  
+report_multicycle_path > ../sta_reports/multicycle_paths.rpt
+
+# Generate timing histogram
+report_timing -collection [get_timing_paths -delay_type max -max_paths 1000] \
+    -histogram > ../sta_reports/timing_histogram.rpt
+
+# Clock domain crossing analysis
+report_clock_domain_crossing > ../sta_reports/cdc_analysis.rpt
+
+# Uncertainty analysis
+report_clock_uncertainty > ../sta_reports/clock_uncertainty.rpt
+
+# Final timing check
+puts "Final timing verification..."
+
+# Check setup timing (worst case)
+set_db current_mode worst_mode  
+set setup_slack [get_db timing_graph .worst_slack]
+
+# Check hold timing (best case)
+set_db current_mode best_mode
+set hold_slack [get_db timing_graph .worst_slack]
+
+puts "========================================="
+puts "Static Timing Analysis Completed"
+puts "========================================="
+
+puts "\nFinal Timing Results:"
+puts "===================="
+puts "Setup Slack (worst): $setup_slack"
+puts "Hold Slack (best): $hold_slack"
+
+if {$setup_slack >= 0 && $hold_slack >= 0} {
+    puts "✓ TIMING ANALYSIS PASSED"
+    puts "Design meets timing requirements"
+} else {
+    puts "✗ TIMING ANALYSIS FAILED"
+    if {$setup_slack < 0} {
+        puts "Setup timing violations detected"
+    }
+    if {$hold_slack < 0} {
+        puts "Hold timing violations detected"  
+    }
+    puts "Please review timing reports and fix violations"
+}
+
+puts "\nReports generated in ../sta_reports/ directory:"
+puts "- setup_timing.rpt"
+puts "- hold_timing.rpt"
+puts "- timing_summary.rpt"
+puts "- clock_skew.rpt"
+puts "- constraint_violations.rpt"
+puts "- design_rules.rpt"
+puts "- multi_corner_timing.rpt"
+
+# Optional: Launch GUI for interactive analysis
+# gui_start
+
+exit

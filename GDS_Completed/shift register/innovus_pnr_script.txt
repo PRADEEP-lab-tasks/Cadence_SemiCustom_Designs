@@ -1,0 +1,204 @@
+# Innovus Place and Route Script for Universal Shift Register
+# Compatible with Cadence 21.15
+
+# Set design variables
+set DESIGN_NAME "universal_shift_register"
+set NETLIST_FILE "./outputs/universal_shift_register_syn.v"
+set SDC_FILE "./outputs/universal_shift_register_syn.sdc"
+set TECH_LEF_PATH "/path/to/your/technology/lef"        ; # Update this path
+set TECH_LIB_PATH "/path/to/your/technology/library"    ; # Update this path
+set TECH_LEF_FILES "tech.lef std_cell.lef"              ; # Update these names
+set TECH_LIB_FILES "typical.lib worst.lib best.lib"     ; # Update these names
+
+puts "========================================="
+puts "Starting Innovus Place and Route"
+puts "Design: $DESIGN_NAME"
+puts "========================================="
+
+# Set library search paths
+set_db init_lef_file "$TECH_LEF_PATH/$TECH_LEF_FILES"
+set_db init_verilog $NETLIST_FILE
+set_db init_top_cell $DESIGN_NAME
+
+# Set timing libraries
+set_db init_lib_search_path $TECH_LIB_PATH
+set_db timing_library $TECH_LIB_FILES
+
+# Initialize design
+puts "Initializing design..."
+init_design
+
+# Read timing constraints
+puts "Reading timing constraints..."
+read_sdc $SDC_FILE
+
+# Set operating conditions
+set_db timing_analysis_type ocv
+set_db timing_analysis_cppr both
+
+# Floorplan settings
+puts "Creating floorplan..."
+
+# Define core area (adjust based on your needs)
+set CORE_UTIL 0.7
+set ASPECT_RATIO 1.0
+set CORE_MARGIN 20
+
+# Create floorplan
+create_floorplan -core_density_size $CORE_UTIL $ASPECT_RATIO $CORE_MARGIN $CORE_MARGIN $CORE_MARGIN $CORE_MARGIN
+
+# Add power rings (if needed)
+puts "Adding power structure..."
+
+# Create power rings
+add_rings -nets {VDD VSS} -type core_rings -layer {metal3 metal4} \
+          -width {2.0 2.0} -spacing {1.0 1.0} -offset 2.0
+
+# Add power stripes
+add_stripes -nets {VDD VSS} -layer metal3 -direction vertical \
+           -width 2.0 -spacing 20.0 -number_of_sets 2
+
+add_stripes -nets {VDD VSS} -layer metal4 -direction horizontal \
+           -width 2.0 -spacing 20.0 -number_of_sets 2
+
+# Create power mesh
+add_stripes -nets {VDD VSS} -layer metal5 -direction vertical \
+           -width 1.0 -spacing 50.0 -start_from left
+
+add_stripes -nets {VDD VSS} -layer metal6 -direction horizontal \
+           -width 1.0 -spacing 50.0 -start_from bottom
+
+# Place standard cells
+puts "Placing standard cells..."
+
+# Set placement options
+set_db place_global_place_io_pins true
+set_db place_global_max_density 0.8
+set_db place_global_timing_effort medium
+set_db place_global_uniform_density true
+
+# Global placement
+place_design -concurrent_macros
+
+# Optimize placement
+place_opt_design
+
+# Clock tree synthesis
+puts "Performing clock tree synthesis..."
+
+# Set CTS options
+set_db cts_target_max_trans 0.2
+set_db cts_target_skew 0.1
+set_db cts_buffer_cells {CLKBUF_X1 CLKBUF_X2 CLKBUF_X4}
+set_db cts_inverter_cells {CLKINV_X1 CLKINV_X2 CLKINV_X4}
+
+# Create clock tree
+create_clock_tree_spec
+ccopt_design
+
+# Post-CTS optimization
+puts "Post-CTS optimization..."
+opt_design -post_cts
+
+# Routing
+puts "Starting routing..."
+
+# Set routing options
+set_db route_design_with_timing_driven true
+set_db route_design_with_si_driven true
+
+# Global routing
+route_design -global_detail
+
+# Post-route optimization
+puts "Post-route optimization..."
+opt_design -post_route
+
+# Add filler cells
+puts "Adding filler cells..."
+set FILLER_CELLS {FILL1 FILL2 FILL4 FILL8 FILL16}  ; # Update with your library cells
+add_fillers -base_cells $FILLER_CELLS
+
+# Final checks and reports
+puts "Generating final reports..."
+
+# Create reports directory
+exec mkdir -p ./pnr_reports
+
+# Timing reports
+report_timing -max_paths 10 > ./pnr_reports/final_timing.rpt
+report_timing -path_type summary > ./pnr_reports/timing_summary.rpt
+
+# Area report
+report_area > ./pnr_reports/final_area.rpt
+
+# Power report
+report_power > ./pnr_reports/final_power.rpt
+
+# Clock tree report
+report_ccopt_clock_trees > ./pnr_reports/clock_tree.rpt
+report_ccopt_skew_groups > ./pnr_reports/clock_skew.rpt
+
+# Physical verification reports
+verify_drc > ./pnr_reports/drc_report.rpt
+verify_connectivity > ./pnr_reports/connectivity.rpt
+
+# Output final files
+puts "Writing final outputs..."
+
+# Create outputs directory
+exec mkdir -p ./pnr_outputs
+
+# Write final netlist
+write_netlist ./pnr_outputs/${DESIGN_NAME}_final.v
+
+# Write DEF file
+write_def ./pnr_outputs/${DESIGN_NAME}_final.def
+
+# Write SDF for timing simulation
+write_sdf ./pnr_outputs/${DESIGN_NAME}_final.sdf
+
+# Write timing constraints for signoff
+write_sdc ./pnr_outputs/${DESIGN_NAME}_final.sdc
+
+# Write SPEF for parasitic extraction
+write_spef ./pnr_outputs/${DESIGN_NAME}_final.spef
+
+# Write GDS (if available)
+# write_gds ./pnr_outputs/${DESIGN_NAME}_final.gds
+
+# Write LEF for hierarchical designs
+# write_lef ./pnr_outputs/${DESIGN_NAME}_final.lef
+
+# Generate layout images
+puts "Generating layout plots..."
+
+# Plot floorplan
+plot_generate -file ./pnr_outputs/floorplan.png -format png -plot_type floorplan
+
+# Plot placed design
+plot_generate -file ./pnr_outputs/placement.png -format png -plot_type placement
+
+# Plot routed design
+plot_generate -file ./pnr_outputs/route.png -format png -plot_type route
+
+# Final statistics
+puts "========================================="
+puts "Place and Route completed successfully!"
+puts "Reports generated in ./pnr_reports/"
+puts "Final outputs in ./pnr_outputs/"
+puts "========================================="
+
+# Print final summary
+puts "\nFinal Summary:"
+puts "=============="
+puts "Design: $DESIGN_NAME"
+report_area -summary
+report_timing -summary  
+report_power -summary
+
+# Optionally launch GUI for final review
+# win
+
+puts "PnR flow completed!"
+exit

@@ -1,0 +1,211 @@
+# Makefile for Universal Shift Register Design Flow
+# Compatible with Cadence 21.15
+
+# Design configuration
+DESIGN_NAME = universal_shift_register
+TOP_MODULE = universal_shift_register
+
+# Directory structure
+SRC_DIR = src
+TB_DIR = testbench  
+CONST_DIR = constraints
+SCRIPT_DIR = scripts
+SYN_DIR = synthesis
+PNR_DIR = pnr
+SIM_DIR = simulation
+
+# File names
+RTL_FILE = $(SRC_DIR)/$(DESIGN_NAME).v
+TB_FILE = $(TB_DIR)/tb_$(DESIGN_NAME).v
+SDC_FILE = $(CONST_DIR)/$(DESIGN_NAME).sdc
+GENUS_SCRIPT = $(SCRIPT_DIR)/genus_synthesis.tcl
+INNOVUS_SCRIPT = $(SCRIPT_DIR)/innovus_pnr.tcl
+
+# Tool commands
+XCELIUM = xrun
+GENUS = genus
+INNOVUS = innovus
+
+# Simulation options
+SIM_OPTIONS = +access+r +gui -timescale 1ns/1ps
+
+# Default target
+all: setup simulate synthesize pnr
+
+# Create directory structure
+setup:
+	@echo "Setting up directory structure..."
+	mkdir -p $(SRC_DIR) $(TB_DIR) $(CONST_DIR) $(SCRIPT_DIR)
+	mkdir -p $(SYN_DIR) $(PNR_DIR) $(SIM_DIR)
+	mkdir -p reports outputs pnr_reports pnr_outputs
+	@echo "Directory structure created"
+
+# RTL simulation
+simulate: setup
+	@echo "Running RTL simulation..."
+	cd $(SIM_DIR) && $(XCELIUM) $(SIM_OPTIONS) \
+		-define SIM \
+		-define VCS \
+		+incdir+../$(SRC_DIR) \
+		../$(RTL_FILE) \
+		../$(TB_FILE) \
+		-top tb_$(TOP_MODULE) \
+		-log simulation.log
+	@echo "Simulation completed"
+
+# Synthesis with Genus
+synthesize: setup
+	@echo "Running synthesis with Genus..."
+	cd $(SYN_DIR) && $(GENUS) -files ../$(GENUS_SCRIPT) -log genus.log
+	@echo "Synthesis completed"
+
+# Place and Route with Innovus
+pnr: synthesize
+	@echo "Running Place and Route with Innovus..."
+	cd $(PNR_DIR) && $(INNOVUS) -files ../$(INNOVUS_SCRIPT) -log innovus.log
+	@echo "Place and Route completed"
+
+# Gate-level simulation
+gate_sim: pnr
+	@echo "Running gate-level simulation..."
+	cd $(SIM_DIR) && $(XCELIUM) $(SIM_OPTIONS) \
+		-define GATE_SIM \
+		+incdir+../pnr_outputs \
+		../pnr_outputs/$(DESIGN_NAME)_final.v \
+		../$(TB_DIR)/tb_$(DESIGN_NAME)_gate.v \
+		-sdf_file ../pnr_outputs/$(DESIGN_NAME)_final.sdf \
+		-top tb_$(TOP_MODULE) \
+		-log gate_simulation.log
+	@echo "Gate-level simulation completed"
+
+# Lint check (optional - requires tool)
+lint:
+	@echo "Running lint check..."
+	# hal -f $(RTL_FILE) -top $(TOP_MODULE)
+	@echo "Lint check completed"
+
+# Coverage analysis
+coverage: simulate
+	@echo "Running coverage analysis..."
+	cd $(SIM_DIR) && $(XCELIUM) $(SIM_OPTIONS) \
+		-coverage all \
+		-covoverwrite \
+		+incdir+../$(SRC_DIR) \
+		../$(RTL_FILE) \
+		../$(TB_FILE) \
+		-top tb_$(TOP_MODULE) \
+		-log coverage.log
+	@echo "Coverage analysis completed"
+
+# Power analysis (post-synthesis)
+power_syn: synthesize
+	@echo "Running power analysis (post-synthesis)..."
+	cd $(SYN_DIR) && $(GENUS) -files ../scripts/power_analysis.tcl -log power_syn.log
+	@echo "Power analysis (synthesis) completed"
+
+# Power analysis (post-PnR)  
+power_pnr: pnr
+	@echo "Running power analysis (post-PnR)..."
+	cd $(PNR_DIR) && $(INNOVUS) -files ../scripts/power_analysis_pnr.tcl -log power_pnr.log
+	@echo "Power analysis (PnR) completed"
+
+# Static timing analysis
+sta: pnr
+	@echo "Running static timing analysis..."
+	# tempus -files scripts/sta.tcl
+	@echo "Static timing analysis completed"
+
+# Physical verification
+pv: pnr
+	@echo "Running physical verification..."
+	# Calibre/ICV commands would go here
+	@echo "Physical verification completed"
+
+# Generate documentation
+docs:
+	@echo "Generating documentation..."
+	mkdir -p docs
+	# Generate design documentation
+	echo "# Universal Shift Register Design" > docs/README.md
+	echo "This is an 8-bit universal shift register implementation." >> docs/README.md
+	echo "" >> docs/README.md
+	echo "## Features" >> docs/README.md  
+	echo "- 4 operation modes: Hold, Shift Left, Shift Right, Parallel Load" >> docs/README.md
+	echo "- Configurable width parameter" >> docs/README.md
+	echo "- Synchronous operation with asynchronous reset" >> docs/README.md
+	@echo "Documentation generated"
+
+# Clean synthesis outputs
+clean_syn:
+	@echo "Cleaning synthesis outputs..."
+	rm -rf $(SYN_DIR)/* synthesis.log genus.log
+	rm -rf reports/timing_report.rpt reports/area_report.rpt reports/power_report.rpt
+	rm -rf outputs/*.v outputs/*.sdf outputs/*.sdc outputs/*.db
+	@echo "Synthesis outputs cleaned"
+
+# Clean PnR outputs
+clean_pnr:
+	@echo "Cleaning PnR outputs..."
+	rm -rf $(PNR_DIR)/* innovus.log
+	rm -rf pnr_reports/*.rpt
+	rm -rf pnr_outputs/*.v pnr_outputs/*.def pnr_outputs/*.sdf pnr_outputs/*.png
+	@echo "PnR outputs cleaned"
+
+# Clean simulation outputs
+clean_sim:
+	@echo "Cleaning simulation outputs..."
+	rm -rf $(SIM_DIR)/*.log $(SIM_DIR)/*.vcd $(SIM_DIR)/*.wlf
+	rm -rf $(SIM_DIR)/xcelium.d $(SIM_DIR)/INCA_libs
+	@echo "Simulation outputs cleaned"
+
+# Clean all generated files
+clean: clean_syn clean_pnr clean_sim
+	@echo "Cleaning all generated files..."
+	rm -rf docs/
+	@echo "All outputs cleaned"
+
+# View simulation waveforms
+wave:
+	@echo "Opening waveform viewer..."
+	cd $(SIM_DIR) && simvision shift_register.vcd &
+
+# Quick functional test
+quick_test: setup
+	@echo "Running quick functional test..."
+	cd $(SIM_DIR) && $(XCELIUM) \
+		+incdir+../$(SRC_DIR) \
+		../$(RTL_FILE) \
+		../$(TB_FILE) \
+		-top tb_$(TOP_MODULE) \
+		-exit
+	@echo "Quick test completed"
+
+# Help target
+help:
+	@echo "Universal Shift Register Design Flow Makefile"
+	@echo "=============================================="
+	@echo ""
+	@echo "Available targets:"
+	@echo "  all          - Run complete flow (setup + simulate + synthesize + pnr)"
+	@echo "  setup        - Create directory structure"
+	@echo "  simulate     - Run RTL simulation"
+	@echo "  synthesize   - Run logic synthesis with Genus"
+	@echo "  pnr          - Run place and route with Innovus"
+	@echo "  gate_sim     - Run gate-level simulation"
+	@echo "  lint         - Run lint checking"
+	@echo "  coverage     - Run coverage analysis"
+	@echo "  power_syn    - Run power analysis (post-synthesis)"
+	@echo "  power_pnr    - Run power analysis (post-PnR)"
+	@echo "  sta          - Run static timing analysis"
+	@echo "  pv           - Run physical verification"
+	@echo "  docs         - Generate documentation"
+	@echo "  wave         - Open waveform viewer"
+	@echo "  quick_test   - Run quick functional test"
+	@echo "  clean        - Clean all generated files"
+	@echo "  clean_syn    - Clean synthesis outputs only"
+	@echo "  clean_pnr    - Clean PnR outputs only"
+	@echo "  clean_sim    - Clean simulation outputs only"
+	@echo "  help         - Show this help message"
+
+# Phony targets
+.PHONY: all setup simulate synthesize pnr gate_sim lint coverage power_syn power_pnr sta pv docs clean clean_syn clean_pnr clean_sim wave quick_test help

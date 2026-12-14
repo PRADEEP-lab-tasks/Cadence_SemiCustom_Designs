@@ -1,0 +1,98 @@
+# Power Analysis Script for Universal Shift Register
+# Compatible with Cadence 21.15 Genus
+
+# This script assumes the design is already synthesized and loaded
+
+puts "========================================="
+puts "Starting Power Analysis"
+puts "========================================="
+
+# Read switching activity (VCD file from simulation)
+# If you have a VCD file from simulation, use it for accurate power analysis
+set VCD_FILE "../simulation/shift_register.vcd"
+
+if {[file exists $VCD_FILE]} {
+    puts "Reading switching activity from VCD file..."
+    read_vcd $VCD_FILE -scope tb_universal_shift_register/dut
+} else {
+    puts "VCD file not found, using default switching activity..."
+    
+    # Set default switching activities for inputs
+    # These are typical values - adjust based on your application
+    
+    # Clock has 50% toggle rate by definition
+    set_switching_activity -toggle_rate 1.0 -static_probability 0.5 [get_ports clk]
+    
+    # Reset - typically low activity
+    set_switching_activity -toggle_rate 0.01 -static_probability 0.95 [get_ports rst_n]
+    
+    # Mode signals - typically change infrequently  
+    set_switching_activity -toggle_rate 0.1 -static_probability 0.25 [get_ports mode*]
+    
+    # Serial inputs - depends on data pattern, assume moderate activity
+    set_switching_activity -toggle_rate 0.3 -static_probability 0.5 [get_ports serial_in_l]
+    set_switching_activity -toggle_rate 0.3 -static_probability 0.5 [get_ports serial_in_r]
+    
+    # Parallel inputs - assume moderate activity when loaded
+    set_switching_activity -toggle_rate 0.2 -static_probability 0.5 [get_ports parallel_in*]
+    
+    # Internal registers - moderate activity during shifting
+    set_switching_activity -toggle_rate 0.4 -static_probability 0.5 [get_registers *data_out*]
+}
+
+# Set operating conditions for power analysis
+set_db power_analysis_effort medium
+
+# Set voltage and temperature for power calculation
+set_db operating_conditions typical
+
+# Enable power analysis modes
+set_db power_effort high
+set_db leakage_power_effort high
+
+# Calculate power
+puts "Calculating power consumption..."
+report_power -instances -verbose > ../reports/detailed_power_report.rpt
+
+# Generate power summary
+puts "Generating power summary..."
+report_power -summary > ../reports/power_summary.rpt
+
+# Power breakdown by hierarchy
+report_power -hierarchy > ../reports/power_hierarchy.rpt
+
+# Clock power analysis  
+report_power -clock_network > ../reports/clock_power.rpt
+
+# Switching power analysis
+report_power -switching > ../reports/switching_power.rpt
+
+# Leakage power analysis
+report_power -leakage > ../reports/leakage_power.rpt
+
+# Power by voltage domain (if multiple domains exist)
+# report_power -voltage_domain > ../reports/power_by_domain.rpt
+
+# Generate power-aware timing report
+report_timing -delay_type max -path_type full_clock -max_paths 10 -power > ../reports/power_timing.rpt
+
+# Activity factor report
+report_switching_activity > ../reports/switching_activity.rpt
+
+puts "========================================="
+puts "Power Analysis Completed"
+puts "Reports generated:"
+puts "- detailed_power_report.rpt"
+puts "- power_summary.rpt" 
+puts "- power_hierarchy.rpt"
+puts "- clock_power.rpt"
+puts "- switching_power.rpt"
+puts "- leakage_power.rpt"
+puts "- power_timing.rpt"
+puts "- switching_activity.rpt"
+puts "========================================="
+
+# Print summary to console
+puts "\nPower Summary:"
+puts "=============="
+report_power -summary

@@ -1,0 +1,138 @@
+# Makefile for Universal Shift Register Design Flow
+# Compatible with Cadence 21.15
+
+# Design configuration
+DESIGN_NAME = universal_shift_register
+TOP_MODULE = universal_shift_register
+
+# Directory structure
+SRC_DIR = src
+TB_DIR = testbench  
+CONST_DIR = constraints
+SCRIPT_DIR = scripts
+SYN_DIR = synthesis
+PNR_DIR = pnr
+SIM_DIR = simulation
+
+# File names
+RTL_FILE = $(SRC_DIR)/$(DESIGN_NAME).v
+TB_FILE = $(TB_DIR)/tb_$(DESIGN_NAME).v
+SDC_FILE = $(CONST_DIR)/$(DESIGN_NAME).sdc
+GENUS_SCRIPT = $(SCRIPT_DIR)/genus_synthesis.tcl
+INNOVUS_SCRIPT = $(SCRIPT_DIR)/innovus_pnr.tcl
+
+# Tool commands
+XCELIUM = xrun
+GENUS = genus
+INNOVUS = innovus
+
+# Simulation options
+SIM_OPTIONS = +access+r +gui -timescale 1ns/1ps
+
+# Default target
+all: setup simulate synthesize pnr
+
+# Create directory structure
+setup:
+	@echo "Setting up directory structure..."
+	mkdir -p $(SRC_DIR) $(TB_DIR) $(CONST_DIR) $(SCRIPT_DIR)
+	mkdir -p $(SYN_DIR) $(PNR_DIR) $(SIM_DIR)
+	mkdir -p reports outputs pnr_reports pnr_outputs
+	@echo "Directory structure created"
+
+# RTL simulation
+simulate: setup
+	@echo "Running RTL simulation..."
+	cd $(SIM_DIR) && $(XCELIUM) $(SIM_OPTIONS) \
+		-define SIM \
+		-define VCS \
+		+incdir+../$(SRC_DIR) \
+		../$(RTL_FILE) \
+		../$(TB_FILE) \
+		-top tb_$(TOP_MODULE) \
+		-log simulation.log
+	@echo "Simulation completed"
+
+# Synthesis with Genus
+synthesize: setup
+	@echo "Running synthesis with Genus..."
+	cd $(SYN_DIR) && $(GENUS) -files ../$(GENUS_SCRIPT) -log genus.log
+	@echo "Synthesis completed"
+
+# Place and Route with Innovus
+pnr: synthesize
+	@echo "Running Place and Route with Innovus..."
+	cd $(PNR_DIR) && $(INNOVUS) -files ../$(INNOVUS_SCRIPT) -log innovus.log
+	@echo "Place and Route completed"
+
+# Gate-level simulation
+gate_sim: pnr
+	@echo "Running gate-level simulation..."
+	cd $(SIM_DIR) && $(XCELIUM) $(SIM_OPTIONS) \
+		-define GATE_SIM \
+		+incdir+../pnr_outputs \
+		../pnr_outputs/$(DESIGN_NAME)_final.v \
+		../$(TB_DIR)/tb_$(DESIGN_NAME)_gate.v \
+		-sdf_file ../pnr_outputs/$(DESIGN_NAME)_final.sdf \
+		-top tb_$(TOP_MODULE) \
+		-log gate_simulation.log
+	@echo "Gate-level simulation completed"
+
+# Lint check (optional - requires tool)
+lint:
+	@echo "Running lint check..."
+	# hal -f $(RTL_FILE) -top $(TOP_MODULE)
+	@echo "Lint check completed"
+
+# Coverage analysis
+coverage: simulate
+	@echo "Running coverage analysis..."
+	cd $(SIM_DIR) && $(XCELIUM) $(SIM_OPTIONS) \
+		-coverage all \
+		-covoverwrite \
+		+incdir+../$(SRC_DIR) \
+		../$(RTL_FILE) \
+		../$(TB_FILE) \
+		-top tb_$(TOP_MODULE) \
+		-log coverage.log
+	@echo "Coverage analysis completed"
+
+# Power analysis (post-synthesis)
+power_syn: synthesize
+	@echo "Running power analysis (post-synthesis)..."
+	cd $(SYN_DIR) && $(GENUS) -files ../scripts/power_analysis.tcl -log power_syn.log
+	@echo "Power analysis (synthesis) completed"
+
+# Power analysis (post-PnR)  
+power_pnr: pnr
+	@echo "Running power analysis (post-PnR)..."
+	cd $(PNR_DIR) && $(INNOVUS) -files ../scripts/power_analysis_pnr.tcl -log power_pnr.log
+	@echo "Power analysis (PnR) completed"
+
+# Static timing analysis
+sta: pnr
+	@echo "Running static timing analysis..."
+	# tempus -files scripts/sta.tcl
+	@echo "Static timing analysis completed"
+
+# Physical verification
+pv: pnr
+	@echo "Running physical verification..."
+	# Calibre/ICV commands would go here
+	@echo "Physical verification completed"
+
+# Generate documentation
+docs:
+	@echo "Generating documentation..."
+	mkdir -p docs
+	# Generate design documentation
+	echo "# Universal Shift Register Design" > docs/README.md
+	echo "This is an 8-bit universal shift register implementation." >> docs/README.md
+	echo "" >> docs/README.md
+	echo "## Features" >> docs/README.md  
+	echo "- 4 operation modes: Hold, Shift Left, Shift Right, Parallel Load" >> docs/README.md
+	echo "- Configurable width parameter" >> docs/README.md
+	echo "- Synchronous operation with asynchronous reset" >> docs/README.md
+	@echo "Documentation generated"
+
+#

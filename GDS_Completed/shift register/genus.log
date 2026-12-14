@@ -1,0 +1,52 @@
+Cadence Genus(TM) Synthesis Solution.
+Copyright 2022 Cadence Design Systems, Inc. All rights reserved worldwide.
+Cadence and the Cadence logo are registered trademarks and Genus is a trademark
+of Cadence Design Systems, Inc. in the United States and other countries.
+
+[15:22:49.395705] Configured Lic search path (21.01-s002): 5280@CadenceServer
+
+Version: 21.14-s082_1, built Thu Jun 23 02:02:08 PDT 2022
+Options: 
+Date:    Fri Aug 29 15:22:49 2025
+Host:    cadence8 (x86_64 w/Linux 4.18.0-425.3.1.el8.x86_64) (4cores*4cpus*1physical cpu*Intel(R) Core(TM) i5-7400 CPU @ 3.00GHz 6144KB) (3701968KB)
+PID:     402923
+OS:      Red Hat Enterprise Linux release 8.7 (Ootpa)
+
+
+[15:22:49.033762] Periodic Lic check successful
+[15:22:49.033771] Feature usage summary:
+[15:22:49.033771] Genus_Synthesis
+Checking out license: Genus_Synthesis
+
+
+***********************************************************************************************************
+***********************************************************************************************************
+
+
+
+Loading tool scripts...
+Finished loading tool scripts (11 seconds elapsed).
+
+WARNING: This version of the tool is 1163 days old.
+@genus:root: 1> source genus.tcl
+Sourcing './genus.tcl' (Fri Aug 29 15:24:22 IST 2025)...
+#@ Begin verbose source ./genus.tcl
+@file(genus.tcl) 5: set DESIGN_NAME "universal_shift_register"
+@file(genus.tcl) 6: set RTL_FILES "./src/universal_shift_register.v"
+@file(genus.tcl) 7: set SDC_FILE "./constraints/shift_register.sdc"
+@file(genus.tcl) 8: set TECH_LIB_PATH "/path/to/your/technology/library"  ; # Update this path
+@file(genus.tcl) 9: set TECH_LIB_NAME "your_tech_lib"                     ; # Update this name
+@file(genus.tcl) 11: puts "========================================="
+=========================================
+@file(genus.tcl) 12: puts "Starting Genus Synthesis"
+Starting Genus Synthesis
+@file(genus.tcl) 13: puts "Design: $DESIGN_NAME"
+Design: universal_shift_register
+@file(genus.tcl) 14: puts "========================================="
+=========================================
+@file(genus.tcl) 17: set_db library_search_path $TECH_LIB_PATH
+Error   : <Start> word is not recognized. [TUI-182] [set_db]
+        : 'library_search_path' is not a recognized object/attribute. Type 'help root:' to get a list of all supported objects and attributes.
+        : Check if the given <Start> word is a valid object_type, object or attribute.
+#@ End verbose source ./genus.tcl
+1

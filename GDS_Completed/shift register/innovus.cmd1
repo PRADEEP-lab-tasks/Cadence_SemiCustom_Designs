@@ -1,0 +1,682 @@
+#######################################################
+#                                                     
+#  Innovus Command Logging File                     
+#  Created on Thu Sep 18 11:08:29 2025                
+#                                                     
+#######################################################
+
+#@(#)CDS: Innovus v21.15-s110_1 (64bit) 09/23/2022 13:08 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: NanoRoute 21.15-s110_1 NR220912-2004/21_15-UB (database version 18.20.592) {superthreading v2.17}
+#@(#)CDS: AAE 21.15-s039 (64bit) 09/23/2022 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: CTE 21.15-s038_1 () Sep 20 2022 11:42:13 ( )
+#@(#)CDS: SYNTECH 21.15-s012_1 () Sep  5 2022 10:25:51 ( )
+#@(#)CDS: CPE v21.15-s076
+#@(#)CDS: IQuantus/TQuantus 21.1.1-s867 (64bit) Sun Jun 26 22:12:54 PDT 2022 (Linux 3.10.0-693.el7.x86_64)
+
+set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+suppressMessage ENCEXT-2799
+getVersion
+win
+set init_gnd_net VSS
+set init_lef_file ../../../../install/FOUNDRY/digital/90nm/dig/lef/gsclib090_translated_ref.lef
+set init_verilog shift_register_netlist.v
+set init_mmmc_file Default.view
+set init_pwr_net VDD
+init_design
+getIoFlowFlag
+setIoFlowFlag 0
+floorPlan -coreMarginsBy die -site gsclib090site -r 1 0.699931 8 8 8 8
+uiSetTool select
+getIoFlowFlag
+fit
+clearGlobalNets
+clearGlobalNets
+globalNetConnect VSS -type pgpin -pin VDD -instanceBasename * -hierarchicalInstance {}
+clearGlobalNets
+globalNetConnect VSS -type pgpin -pin VDD -instanceBasename * -hierarchicalInstance {}
+clearGlobalNets
+globalNetConnect VSS -type pgpin -pin VDD -instanceBasename * -hierarchicalInstance {}
+globalNetConnect VDD -type pgpin -pin VDD -instanceBasename * -hierarchicalInstance {}
+clearGlobalNets
+globalNetConnect VSS -type pgpin -pin VDD -instanceBasename * -hierarchicalInstance {}
+globalNetConnect VDD -type pgpin -pin VDD -instanceBasename * -hierarchicalInstance {}
+clearGlobalNets
+globalNetConnect VSS -type pgpin -pin VDD -instanceBasename * -hierarchicalInstance {}
+globalNetConnect VDD -type pgpin -pin VDD -instanceBasename * -hierarchicalInstance {}
+clearGlobalNets
+globalNetConnect VSS -type pgpin -pin VDD -instanceBasename * -hierarchicalInstance {}
+globalNetConnect VDD -type pgpin -pin VDD -instanceBasename * -hierarchicalInstance {}
+clearGlobalNets
+globalNetConnect VDD -type pgpin -pin VDD -instanceBasename * -hierarchicalInstance {}
+globalNetConnect VSS -type pgpin -pin VSS -instanceBasename * -hierarchicalInstance {}
+set sprCreateIeRingOffset 1.0
+set sprCreateIeRingThreshold 1.0
+set sprCreateIeRingJogDistance 1.0
+set sprCreateIeRingLayers {}
+set sprCreateIeRingOffset 1.0
+set sprCreateIeRingThreshold 1.0
+set sprCreateIeRingJogDistance 1.0
+set sprCreateIeRingLayers {}
+set sprCreateIeStripeWidth 10.0
+set sprCreateIeStripeThreshold 1.0
+set sprCreateIeStripeWidth 10.0
+set sprCreateIeStripeThreshold 1.0
+set sprCreateIeRingOffset 1.0
+set sprCreateIeRingThreshold 1.0
+set sprCreateIeRingJogDistance 1.0
+set sprCreateIeRingLayers {}
+set sprCreateIeStripeWidth 10.0
+set sprCreateIeStripeThreshold 1.0
+setAddRingMode -ring_target default -extend_over_row 0 -ignore_rows 0 -avoid_short 0 -skip_crossing_trunks none -stacked_via_top_layer Metal9 -stacked_via_bottom_layer Metal1 -via_using_exact_crossover_size 1 -orthogonal_only true -skip_via_on_pin {  standardcell } -skip_via_on_wire_shape {  noshape }
+addRing -nets {VDD VSS} -type core_rings -follow core -layer {top Metal9 bottom Metal9 left Metal8 right Metal8} -width {top 1.8 bottom 1.8 left 1.8 right 1.8} -spacing {top 0.5 bottom 0.5 left 0.5 right 0.5} -offset {top 1.8 bottom 1.8 left 1.8 right 1.8} -center 1 -threshold 0 -jog_distance 0 -snap_wire_center_to_grid None
+set sprCreateIeRingOffset 1.0
+set sprCreateIeRingThreshold 1.0
+set sprCreateIeRingJogDistance 1.0
+set sprCreateIeRingLayers {}
+set sprCreateIeRingOffset 1.0
+set sprCreateIeRingThreshold 1.0
+set sprCreateIeRingJogDistance 1.0
+set sprCreateIeRingLayers {}
+set sprCreateIeStripeWidth 10.0
+set sprCreateIeStripeThreshold 1.0
+set sprCreateIeStripeWidth 10.0
+set sprCreateIeStripeThreshold 1.0
+set sprCreateIeRingOffset 1.0
+set sprCreateIeRingThreshold 1.0
+set sprCreateIeRingJogDistance 1.0
+set sprCreateIeRingLayers {}
+set sprCreateIeStripeWidth 10.0
+set sprCreateIeStripeThreshold 1.0
+setAddStripeMode -ignore_block_check false -break_at none -route_over_rows_only false -rows_without_stripes_only false -extend_to_closest_target none -stop_at_last_wire_for_area false -partial_set_thru_domain false -ignore_nondefault_domains false -trim_antenna_back_to_shape none -spacing_type edge_to_edge -spacing_from_block 0 -stripe_min_length stripe_width -stacked_via_top_layer Metal9 -stacked_via_bottom_layer Metal1 -via_using_exact_crossover_size false -split_vias false -orthogonal_only true -allow_jog { padcore_ring  block_ring } -skip_via_on_pin {  standardcell } -skip_via_on_wire_shape {  noshape   }
+addStripe -nets {VDD VSS} -layer Metal8 -direction vertical -width 1.8 -spacing 0.5 -number_of_sets 3 -start_from left -switch_layer_over_obs false -max_same_layer_jog_length 2 -padcore_ring_top_layer_limit Metal9 -padcore_ring_bottom_layer_limit Metal1 -block_ring_top_layer_limit Metal9 -block_ring_bottom_layer_limit Metal1 -use_wire_group 0 -snap_wire_center_to_grid None
+setAddStripeMode -ignore_block_check false -break_at none -route_over_rows_only false -rows_without_stripes_only false -extend_to_closest_target none -stop_at_last_wire_for_area false -partial_set_thru_domain false -ignore_nondefault_domains false -trim_antenna_back_to_shape none -spacing_type edge_to_edge -spacing_from_block 0 -stripe_min_length stripe_width -stacked_via_top_layer Metal9 -stacked_via_bottom_layer Metal1 -via_using_exact_crossover_size false -split_vias false -orthogonal_only true -allow_jog { padcore_ring  block_ring } -skip_via_on_pin {  standardcell } -skip_via_on_wire_shape {  noshape   }
+addStripe -nets {VDD VSS} -layer Metal9 -direction horizontal -width 1.8 -spacing 0.5 -number_of_sets 3 -start_from bottom -switch_layer_over_obs false -max_same_layer_jog_length 2 -padcore_ring_top_layer_limit Metal9 -padcore_ring_bottom_layer_limit Metal1 -block_ring_top_layer_limit Metal9 -block_ring_bottom_layer_limit Metal1 -use_wire_group 0 -snap_wire_center_to_grid None
+setAddStripeMode -ignore_block_check false -break_at none -route_over_rows_only false -rows_without_stripes_only false -extend_to_closest_target none -stop_at_last_wire_for_area false -partial_set_thru_domain false -ignore_nondefault_domains false -trim_antenna_back_to_shape none -spacing_type edge_to_edge -spacing_from_block 0 -stripe_min_length stripe_width -stacked_via_top_layer Metal9 -stacked_via_bottom_layer Metal1 -via_using_exact_crossover_size false -split_vias false -orthogonal_only true -allow_jog { padcore_ring  block_ring } -skip_via_on_pin {  standardcell } -skip_via_on_wire_shape {  noshape   }
+addStripe -nets {VDD VSS} -layer Metal9 -direction horizontal -width 1.8 -spacing 0.5 -number_of_sets 3 -start_from bottom -switch_layer_over_obs false -max_same_layer_jog_length 2 -padcore_ring_top_layer_limit Metal9 -padcore_ring_bottom_layer_limit Metal1 -block_ring_top_layer_limit Metal9 -block_ring_bottom_layer_limit Metal1 -use_wire_group 0 -snap_wire_center_to_grid None
+fit
+clearGlobalNets
+globalNetConnect VDD -type pgpin -pin VDD -instanceBasename * -hierarchicalInstance {}
+globalNetConnect VSS -type pgpin -pin VSS -instanceBasename * -hierarchicalInstance {}
+clearGlobalNets
+globalNetConnect VDD -type pgpin -pin VDD -instanceBasename * -hierarchicalInstance {}
+globalNetConnect VSS -type pgpin -pin VSS -instanceBasename * -hierarchicalInstance {}
+setSrouteMode -viaConnectToShape { noshape }
+sroute -connect { blockPin padPin padRing corePin floatingStripe } -layerChangeRange { Metal1(1) Metal9(9) } -blockPinTarget { nearestTarget } -padPinPortConnect { allPort oneGeom } -padPinTarget { nearestTarget } -corePinTarget { firstAfterRowEnd } -floatingStripeTarget { blockring padring ring stripe ringpin blockpin followpin } -allowJogging 1 -crossoverViaLayerRange { Metal1(1) Metal9(9) } -nets { VDD VSS } -allowLayerChange 1 -blockPin useLef -targetViaLayerRange { Metal1(1) Metal9(9) }
+addEndCap -preCap FILL2 -postCap FILL2 -prefix ENDCAP
+addWellTap -cell FILL2 -cellInterval 40 -prefix WELLTAP
+setRouteMode -earlyGlobalHonorMsvRouteConstraint false -earlyGlobalRoutePartitionPinGuide true
+setEndCapMode -reset
+setEndCapMode -boundary_tap false
+setNanoRouteMode -quiet -droutePostRouteSpreadWire 1
+setNanoRouteMode -quiet -timingEngine {}
+setUsefulSkewMode -noBoundary false -maxAllowedDelay 1
+setPlaceMode -reset
+setPlaceMode -congEffort auto -timingDriven 1 -clkGateAware 1 -powerDriven 0 -ignoreScan 1 -reorderScan 1 -ignoreSpare 0 -placeIOPins 1 -moduleAwareSpare 0 -preserveRouting 1 -rmAffectedRouting 0 -checkRoute 0 -swapEEQ 0
+setPlaceMode -fp false
+place_design
+setLayerPreference node_layer -isVisible 0
+getFillerMode -quiet
+addFiller -cell FILL4 FILL2 FILL1 -prefix FILLER
+getCTSMode -engine -quiet
+setLayerPreference node_layer -isVisible 1
+getCTSMode -engine -quiet
+create_ccopt_clock_tree_spec
+ctd_win -side none -id ctd_window
+selectInst {data_out_reg[4]}
+zoomSelected
+redirect -quiet {set honorDomain [getAnalysisMode -honorClockDomains]} > /dev/null
+timeDesign -postCTS -pathReports -drvReports -slackReports -numPaths 50 -prefix universal_shift_register_postCTS -outDir timingReports
+getCTSMode -engine -quiet
+redirect -quiet {set honorDomain [getAnalysisMode -honorClockDomains]} > /dev/null
+timeDesign -postCTS -hold -pathReports -slackReports -numPaths 50 -prefix universal_shift_register_postCTS -outDir timingReports
+setNanoRouteMode -quiet -routeWithTimingDriven 1
+setNanoRouteMode -quiet -routeWithLithoDriven 1
+setNanoRouteMode -quiet -routeWithSiDriven 1
+setNanoRouteMode -quiet -routeTopRoutingLayer 9
+setNanoRouteMode -quiet -routeBottomRoutingLayer 1
+setNanoRouteMode -quiet -drouteEndIteration 1
+setNanoRouteMode -quiet -routeWithTimingDriven true
+setNanoRouteMode -quiet -routeWithSiDriven true
+routeDesign -globalDetail
+zoomBox 12.01650 7.81200 44.52950 23.86250
+zoomBox 10.09400 6.43200 48.34450 25.31500
+zoomBox 7.83250 4.80850 52.83300 27.02400
+zoomBox 5.17150 2.89850 58.11350 29.03450
+zoomBox 2.04100 0.65150 64.32550 31.39950
+zoomBox -1.64200 -1.99200 71.63400 34.18200
+zoomBox -5.97500 -5.10250 80.23250 37.45550
+setLayerPreference Metal8 -isVisible 0
+setLayerPreference Via7 -isVisible 0
+setLayerPreference Via7 -isVisible 1
+setLayerPreference Via8 -isVisible 0
+setLayerPreference node_bump -isVisible 0
+setLayerPreference Metal9 -isVisible 0
+setLayerPreference Metal1 -isVisible 0
+zoomBox -3.09600 -1.76150 70.18050 34.41300
+zoomBox -0.65750 1.07850 61.62800 31.82700
+zoomBox 1.41550 3.49200 54.35850 29.62850
+zoomBox 3.17750 5.54400 48.17900 27.76000
+zoomBox 4.67550 7.28800 42.92650 26.17150
+zoomBox 3.17750 5.54400 48.17900 27.76000
+zoomBox 3.97600 7.40350 42.22800 26.28750
+setLayerPreference node_layer -isVisible 1
+zoomBox -27.89550 -0.63000 45.38400 35.54600
+zoomBox -39.66250 -3.59550 46.54900 38.96450
+fit
+getCTSMode -engine -quiet
+getCTSMode -engine -quiet
+ctd_win -side none -id ctd_window
+getCTSMode -engine -quiet
+getAnalysisMode -checkType -quiet
+get_time_unit
+report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -late > top.mtarpt
+load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+selectInst {data_out_reg[3]}
+deselectAll
+selectWire 19.5050 15.1550 19.6450 17.3250 2 n_15
+deselectAll
+selectWire 20.0850 14.8650 20.2250 15.8750 2 {data_out[3]}
+deselectAll
+selectInst g885__6161
+deselectAll
+selectInst g891__5122
+deselectAll
+selectInst FILLER_T_1_20
+fit
+getCTSMode -engine -quiet
+getAnalysisMode -checkType -quiet
+get_time_unit
+report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -late > top.mtarpt
+load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+getAnalysisMode -checkType -quiet
+get_time_unit
+report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -late > top.mtarpt
+load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+setOptMode -fixCap true -fixTran true -fixFanoutLoad false
+optDesign -preCTS
+getCTSMode -engine -quiet
+getCTSMode -engine -quiet
+setOptMode -fixCap true -fixTran true -fixFanoutLoad false
+optDesign -postCTS
+getCTSMode -engine -quiet
+setOptMode -fixCap true -fixTran true -fixFanoutLoad false
+setDelayCalMode -engine default -siAware true
+optDesign -postRoute
+zoomBox -12.28900 0.51600 53.07250 32.78300
+zoomBox -2.61900 4.04100 44.60500 27.35400
+zoomBox 1.15750 5.41750 41.29800 25.23350
+setNanoRouteMode -quiet -routeWithTimingDriven true
+setNanoRouteMode -quiet -routeWithSiDriven true
+routeDesign -globalDetail
+getMultiCpuUsage -localCpu
+get_verify_drc_mode -disable_rules -quiet
+get_verify_drc_mode -quiet -area
+get_verify_drc_mode -quiet -layer_range
+get_verify_drc_mode -check_ndr_spacing -quiet
+get_verify_drc_mode -check_only -quiet
+get_verify_drc_mode -check_same_via_cell -quiet
+get_verify_drc_mode -exclude_pg_net -quiet
+get_verify_drc_mode -ignore_trial_route -quiet
+get_verify_drc_mode -max_wrong_way_halo -quiet
+get_verify_drc_mode -use_min_spacing_on_block_obs -quiet
+get_verify_drc_mode -limit -quiet
+set_verify_drc_mode -disable_rules {} -check_ndr_spacing auto -check_only default -check_same_via_cell true -exclude_pg_net false -ignore_trial_route false -ignore_cell_blockage false -use_min_spacing_on_block_obs auto -report universal_shift_register.drc.rpt -limit 1000
+verify_drc
+set_verify_drc_mode -area {0 0 0 0}
+selectMarker 25.2300 21.1700 26.3900 23.7800 -1 12 88
+zoomBox -18.79700 -1.95700 58.10150 36.00550
+zoomBox -25.59750 -4.74600 64.87150 39.91600
+setLayerPreference node_layer -isVisible 0
+zoomBox -18.98950 -1.39150 57.91000 36.57150
+zoomBox -13.75950 1.71750 51.60600 33.98650
+gui_select -rect {33.64650 6.29250 4.39500 30.92000}
+deselectAll
+deleteSelectedFromFPlan
+setLayerPreference node_layer -isVisible 1
+setLayerPreference node_layer -isVisible 0
+setLayerPreference node_layer -isVisible 1
+setLayerPreference Metal1 -isVisible 0
+setLayerPreference Cont -isVisible 0
+setLayerPreference Cont -isVisible 1
+setLayerPreference Cont -isVisible 0
+setLayerPreference Cont -isVisible 1
+setLayerPreference Cont -isVisible 0
+setLayerPreference Via1 -isVisible 0
+setLayerPreference Via1 -isVisible 1
+setLayerPreference Metal9 -isVisible 0
+setLayerPreference Via8 -isVisible 0
+setLayerPreference Via7 -isVisible 0
+setLayerPreference Metal8 -isVisible 0
+setLayerPreference Metal7 -isVisible 0
+setLayerPreference Via6 -isVisible 0
+setLayerPreference Metal6 -isVisible 0
+setLayerPreference Via5 -isVisible 0
+setLayerPreference Metal5 -isVisible 0
+setLayerPreference Via4 -isVisible 0
+setLayerPreference Metal4 -isVisible 0
+setLayerPreference Metal4 -isVisible 1
+gui_select -rect {29.89850 5.85450 8.58050 27.31850}
+deselectAll
+deleteSelectedFromFPlan
+zoomBox -20.46750 -0.15500 56.43300 37.80850
+zoomBox -28.35950 -2.35800 62.11200 42.30500
+zoomBox -48.65900 -8.46850 76.56150 53.34900
+gui_select -rect {30.78100 -1.00950 12.31950 11.76400}
+deleteSelectedFromFPlan
+gui_select -rect {33.39150 -3.99300 8.40350 4.86450}
+deselectAll
+deleteSelectedFromFPlan
+deleteSelectedFromFPlan
+zoomBox -38.15550 -6.09100 68.28200 46.45400
+deselectAll
+gui_select -rect {30.00250 4.52900 10.42700 17.92250}
+gui_select -rect {29.44800 21.33050 13.83500 35.91350}
+deleteSelectedFromFPlan
+deselectAll
+zoomBox -3.64500 5.31100 51.91650 32.74000
+zoomBox 10.61000 9.74850 44.73300 26.59400
+gui_select -rect {27.70950 18.84450 40.10850 15.38900}
+deselectAll
+gui_select -rect {28.21800 17.67600 40.08350 16.35450}
+deleteSelectedFromFPlan
+zoomBox -9.49100 3.35000 55.87850 35.62100
+zoomBox -17.08400 0.98750 59.82100 38.95350
+zoomBox -26.01800 -1.79150 64.45950 42.87450
+zoomBox -36.52800 -5.06100 69.91650 47.48750
+zoomBox -48.89250 -8.90750 76.33650 52.91450
+setLayerPreference node_layer -isVisible 1
+zoomBox -38.29050 -6.50150 68.15400 46.04700
+zoomBox -29.27950 -4.44500 61.19900 40.22150
+zoomBox -21.62000 -2.69700 55.28750 35.27000
+zoomBox -15.10900 -1.21100 50.26250 31.06100
+zoomBox -9.57500 0.05200 45.99150 27.48350
+zoomBox -4.87100 1.12550 42.36100 24.44250
+zoomBox -0.87250 2.03800 39.27500 21.85750
+setLayerPreference node_layer -isVisible 0
+setLayerPreference Metal1 -isVisible 1
+gui_select -rect {28.93150 5.89400 16.88450 7.80750}
+deleteSelectedFromFPlan
+gui_select -rect {23.93950 9.15250 22.44450 9.33200}
+deleteSelectedFromFPlan
+gui_select -rect {23.73000 8.55450 22.50450 9.63100}
+deleteSelectedFromFPlan
+gui_select -rect {31.08400 8.40500 24.62700 9.98950}
+deleteSelectedFromFPlan
+gui_select -rect {22.08600 9.09300 18.55850 10.04950}
+deleteSelectedFromFPlan
+gui_select -rect {26.57000 11.36450 20.98000 12.47100}
+deleteSelectedFromFPlan
+gui_select -rect {20.92000 11.30500 13.53650 12.47100}
+deleteSelectedFromFPlan
+gui_select -rect {15.53900 11.15550 14.04450 12.71000}
+deleteSelectedFromFPlan
+gui_select -rect {30.33650 13.93550 20.02350 14.92200}
+deleteSelectedFromFPlan
+gui_select -rect {27.61650 16.17750 10.03900 17.76200}
+deleteSelectedFromFPlan
+gui_select -rect {23.07250 19.13700 16.97400 20.00400}
+deleteSelectedFromFPlan
+zoomBox -4.58100 0.12850 42.65100 23.44550
+zoomBox -8.95650 -2.07500 46.61050 25.35700
+zoomBox -14.10450 -4.66700 51.26900 27.60600
+zoomBox -20.16100 -7.70800 56.74950 30.26050
+zoomBox -7.62300 1.81100 47.94550 29.24350
+zoomBox -2.72650 5.52850 44.50750 28.84650
+zoomBox 1.43600 8.69350 41.58500 28.51400
+gui_select -rect {29.59750 21.45850 15.21750 23.49150}
+deleteSelectedFromFPlan
+gui_select -rect {21.31650 24.17900 16.74250 26.24200}
+deleteSelectedFromFPlan
+zoomBox -2.91100 7.17950 44.32300 30.49750
+zoomBox -7.98800 5.45400 47.58150 32.88700
+zoomBox -13.88850 3.51150 51.48800 35.78600
+selectMarker 22.3300 13.1600 24.6500 13.5200 1 1 6
+gui_select -rect {23.05900 13.39350 16.24400 12.76050}
+deselectAll
+zoomBox 0.31150 7.38050 40.46150 27.20150
+zoomBox 6.58250 9.08900 35.59150 23.41000
+zoomBox 15.70200 11.55150 28.57500 17.90650
+selectMarker 22.3300 13.1600 24.6500 13.5200 1 1 6
+uiSetTool moveWire
+deselectAll
+selectMarker 22.3300 13.1600 24.6500 13.5200 1 1 6
+uiSetTool moveWire
+deselectAll
+selectMarker 22.3300 13.1600 24.6500 13.5200 1 1 6
+deselectAll
+selectMarker 22.3300 13.1600 24.6500 13.5200 1 1 6
+deselectAll
+selectMarker 22.3300 13.1600 24.6500 13.5200 1 1 6
+uiSetTool moveWire
+deselectAll
+selectMarker 22.3300 13.1600 24.6500 13.5200 1 1 6
+deselectAll
+selectMarker 22.3300 13.1600 24.6500 13.5200 1 1 6
+deselectAll
+selectWire 8.1200 13.1600 31.9000 13.5200 1 VDD
+editMove y 0.61
+undo
+deselectAll
+selectMarker 22.3300 13.1600 24.6500 13.5200 1 1 6
+uiSetTool moveWire
+deselectAll
+selectMarker 22.3300 13.1600 24.6500 13.5200 1 1 6
+uiSetTool moveWire
+uiSetTool moveWire
+uiSetTool moveWire
+uiSetTool moveWire
+deselectAll
+uiSetTool moveWire
+uiSetTool moveWire
+selectMarker 22.3300 13.1600 24.6500 13.5200 1 1 6
+uiSetTool moveWire
+uiSetTool moveWire
+uiSetTool moveWire
+deselectAll
+selectWire 8.1200 13.1600 31.9000 13.5200 1 VDD
+uiSetTool moveWire
+editMove y 0.085
+deselectAll
+zoomBox 11.93100 10.73250 32.89350 21.08100
+zoomBox 10.20650 10.35750 34.86850 22.53250
+zoomBox 5.79100 9.39850 39.92550 26.24950
+zoomBox 2.99200 8.79250 43.15050 28.61750
+zoomBox 16.08450 10.97900 37.04800 21.32800
+zoomBox 20.52450 11.63300 35.67050 19.11000
+zoomBox 22.25850 11.88850 35.13250 18.24400
+zoomBox 26.91800 12.56600 33.63900 15.88400
+zoomBox 27.68100 12.67700 33.39450 15.49750
+zoomBox 29.71100 12.97300 32.69500 14.44600
+zoomBox 30.27950 13.06500 32.43550 14.12950
+selectWire 7.9400 13.2450 32.0800 13.6050 1 VDD
+uiSetTool moveWire
+editMove y -0.085
+zoomBox 30.54550 13.12550 32.37850 14.03050
+zoomBox 30.77250 13.17850 32.33100 13.94800
+zoomBox 31.13350 13.26850 32.26100 13.82500
+zoomBox 31.27500 13.30400 32.23350 13.77700
+zoomBox 31.65750 13.40900 32.15900 13.65650
+zoomBox 31.85750 13.46250 32.11950 13.59200
+zoomBox 31.96150 13.48950 32.09900 13.55750
+zoomBox 31.97800 13.49400 32.09550 13.55200
+zoomBox 32.01500 13.50300 32.08800 13.53900
+zoomBox 32.02350 13.50500 32.08650 13.53600
+zoomBox 31.95750 13.48850 32.09950 13.55850
+zoomBox 31.76250 13.43950 32.14050 13.62600
+zoomBox 31.37000 13.34100 32.22200 13.76150
+zoomBox 30.20300 13.05000 32.46500 14.16650
+zoomBox 27.85300 12.46450 32.95250 14.98200
+zoomBox 23.98550 11.50050 33.75650 16.32400
+zoomBox 10.62400 8.17150 36.53250 20.96200
+zoomBox 6.03650 6.01500 41.89750 23.71850
+zoomBox 0.47700 1.48150 50.11250 25.98500
+zoomBox 9.89200 4.60800 35.80300 17.39950
+zoomBox 11.43400 5.12000 33.45900 15.99300
+zoomBox 16.29600 6.73450 26.07000 11.55950
+zoomBox 18.71150 7.53600 22.39850 9.35600
+zoomBox 18.17100 7.34800 23.27450 9.86750
+zoomBox 17.87400 7.22200 23.87800 10.18600
+deselectAll
+selectMarker 17.6900 7.9400 30.7400 8.3000 1 1 6
+uiSetTool moveWire
+deselectAll
+selectMarker 17.6900 7.9400 30.7400 8.3000 1 1 6
+zoomBox 16.56900 5.68650 28.07150 11.36500
+zoomBox 16.11850 5.10600 29.65100 11.78650
+uiSetTool moveWire
+deselectAll
+selectWire 8.1200 7.9400 31.9000 8.3000 1 VDD
+uiSetTool moveWire
+editMove y 0.34
+uiSetTool moveWire
+undo
+zoomBox 15.26350 2.15100 41.18850 14.94950
+zoomBox 14.98700 1.05050 45.48800 16.10800
+zoomBox 23.08450 4.41550 39.00700 12.27600
+editMove y 0.365
+uiSetTool moveWire
+zoomBox 25.27850 5.43550 36.78300 11.11500
+zoomBox 26.13550 5.83400 35.91450 10.66150
+zoomBox 26.86400 6.17250 35.17600 10.27600
+zoomBox 27.48300 6.46050 34.54850 9.94850
+zoomBox 28.00900 6.70500 34.01500 9.67000
+editMove y -0.37
+deselectAll
+zoomBox 29.87000 7.30750 33.00650 8.85600
+zoomBox 30.17550 7.40500 32.84150 8.72100
+zoomBox 30.84250 7.61650 32.48100 8.42550
+zoomBox 31.00150 7.66700 32.39500 8.35500
+selectWire 7.9400 7.9350 32.0800 8.2950 1 VDD
+uiSetTool moveWire
+editMove y 0.005
+uiSetTool moveWire
+editMove y -0.005
+zoomBox 30.83250 7.50250 32.76200 8.45500
+zoomBox 31.39150 7.78850 32.39950 8.28600
+zoomBox 31.62600 7.88650 32.24500 8.19200
+uiSetTool moveWire
+editMove y 0.005
+deselectAll
+selectWire 31.7200 7.9350 32.0800 8.3000 1 VDD
+zoomBox 31.49900 7.86800 32.35600 8.29100
+zoomBox 31.32350 7.84200 32.50950 8.42750
+editResize -direction y -offset 0.005 -side low -keep_center_line auto
+deselectAll
+zoomBox 30.31250 7.73450 33.46100 9.28900
+zoomBox 28.18850 7.36300 35.28700 10.86750
+zoomBox 23.39500 6.52050 39.39650 14.42000
+zoomBox 12.28950 4.56350 48.35300 22.36700
+zoomBox -9.15350 1.47700 59.93500 35.58400
+zoomBox -0.85900 4.50150 35.20550 22.30550
+zoomBox 0.49850 4.99700 31.15350 20.13050
+zoomBox 4.17450 6.33850 20.17700 14.23850
+zoomBox 4.77700 6.55850 18.37900 13.27350
+zoomBox 6.40800 7.15350 13.50900 10.65900
+zoomBox 7.20800 7.53400 10.91500 9.36400
+zoomBox 7.62450 7.73400 9.56000 8.68950
+zoomBox 7.84850 7.82000 8.85950 8.31900
+zoomBox 7.88500 7.83400 8.74500 8.25850
+zoomBox 7.96500 7.86450 8.49400 8.12550
+selectWire 7.9400 7.9350 8.3000 8.3000 1 VDD
+editResize -direction y -offset 0.005 -side low -keep_center_line auto
+zoomBox 7.82950 7.80400 8.84250 8.30400
+zoomBox 7.65000 7.72350 9.30100 8.53850
+deselectAll
+zoomBox 7.07650 7.52400 10.79800 9.36100
+zoomBox 6.15400 7.20350 13.28450 10.72350
+zoomBox 3.73650 6.36450 19.80800 14.29850
+zoomBox -1.71050 4.47300 34.51200 22.35500
+zoomBox -10.67550 1.36150 58.71500 35.61750
+selectWire 8.1200 20.9900 31.9000 21.3500 1 VSS
+uiSetTool moveWire
+zoomBox 3.37700 10.82050 39.59950 28.70250
+zoomBox 5.67900 12.37000 36.46800 27.56950
+zoomBox 11.91300 16.56600 27.98650 24.50100
+zoomBox 12.93400 17.25350 26.59700 23.99850
+zoomBox 14.54000 18.33450 24.41200 23.20800
+editMove y 0.13
+zoomBox 12.93300 17.20250 26.59700 23.94800
+zoomBox 11.91100 16.48250 27.98650 24.41850
+zoomBox 9.29500 14.63900 31.54500 25.62300
+zoomBox 5.67400 12.08700 36.47000 27.29000
+zoomBox 12.94100 14.60700 35.19100 25.59100
+zoomBox 23.70550 18.11750 33.57850 22.99150
+zoomBox 27.79350 19.45700 32.94750 22.00150
+zoomBox 29.78200 20.19250 32.47300 21.52100
+uiSetTool moveWire
+editMove y -0.13
+zoomBox 31.02100 20.63450 32.21600 21.22450
+zoomBox 31.16900 20.68750 32.18500 21.18900
+zoomBox 31.56950 20.83100 32.10100 21.09350
+zoomBox 31.01700 20.63250 32.21700 21.22500
+zoomBox 29.37850 20.04400 32.56300 21.61600
+zoomBox 25.04150 18.48850 33.48750 22.65800
+deselectAll
+zoomBox 15.49800 15.07600 41.84450 28.08250
+zoomBox 2.63600 10.47750 53.10700 35.39350
+zoomBox 5.45200 16.41400 27.84750 27.47000
+zoomBox 6.83150 19.05100 16.76950 23.95700
+zoomBox 5.81400 17.11950 24.85400 26.51900
+setLayerPreference node_layer -isVisible 1
+zoomBox 4.19800 16.48650 26.59800 27.54450
+zoomBox 2.30250 15.74200 28.65550 28.75150
+zoomBox 0.08650 14.86900 31.09000 30.17450
+zoomBox -2.51650 13.84250 33.95800 31.84900
+zoomBox -5.55500 12.63000 37.35600 33.81400
+selectWire 8.1200 26.2100 31.9000 26.5700 1 VSS
+uiSetTool moveWire
+editMove y 0.255
+undo
+zoomBox -1.04500 14.71950 35.42950 32.72600
+zoomBox 2.78000 16.48750 33.78350 31.79300
+zoomBox 5.98600 17.96250 32.33950 30.97250
+zoomBox 8.65550 19.15450 31.05600 30.21300
+zoomBox 14.34950 21.71600 28.10650 28.50750
+uiSetTool moveWire
+editMove y 0.09
+uiSetTool moveWire
+editMove y -0.045
+zoomBox 12.94650 21.01800 29.13150 29.00800
+zoomBox 7.93550 18.06900 34.29000 31.07950
+zoomBox 5.77100 16.70100 36.77650 32.00750
+zoomBox 9.75350 18.18300 36.10800 31.19350
+zoomBox 15.99750 20.49550 35.03850 29.89550
+zoomBox 18.40900 21.37400 34.59400 29.36400
+zoomBox 23.61750 23.25700 33.55750 28.16400
+zoomBox 24.86100 23.70650 33.31000 27.87750
+zoomBox 28.22450 24.92100 32.63650 27.09900
+zoomBox 29.98050 25.55550 32.28400 26.69250
+uiSetTool moveWire
+editMove y -0.045
+zoomBox 30.99150 26.03350 32.19550 26.62800
+zoomBox 31.51600 26.28500 32.14600 26.59600
+zoomBox 31.67050 26.36150 32.12650 26.58650
+fit
+deselectAll
+zoomBox 0.71700 9.25500 47.94100 32.56800
+zoomBox 5.29000 11.87650 45.43050 31.69250
+zoomBox 15.19650 17.45850 39.84800 29.62800
+zoomBox 22.73250 21.70450 35.60150 28.05750
+zoomBox 25.90800 23.49400 33.81200 27.39600
+zoomBox 26.66650 23.92150 33.38450 27.23800
+zoomBox 22.73150 21.70450 35.60150 28.05800
+zoomBox 21.27900 20.88600 36.42000 28.36050
+zoomBox 19.57000 19.92250 37.38300 28.71650
+zoomBox 17.55850 18.78950 38.51600 29.13550
+setLayerPreference Metal8 -isVisible 0
+setLayerPreference Via8 -isVisible 0
+setLayerPreference Metal9 -isVisible 0
+zoomBox 0.28900 14.80500 47.52300 38.12300
+zoomBox -28.24500 7.52650 62.24100 52.19700
+zoomBox -49.28950 -1.13850 75.95150 60.68950
+fit
+fit
+selectWire 7.9400 7.9400 32.0800 8.3000 1 VDD
+deleteSelectedFromFPlan
+selectWire 31.7200 7.9400 35.7100 8.3000 1 VDD
+deleteSelectedFromFPlan
+selectWire 31.7200 7.9400 32.0800 8.3000 1 VDD
+deleteSelectedFromFPlan
+selectWire 4.3100 7.9400 8.3000 8.3000 1 VDD
+deleteSelectedFromFPlan
+selectWire 7.9400 7.9400 8.3000 8.3000 1 VDD
+zoomBox -3.72350 3.59300 30.39650 20.43700
+zoomBox -1.96300 4.22950 27.03900 18.54700
+zoomBox 3.58700 6.23550 16.45600 12.58850
+zoomBox 5.70300 7.00050 12.42050 10.31650
+deleteSelectedFromFPlan
+zoomBox 2.80550 5.95300 17.94600 13.42750
+zoomBox -3.72650 3.59250 30.39850 20.43900
+zoomBox -14.47650 -0.29350 50.89700 31.97950
+selectWire 2.0100 10.5500 8.1200 10.9100 1 VSS
+deleteSelectedFromFPlan
+selectWire 8.1200 10.5500 31.9000 10.9100 1 VSS
+deleteSelectedFromFPlan
+deleteSelectedFromFPlan
+deleteSelectedFromFPlan
+selectWire 31.7200 13.1600 35.7100 13.5200 1 VDD
+deleteSelectedFromFPlan
+selectWire 31.9000 10.5500 38.0100 10.9100 1 VSS
+deleteSelectedFromFPlan
+selectVia 27.8000 13.1600 29.6000 13.5200 7 VDD
+deleteSelectedFromFPlan
+selectWire 7.9400 13.1600 32.0800 13.5200 1 VDD
+deleteSelectedFromFPlan
+selectVia 27.8000 13.1100 29.6000 13.5700 8 VDD
+deleteSelectedFromFPlan
+deleteSelectedFromFPlan
+selectWire 4.3100 13.1600 8.3000 13.5200 1 VDD
+deleteSelectedFromFPlan
+selectWire 7.9400 13.1600 8.3000 13.5200 1 VDD
+deleteSelectedFromFPlan
+gui_select -toggle -rect {37.12150 11.19450 2.17100 29.59450}
+deleteSelectedFromFPlan
+gui_select -toggle -rect {38.38700 14.11500 30.64750 27.30650}
+deleteSelectedFromFPlan
+gui_select -toggle -rect {1.53850 28.52350 10.34900 12.41150}
+deleteSelectedFromFPlan
+fit
+setLayerPreference node_layer -isVisible 1
+setLayerPreference node_layer -isVisible 0
+setLayerPreference node_layer -isVisible 1
+setSrouteMode -viaConnectToShape { noshape }
+sroute -connect { blockPin padPin padRing corePin floatingStripe } -layerChangeRange { Metal1(1) Metal9(9) } -blockPinTarget { nearestTarget } -padPinPortConnect { allPort oneGeom } -padPinTarget { nearestTarget } -corePinTarget { firstAfterRowEnd } -floatingStripeTarget { blockring padring ring stripe ringpin blockpin followpin } -allowJogging 1 -crossoverViaLayerRange { Metal1(1) Metal9(9) } -nets { VDD VSS } -allowLayerChange 1 -blockPin useLef -targetViaLayerRange { Metal1(1) Metal9(9) }
+addEndCap -preCap FILL2 -postCap FILL2 -prefix ENDCAP
+addWellTap -cell FILL1 -cellInterval 40 -prefix WELLTAP
+getCTSMode -engine -quiet
+getCTSMode -engine -quiet
+setRouteMode -earlyGlobalHonorMsvRouteConstraint false -earlyGlobalRoutePartitionPinGuide true
+setEndCapMode -reset
+setEndCapMode -boundary_tap false
+setNanoRouteMode -quiet -drouteEndIteration default
+setUsefulSkewMode -noBoundary false -maxAllowedDelay 1
+setPlaceMode -fp false
+place_design
+getCTSMode -engine -quiet
+setOptMode -fixCap true -fixTran true -fixFanoutLoad false
+optDesign -preCTS
+getCTSMode -engine -quiet
+ctd_win -side none -id ctd_window
+getCTSMode -engine -quiet
+getAnalysisMode -checkType -quiet
+get_time_unit
+report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -late > top.mtarpt
+load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+getCTSMode -engine -quiet
+setNanoRouteMode -quiet -routeWithLithoDriven 0
+setNanoRouteMode -quiet -drouteEndIteration 1
+setNanoRouteMode -quiet -routeWithTimingDriven true
+setNanoRouteMode -quiet -routeWithSiDriven true
+routeDesign -globalDetail
+getCTSMode -engine -quiet
+setOptMode -fixCap false -fixTran false -fixFanoutLoad false
+setDelayCalMode -engine default -siAware true
+optDesign -postRoute
+setOptMode -fixCap false -fixTran false -fixFanoutLoad false
+setDelayCalMode -engine default -siAware true
+optDesign -postRoute
+setOptMode -fixCap false -fixTran false -fixFanoutLoad false
+setDelayCalMode -engine default -siAware true
+optDesign -postRoute
+getFillerMode -quiet
+addFiller -cell FILL4 FILL2 FILL1 -prefix FILLER
+get_verify_drc_mode -disable_rules -quiet
+get_verify_drc_mode -quiet -area
+get_verify_drc_mode -quiet -layer_range
+get_verify_drc_mode -check_ndr_spacing -quiet
+get_verify_drc_mode -check_only -quiet
+get_verify_drc_mode -check_same_via_cell -quiet
+get_verify_drc_mode -exclude_pg_net -quiet
+get_verify_drc_mode -ignore_trial_route -quiet
+get_verify_drc_mode -max_wrong_way_halo -quiet
+get_verify_drc_mode -use_min_spacing_on_block_obs -quiet
+get_verify_drc_mode -limit -quiet
+set_verify_drc_mode -disable_rules {} -check_ndr_spacing auto -check_only default -check_same_via_cell true -exclude_pg_net false -ignore_trial_route false -ignore_cell_blockage false -use_min_spacing_on_block_obs auto -report universal_shift_register.drc.rpt -limit 1000
+verify_drc
+set_verify_drc_mode -area {0 0 0 0}
+getCTSMode -engine -quiet
+getCTSMode -engine -quiet
+getCTSMode -engine -quiet
+saveDesign universal_shift_register
+saveNetlist shift_register_layout_netlist.v
+streamOut universal_register_layout -libName DesignLib -units 2000 -mode ALL

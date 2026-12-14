@@ -1,0 +1,90 @@
+ncsim(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+
+-------------------------------------
+Relinquished control to SimVision...
+ncsim> 
+ncsim> database -open waves -into waves.shm -default
+Created default SHM database waves
+ncsim> probe -create -shm tb_usr.clk tb_usr.data_out tb_usr.mode tb_usr.parallel_in tb_usr.rst_n tb_usr.serial_in_l tb_usr.serial_in_r tb_usr.serial_out_l tb_usr.serial_out_r
+Created probe 1
+ncsim> run
+Starting Universal Shift Register Test
+Time=0: Reset asserted
+Time=0: rst_n=0, mode=00, data_out=0x00, serial_out_l=0, serial_out_r=0
+Time=20000: Reset released
+Time=20000: rst_n=1, mode=00, data_out=0x00, serial_out_l=0, serial_out_r=0
+
+=== Test 1: Parallel Load ===
+Time=30000: rst_n=1, mode=11, data_out=0x00, serial_out_l=0, serial_out_r=0
+Time=35000: rst_n=1, mode=11, data_out=0xa5, serial_out_l=1, serial_out_r=1
+Time=40000: Parallel load 0xA5, Output: 0xa5
+
+=== Test 2: Hold Mode ===
+Time=40000: rst_n=1, mode=00, data_out=0xa5, serial_out_l=1, serial_out_r=1
+Time=70000: Hold mode, Output: 0xa5 (should remain 0xA5)
+
+=== Test 3: Shift Left ===
+Time=70000: rst_n=1, mode=01, data_out=0xa5, serial_out_l=1, serial_out_r=1
+Time=75000: rst_n=1, mode=01, data_out=0x4b, serial_out_l=0, serial_out_r=1
+Time=80000: Shift left with serial_in=1, Output: 0x4b, Serial_out_l: 0
+Time=85000: rst_n=1, mode=01, data_out=0x97, serial_out_l=1, serial_out_r=1
+Time=90000: Shift left with serial_in=1, Output: 0x97, Serial_out_l: 1
+Time=95000: rst_n=1, mode=01, data_out=0x2f, serial_out_l=0, serial_out_r=1
+Time=100000: Shift left with serial_in=1, Output: 0x2f, Serial_out_l: 0
+Time=105000: rst_n=1, mode=01, data_out=0x5f, serial_out_l=0, serial_out_r=1
+Time=110000: Shift left with serial_in=1, Output: 0x5f, Serial_out_l: 0
+
+=== Test 4: Shift Right ===
+Time=110000: rst_n=1, mode=11, data_out=0x5f, serial_out_l=0, serial_out_r=1
+Time=115000: rst_n=1, mode=11, data_out=0xf0, serial_out_l=1, serial_out_r=0
+Time=120000: Load 0xF0 for right shift test, Output: 0xf0
+Time=120000: rst_n=1, mode=10, data_out=0xf0, serial_out_l=1, serial_out_r=0
+Time=125000: rst_n=1, mode=10, data_out=0xf8, serial_out_l=1, serial_out_r=0
+Time=130000: Shift right with serial_in=1, Output: 0xf8, Serial_out_r: 0
+Time=135000: rst_n=1, mode=10, data_out=0xfc, serial_out_l=1, serial_out_r=0
+Time=140000: Shift right with serial_in=1, Output: 0xfc, Serial_out_r: 0
+Time=145000: rst_n=1, mode=10, data_out=0xfe, serial_out_l=1, serial_out_r=0
+Time=150000: Shift right with serial_in=1, Output: 0xfe, Serial_out_r: 0
+Time=155000: rst_n=1, mode=10, data_out=0xff, serial_out_l=1, serial_out_r=1
+Time=160000: Shift right with serial_in=1, Output: 0xff, Serial_out_r: 1
+
+=== Test 5: Pattern Shift Test ===
+Time=160000: rst_n=1, mode=11, data_out=0xff, serial_out_l=1, serial_out_r=1
+Time=165000: rst_n=1, mode=11, data_out=0xaa, serial_out_l=1, serial_out_r=0
+Time=170000: Load pattern 10101010, Output: 0xaa
+Time=170000: rst_n=1, mode=01, data_out=0xaa, serial_out_l=1, serial_out_r=0
+Time=175000: rst_n=1, mode=01, data_out=0x54, serial_out_l=0, serial_out_r=0
+Time=180000: Left shift, Output: 0x54
+Time=185000: rst_n=1, mode=01, data_out=0xa8, serial_out_l=1, serial_out_r=0
+Time=190000: Left shift, Output: 0xa8
+Time=195000: rst_n=1, mode=01, data_out=0x50, serial_out_l=0, serial_out_r=0
+Time=200000: Left shift, Output: 0x50
+Time=205000: rst_n=1, mode=01, data_out=0xa0, serial_out_l=1, serial_out_r=0
+Time=210000: Left shift, Output: 0xa0
+Time=215000: rst_n=1, mode=01, data_out=0x40, serial_out_l=0, serial_out_r=0
+Time=220000: Left shift, Output: 0x40
+Time=225000: rst_n=1, mode=01, data_out=0x80, serial_out_l=1, serial_out_r=0
+Time=230000: Left shift, Output: 0x80
+Time=235000: rst_n=1, mode=01, data_out=0x00, serial_out_l=0, serial_out_r=0
+Time=240000: Left shift, Output: 0x00
+Time=250000: Left shift, Output: 0x00
+
+=== Test 6: Reset During Operation ===
+Time=250000: rst_n=1, mode=11, data_out=0x00, serial_out_l=0, serial_out_r=0
+Time=255000: rst_n=1, mode=11, data_out=0xff, serial_out_l=1, serial_out_r=1
+Time=260000: Load 0xFF, Output: 0xff
+Time=260000: rst_n=0, mode=11, data_out=0x00, serial_out_l=0, serial_out_r=0
+Time=270000: Reset asserted, Output: 0x00
+Time=270000: rst_n=1, mode=11, data_out=0x00, serial_out_l=0, serial_out_r=0
+Time=275000: rst_n=1, mode=11, data_out=0xff, serial_out_l=1, serial_out_r=1
+Time=280000: Reset released, Output: 0xff
+
+=== Test Completed ===
+Simulation complete via $finish(1) at time 330 NS + 0
+./tb_usr.v:137         $finish;
+ncsim> ^C
+ncsim> exit
+...Regained control from SimVision
+-------------------------------------
+ncsim: Memory Usage - 38.6M program + 272.5M data = 311.1M total (314.7M Peak)
+ncsim: CPU Usage - 2.9s system + 1.6s user = 4.5s total (300.9s, 1.5% cpu)
