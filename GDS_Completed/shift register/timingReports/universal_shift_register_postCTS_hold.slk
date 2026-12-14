@@ -1,0 +1,27 @@
+# Format: clock  timeReq  slackR/slackF  holdR/holdF  instName/pinName   # cycle(s)
+sys_clk(R)->sys_clk(R)	0.460    0.540/*         -0.260/*        data_out_reg[4]/RN    1
+sys_clk(R)->sys_clk(R)	0.460    0.540/*         -0.260/*        data_out_reg[0]/RN    1
+sys_clk(R)->sys_clk(R)	0.460    0.540/*         -0.260/*        data_out_reg[2]/RN    1
+sys_clk(R)->sys_clk(R)	0.460    0.540/*         -0.260/*        data_out_reg[7]/RN    1
+sys_clk(R)->sys_clk(R)	0.460    0.540/*         -0.260/*        data_out_reg[6]/RN    1
+sys_clk(R)->sys_clk(R)	0.460    0.540/*         -0.260/*        data_out_reg[5]/RN    1
+sys_clk(R)->sys_clk(R)	0.460    0.540/*         -0.260/*        data_out_reg[1]/RN    1
+sys_clk(R)->sys_clk(R)	0.460    0.540/*         -0.260/*        data_out_reg[3]/RN    1
+sys_clk(R)->sys_clk(R)	0.304    */0.548         */-0.104        data_out_reg[3]/D    1
+sys_clk(R)->sys_clk(R)	0.302    */0.549         */-0.102        data_out_reg[6]/D    1
+sys_clk(R)->sys_clk(R)	0.303    */0.551         */-0.103        data_out_reg[1]/D    1
+sys_clk(R)->sys_clk(R)	0.304    */0.551         */-0.104        data_out_reg[5]/D    1
+sys_clk(R)->sys_clk(R)	0.297    */0.552         */-0.097        data_out_reg[4]/D    1
+sys_clk(R)->sys_clk(R)	0.296    */0.552         */-0.096        data_out_reg[0]/D    1
+sys_clk(R)->sys_clk(R)	0.307    */0.554         */-0.107        data_out_reg[7]/D    1
+sys_clk(R)->sys_clk(R)	0.302    */0.556         */-0.102        data_out_reg[2]/D    1
+sys_clk(R)->sys_clk(R)	-0.800   */1.419         */1.000         data_out[7]    1
+sys_clk(R)->sys_clk(R)	-0.800   */1.419         */1.000         serial_out_l    1
+sys_clk(R)->sys_clk(R)	-0.800   */1.421         */1.000         data_out[0]    1
+sys_clk(R)->sys_clk(R)	-0.800   */1.421         */1.000         serial_out_r    1
+sys_clk(R)->sys_clk(R)	-0.800   */1.429         */1.000         data_out[1]    1
+sys_clk(R)->sys_clk(R)	-0.800   */1.429         */1.000         data_out[2]    1
+sys_clk(R)->sys_clk(R)	-0.800   */1.430         */1.000         data_out[5]    1
+sys_clk(R)->sys_clk(R)	-0.800   */1.431         */1.000         data_out[4]    1
+sys_clk(R)->sys_clk(R)	-0.800   */1.431         */1.000         data_out[6]    1
+sys_clk(R)->sys_clk(R)	-0.800   */1.433         */1.000         data_out[3]    1

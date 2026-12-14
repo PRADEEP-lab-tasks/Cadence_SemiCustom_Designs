@@ -1,0 +1,27 @@
+# Format: clock  timeReq  slackR/slackF  setupR/setupF  instName/pinName   # cycle(s)
+sys_clk(R)->sys_clk(R)	9.674    7.007/*         0.126/*         data_out_reg[1]/D    1
+sys_clk(R)->sys_clk(R)	9.674    7.011/*         0.126/*         data_out_reg[6]/D    1
+sys_clk(R)->sys_clk(R)	9.672    7.011/*         0.128/*         data_out_reg[7]/D    1
+sys_clk(R)->sys_clk(R)	9.674    7.015/*         0.126/*         data_out_reg[3]/D    1
+sys_clk(R)->sys_clk(R)	9.673    7.018/*         0.127/*         data_out_reg[5]/D    1
+sys_clk(R)->sys_clk(R)	9.677    7.021/*         0.123/*         data_out_reg[4]/D    1
+sys_clk(R)->sys_clk(R)	9.675    7.021/*         0.125/*         data_out_reg[2]/D    1
+sys_clk(R)->sys_clk(R)	9.677    7.024/*         0.123/*         data_out_reg[0]/D    1
+sys_clk(R)->sys_clk(R)	7.800    7.111/*         2.000/*         data_out[3]    1
+sys_clk(R)->sys_clk(R)	7.800    7.113/*         2.000/*         data_out[6]    1
+sys_clk(R)->sys_clk(R)	7.800    7.114/*         2.000/*         data_out[5]    1
+sys_clk(R)->sys_clk(R)	7.800    7.114/*         2.000/*         serial_out_r    1
+sys_clk(R)->sys_clk(R)	7.800    7.114/*         2.000/*         data_out[4]    1
+sys_clk(R)->sys_clk(R)	7.800    7.114/*         2.000/*         data_out[0]    1
+sys_clk(R)->sys_clk(R)	7.800    7.116/*         2.000/*         data_out[2]    1
+sys_clk(R)->sys_clk(R)	7.800    7.116/*         2.000/*         data_out[1]    1
+sys_clk(R)->sys_clk(R)	7.800    7.116/*         2.000/*         serial_out_l    1
+sys_clk(R)->sys_clk(R)	7.800    7.116/*         2.000/*         data_out[7]    1
+sys_clk(R)->sys_clk(R)	9.827    7.827/*         -0.027/*        data_out_reg[7]/RN    1
+sys_clk(R)->sys_clk(R)	9.827    7.827/*         -0.027/*        data_out_reg[0]/RN    1
+sys_clk(R)->sys_clk(R)	9.847    7.847/*         -0.047/*        data_out_reg[6]/RN    1
+sys_clk(R)->sys_clk(R)	9.847    7.847/*         -0.047/*        data_out_reg[5]/RN    1
+sys_clk(R)->sys_clk(R)	9.847    7.847/*         -0.047/*        data_out_reg[3]/RN    1
+sys_clk(R)->sys_clk(R)	9.847    7.847/*         -0.047/*        data_out_reg[2]/RN    1
+sys_clk(R)->sys_clk(R)	9.847    7.847/*         -0.047/*        data_out_reg[1]/RN    1
+sys_clk(R)->sys_clk(R)	9.847    7.847/*         -0.047/*        data_out_reg[4]/RN    1
