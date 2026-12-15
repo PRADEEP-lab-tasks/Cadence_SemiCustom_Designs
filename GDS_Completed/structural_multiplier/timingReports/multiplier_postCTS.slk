@@ -1,0 +1,24 @@
+# Format: clock  timeReq  slackR/slackF  setupR/setupF  instName/pinName   # cycle(s)
+clk(R)->clk(R)	9.790    5.802/*         0.210/*         out_reg[7]/D    1
+clk(R)->clk(R)	9.753    5.832/*         0.247/*         out_reg[6]/SI    1
+clk(R)->clk(R)	9.774    5.835/*         0.226/*         out_reg[5]/D    1
+clk(R)->clk(R)	9.708    5.877/*         0.292/*         out_reg[6]/D    1
+clk(R)->clk(R)	9.778    6.049/*         0.222/*         out_reg[4]/D    1
+clk(R)->clk(R)	9.698    */6.101         */0.302         out_reg[6]/SE    1
+clk(R)->clk(R)	9.708    6.572/*         0.292/*         out_reg[3]/D    1
+clk(R)->clk(R)	9.749    6.688/*         0.251/*         out_reg[3]/SI    1
+clk(R)->clk(R)	9.725    7.166/*         0.275/*         out_reg[2]/D    1
+clk(R)->clk(R)	9.799    */7.180         */0.201         out_reg[2]/SI    1
+clk(R)->clk(R)	9.854    */7.466         */0.146         out_reg[1]/D    1
+clk(R)->clk(R)	9.647    */7.519         */0.353         out_reg[2]/SE    1
+clk(R)->clk(R)	9.646    */7.523         */0.354         out_reg[3]/SE    1
+clk(R)->clk(R)	8.000    */7.686         */2.000         out[0]    1
+clk(R)->clk(R)	8.000    */7.697         */2.000         out[1]    1
+clk(R)->clk(R)	8.000    */7.699         */2.000         out[5]    1
+clk(R)->clk(R)	8.000    */7.703         */2.000         out[4]    1
+clk(R)->clk(R)	8.000    */7.703         */2.000         out[7]    1
+clk(R)->clk(R)	8.000    */7.707         */2.000         out[2]    1
+clk(R)->clk(R)	8.000    */7.712         */2.000         out[6]    1
+clk(R)->clk(R)	8.000    */7.716         */2.000         out[3]    1
+clk(R)->clk(R)	9.891    */7.891         */0.109         out_reg[0]/D    1
+clk(R)->clk(R)	9.891    */7.891         */0.109         out_reg[0]/RN    1
