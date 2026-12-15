@@ -1,0 +1,46 @@
+ncsim(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+
+-------------------------------------
+Relinquished control to SimVision...
+ncsim> 
+ncsim> database -open waves -into waves.shm -default
+Created default SHM database waves
+ncsim> probe -create -shm multiplier_tb.clk multiplier_tb.in1 multiplier_tb.in2 multiplier_tb.out
+Created probe 1
+ncsim> run
+time	in1	in2	out	Expected
+0	0000	0101	xx	 0
+5	0000	0101	00	 0
+10	0001	1101	00	13
+15	0001	1101	0d	13
+20	0010	0101	0d	10
+25	0010	0101	0a	10
+30	0011	0111	0a	 5
+35	0011	0111	15	 5
+40	1100	1101	15	12
+45	1100	1101	9c	12
+50	0110	0100	9c	 8
+55	0110	0100	18	 8
+60	1000	0011	18	 8
+70	1100	1101	18	12
+75	1100	1101	9c	12
+80	1110	1011	9c	10
+85	1110	1011	9a	10
+90	0000	0101	9a	 0
+95	0000	0101	00	 0
+100	1000	1100	00	 0
+105	1000	1100	60	 0
+110	0111	0010	60	14
+115	0111	0010	0e	14
+120	1100	0010	0e	 8
+125	1100	0010	18	 8
+130	0101	0111	18	 3
+135	0101	0111	23	 3
+Simulation complete via $finish(1) at time 140 NS + 0
+./multiplier_tb.v:33     $finish;
+ncsim> ^C
+ncsim> exit
+...Regained control from SimVision
+-------------------------------------
+ncsim: Memory Usage - 38.6M program + 272.6M data = 311.2M total (314.8M Peak)
+ncsim: CPU Usage - 10.2s system + 6.8s user = 17.0s total (1147.1s, 1.5% cpu)
