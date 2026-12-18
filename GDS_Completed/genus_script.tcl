@@ -1,6 +1,7 @@
 # Genus Synthesis Script
 
 
+
 # --- library Setup
 set_db init_lib_search_path {/home/install/FOUNDRY/digital/180nm/dig/lib}
 set_db init_hdl_search_path {/home/students/students/projects/Digital/johnson_counter}
