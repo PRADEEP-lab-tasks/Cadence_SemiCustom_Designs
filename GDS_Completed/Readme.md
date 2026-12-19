@@ -60,3 +60,25 @@ Common file types visible across the design folders include:
 | `reports/`, `timingReports/`, `outputs/` | Analysis reports and tool-generated outputs, where present. |
 | `Screenshot*.png` | Visual records of simulation, synthesis, or layout stages. |
 
+At this directory level, shared files also include [`genus.tcl`](genus.tcl), [`genus_script.tcl`](genus_script.tcl), [`genus_script1.tcl`](genus_script1.tcl), and timing constraints such as [`johnson_dft.sdc`](johnson_dft.sdc), [`ring_dft.sdc`](ring_dft.sdc), and [`modn_outpu.sdc`](modn_outpu.sdc). These are examples of available inputs, **not a single universal run script** for all the designs.
+
+## Reproducing a Design
+
+1. Open the target project directory and read its own documentation.
+2. Identify the RTL top module, testbench, synthesis script, and matching SDC file.
+3. Set up licensed Cadence tools and the required PDK, Liberty, LEF, and other technology files locally.
+4. Update any machine-specific library paths and file references in the scripts.
+5. Run simulation, then synthesis in Genus, followed by physical implementation in Innovus using that design's configuration.
+6. Inspect tool logs, timing/area/power reports, DRC/LVS status, and the exported layout if available.
+
+Do **not** assume the checked-in scripts run unchanged on another machine or process node.
+
+## Learning Outcomes
+
+These projects provide hands-on practice with synthesizable RTL design, testbench-based verification, timing constraints, technology mapping, standard-cell physical design, clock tree synthesis, routing, and interpreting implementation reports. The ring-counter project additionally provides exposure to DFT/scan concepts.
+
+## Repository
+
+[Cadence_SemiCustom_Designs](https://github.com/PRADEEP-lab-tasks/Cadence_SemiCustom_Designs) | [GDS_Completed directory](https://github.com/PRADEEP-lab-tasks/Cadence_SemiCustom_Designs/tree/main/GDS_Completed)
+
+Maintained under **PRADEEP-lab-tasks**.
