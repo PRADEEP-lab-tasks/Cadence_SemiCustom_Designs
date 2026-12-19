@@ -31,7 +31,6 @@ exit
 Cadence Innovus Script
 tcl
 
-
 Copy
 # scripts/innovus.tcl
 if {![info exists TOP]}     { set TOP mul }
