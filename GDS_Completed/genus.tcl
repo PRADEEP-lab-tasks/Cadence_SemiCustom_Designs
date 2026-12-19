@@ -1,4 +1,5 @@
 
+
 if {![info exists TOP]}      { set TOP mul }
 if {![info exists FILELIST]} { set FILELIST [list rtl/mul.v] }
 if {![info exists SDC]}      { set SDC constraints/constraints.sdc }
