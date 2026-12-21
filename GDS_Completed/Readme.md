@@ -1,6 +1,11 @@
 
 # RTL-to-GDSII ASIC Designs using Cadence Genus and Innovus
 
+This directory collects semi-custom digital ASIC design exercises implemented through a **Verilog RTL-to-physical-layout flow**. **Cadence Genus** is used for logic synthesis and **Cadence Innovus** for physical design and layout generation. Individual design folders contain available source code, constraints, synthesis/implementation outputs, reports, logs, and screenshots.
+
+> **Scope:** The repository includes implementation artifacts, but the exact completion status, DRC/LVS results, PPA figures, and availability of a final GDSII file vary by design. Check each project's reports and outputs before treating it as sign-off ready.
+
+## Designs
 
 
 | Design | Description |
