@@ -7,6 +7,7 @@ This directory collects semi-custom digital ASIC design exercises implemented th
 
 ## Designs
 
+
 | Design | Description |
 | --- | --- |
 | [Divider](Divider/) | Digital divider implementation. |
