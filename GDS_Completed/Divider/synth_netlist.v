@@ -6,6 +6,7 @@
 
 module divider(clk, rst_n, start, dividend, divisor, busy, done,
      div_by_zero, quotient, remainder);
+     
   input clk, rst_n, start;
   input [15:0] dividend, divisor;
   output busy, done, div_by_zero;
@@ -58,14 +59,9 @@ module divider(clk, rst_n, start, dividend, divisor, busy, done,
   wire sub_68_25_n_575, sub_68_25_n_578, sub_68_25_n_581,
        sub_68_25_n_584, sub_68_25_n_587, sub_68_25_n_590,
        sub_68_25_n_593, sub_68_25_n_597;
-  wire sub_68_25_n_598, sub_68_25_n_599, sub_68_25_n_600,
-       sub_68_25_n_601, sub_68_25_n_602, sub_68_25_n_603,
-       sub_68_25_n_606, sub_68_25_n_607;
-  wire sub_68_25_n_608, sub_68_25_n_610, sub_68_25_n_611,
-       sub_68_25_n_612, sub_68_25_n_613, sub_68_25_n_628,
-       sub_68_25_n_632, sub_68_25_n_633;
-  wire sub_68_25_n_636, sub_68_25_n_637, sub_68_25_n_639,
-       sub_68_25_n_643, sub_68_25_n_644, sub_68_25_n_648;
+
+
+     
   NOR2XL g2573__2398(.A (n_212), .B (n_210), .Y (div_by_zero));
   NAND4XL g2574__5107(.A (n_206), .B (n_208), .C (n_205), .D (n_207),
        .Y (n_212));
