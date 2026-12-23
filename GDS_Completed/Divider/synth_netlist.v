@@ -61,6 +61,8 @@ module divider(clk, rst_n, start, dividend, divisor, busy, done,
        sub_68_25_n_593, sub_68_25_n_597;
 
 
+
+
      
   NOR2XL g2573__2398(.A (n_212), .B (n_210), .Y (div_by_zero));
   NAND4XL g2574__5107(.A (n_206), .B (n_208), .C (n_205), .D (n_207),
