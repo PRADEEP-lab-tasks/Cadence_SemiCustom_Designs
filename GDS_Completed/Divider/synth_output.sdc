@@ -156,3 +156,5 @@ set_input_transition 0.1 [get_ports {divisor[1]}]
 set_input_transition 0.1 [get_ports {divisor[0]}]
 set_wire_load_mode "enclosed"
 
+set_clock_uncertainty -setup 0.05 [get_clocks clk]
+set_clock_uncertainty -hold 0.02 [get_clocks clk]
