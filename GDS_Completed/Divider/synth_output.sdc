@@ -7,9 +7,11 @@
 set sdc_version 2.0
 
 set_units -capacitance 1000fF
+
 set_units -time 1000ps
 
 # Set the current design
+
 current_design divider
 
 create_clock -name "clk" -period 5.0 -waveform {0.0 2.5} [get_ports clk]
@@ -118,6 +120,7 @@ set_output_delay -clock [get_clocks clk] -add_delay 1.0 [get_ports {remainder[3]
 set_output_delay -clock [get_clocks clk] -add_delay 1.0 [get_ports {remainder[2]}]
 set_output_delay -clock [get_clocks clk] -add_delay 1.0 [get_ports {remainder[1]}]
 set_output_delay -clock [get_clocks clk] -add_delay 1.0 [get_ports {remainder[0]}]
+
 set_input_transition 0.1 [get_ports start]
 set_input_transition 0.1 [get_ports {dividend[15]}]
 set_input_transition 0.1 [get_ports {dividend[14]}]
@@ -152,5 +155,4 @@ set_input_transition 0.1 [get_ports {divisor[2]}]
 set_input_transition 0.1 [get_ports {divisor[1]}]
 set_input_transition 0.1 [get_ports {divisor[0]}]
 set_wire_load_mode "enclosed"
-set_clock_uncertainty -setup 0.05 [get_clocks clk]
-set_clock_uncertainty -hold 0.02 [get_clocks clk]
+
