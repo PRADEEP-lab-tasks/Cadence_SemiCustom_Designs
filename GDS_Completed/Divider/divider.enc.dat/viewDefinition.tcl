@@ -30,3 +30,4 @@ create_constraint_mode -name constraint\
 create_analysis_view -name worst -constraint_mode constraint -delay_corner maxdelay -latency_file ${::IMEX::dataVar}/mmmc/views/worst/latency.sdc
 create_analysis_view -name best -constraint_mode constraint -delay_corner mindelay
 set_analysis_view -setup [list worst] -hold [list worst]
+
