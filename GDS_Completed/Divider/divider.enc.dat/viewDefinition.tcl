@@ -5,9 +5,11 @@ set ::IMEX::libVar ${::IMEX::dataVar}/libs
 create_library_set -name fast\
    -timing\
     [list ${::IMEX::libVar}/mmmc/fast.lib]
+    
 create_library_set -name slow\
    -timing\
     [list ${::IMEX::libVar}/mmmc/slow.lib]
+    
 create_rc_corner -name RC\
    -cap_table ${::IMEX::libVar}/mmmc/t018s6mlv.capTbl\
    -preRoute_res 1\
@@ -18,6 +20,7 @@ create_rc_corner -name RC\
    -preRoute_clkres 0\
    -preRoute_clkcap 0\
    -qx_tech_file ${::IMEX::libVar}/mmmc/RC/t018s6mm.tch
+   
 create_delay_corner -name maxdelay\
    -library_set slow\
    -rc_corner RC
@@ -27,6 +30,7 @@ create_delay_corner -name mindelay\
 create_constraint_mode -name constraint\
    -sdc_files\
     [list ${::IMEX::dataVar}/mmmc/modes/constraint/constraint.sdc]
+    
 create_analysis_view -name worst -constraint_mode constraint -delay_corner maxdelay -latency_file ${::IMEX::dataVar}/mmmc/views/worst/latency.sdc
 create_analysis_view -name best -constraint_mode constraint -delay_corner mindelay
 set_analysis_view -setup [list worst] -hold [list worst]
